@@ -1,0 +1,381 @@
+{
+  "khph1-khph101": "मात्रक एवं मापन",
+  "khph1-khph102": "सरल रेखा में गति",
+  "khph1-khph103": "समतल में गति",
+  "khph1-khph104": "गति के नियम",
+  "khph1-khph105": "कार्य ऊर्जा और शक्ति",
+  "khph1-khph106": "कणों के निकाय तथा घूर्णी गति",
+  "khph1-khph107": "गुरुत्वाकर्षण",
+  "khph1-khph1a1": "परिशिष्ट - ग्रीक वर्णमाला और संदर्भ सारणियाँ",
+  "khph1-khph1an": "अभ्यास तथा अतिरिक्त अभ्यासों के उत्तर",
+  "khph1-khph1ps": "भौतिकी भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "khph2-khph201": {
+    "title": "ठोसों के यांत्रिक गुण",
+    "chapter": "08"
+  },
+  "khph2-khph202": {
+    "title": "तरलों के यांत्रिकी गुण",
+    "chapter": "09"
+  },
+  "khph2-khph203": {
+    "title": "द्रव्य के तापीय गुण",
+    "chapter": "10"
+  },
+  "khph2-khph204": {
+    "title": "ऊष्मागतिकी",
+    "chapter": "11"
+  },
+  "khph2-khph205": {
+    "title": "अणुगति सिद्धांत",
+    "chapter": "12"
+  },
+  "khph2-khph206": {
+    "title": "दोलन",
+    "chapter": "13"
+  },
+  "khph2-khph207": {
+    "title": "तरंगें",
+    "chapter": "14"
+  },
+  "khph2-khph2an": "अभ्यास तथा अतिरिक्त अभ्यासों के उत्तर",
+  "khph2-khph2ps": "भौतिकी भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "khmh1-khmh101": "समुच्चय",
+  "khmh1-khmh102": "संबंध एवं फलन",
+  "khmh1-khmh103": "त्रिकोणमितीय फलन",
+  "khmh1-khmh104": "सम्मिश्र संख्याएँ और द्विघातीय समीकरण",
+  "khmh1-khmh105": "रैखिक असमिकाएँ",
+  "khmh1-khmh106": "क्रमचय और संचय",
+  "khmh1-khmh107": "द्विपद प्रमेय",
+  "khmh1-khmh108": "अनुक्रम तथा श्रेणी",
+  "khmh1-khmh109": "सरल रेखाएँ",
+  "khmh1-khmh110": "शंकु परिच्छेद",
+  "khmh1-khmh111": "त्रिविमीय ज्यामिति का परिचय",
+  "khmh1-khmh112": "सीमा और अवकलज",
+  "khmh1-khmh113": "सांख्यिकी",
+  "khmh1-khmh114": "प्रायिकता",
+  "khmh1-khmh1a1": "परिशिष्ट 1 - अनंत श्रेणी",
+  "khmh1-khmh1a2": "परिशिष्ट 2 - गणितीय निदर्शन",
+  "khmh1-khmh1an": "उत्तरमाला",
+  "khmh1-khmh1ps": "गणित - प्रारंभिक पृष्ठ और विषय-सूची",
+  "khmh1-khmh1sm": "पूरक पाठ्य सामग्री",
+  "khch1-khch101": "रसायन विज्ञान की कुछ मूल अवधारणाएँ",
+  "khch1-khch102": "परमाणु की संरचना",
+  "khch1-khch103": "तत्त्वों का वर्गीकरण एवं गुणधर्मों में आवर्तिता",
+  "khch1-khch104": "रासायनिक आबंधन तथा आण्विक संरचना",
+  "khch1-khch105": "ऊष्मागतिकी",
+  "khch1-khch106": "साम्यावस्था",
+  "khch1-khch1a1": "परिशिष्ट - एसआई मात्रक और संदर्भ सारणियाँ",
+  "khch1-khch1ps": "रसायन भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "khch2-khch201": {
+    "title": "अपचयोपचय अभिक्रियाएँ",
+    "chapter": "07"
+  },
+  "khch2-khch202": {
+    "title": "कार्बनिक रसायन - कुछ आधारभूत सिद्धांत तथा तकनीकें",
+    "chapter": "08"
+  },
+  "khch2-khch203": {
+    "title": "हाइड्रोकार्बन",
+    "chapter": "09"
+  },
+  "khch2-khch2an": "उत्तरमाला",
+  "khch2-khch2ps": "रसायन भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "khbo1-khbo101": "जीव जगत",
+  "khbo1-khbo102": "जीव जगत का वर्गीकरण",
+  "khbo1-khbo103": "वनस्पति जगत",
+  "khbo1-khbo104": "प्राणि जगत",
+  "khbo1-khbo105": "पुष्पी पादपों की आकारिकी",
+  "khbo1-khbo106": "पुष्पी पादपों का शारीर",
+  "khbo1-khbo107": "प्राणियों में संरचनात्मक संगठन",
+  "khbo1-khbo108": "कोशिका - जीवन की इकाई",
+  "khbo1-khbo109": "जैव अणु",
+  "khbo1-khbo110": "कोशिका चक्र और कोशिका विभाजन",
+  "khbo1-khbo111": "उच्च पादपों में प्रकाश-संश्लेषण",
+  "khbo1-khbo112": "पादप में श्वसन",
+  "khbo1-khbo113": "पादप वृद्धि एवं परिवर्धन",
+  "khbo1-khbo114": "श्वसन और गैसों का विनिमय",
+  "khbo1-khbo115": "शरीर द्रव तथा परिसंचरण",
+  "khbo1-khbo116": "उत्सर्जी उत्पाद एवं उनका निष्कासन",
+  "khbo1-khbo117": "गमन एवं संचलन",
+  "khbo1-khbo118": "तंत्रिकीय नियंत्रण एवं समन्वय",
+  "khbo1-khbo119": "रासायनिक समन्वय तथा एकीकरण",
+  "khbo1-khbo1ps": "जीव विज्ञान - प्रारंभिक पृष्ठ और विषय-सूची",
+  "khgy1-khgy101": "भारत - स्थिति",
+  "khgy1-khgy102": "संरचना तथा भूआकृति विज्ञान",
+  "khgy1-khgy103": "अपवाह तंत्र",
+  "khgy1-khgy104": "जलवायु",
+  "khgy1-khgy105": "प्राकृतिक वनस्पति",
+  "khgy1-khgy106": "प्राकृतिक संकट तथा आपदाएँ",
+  "khgy1-khgy1ps": "भारत भौतिक पर्यावरण - प्रारंभिक पृष्ठ और विषय-सूची",
+  "khgy2-khgy201": "भूगोल एक विषय के रूप में",
+  "khgy2-khgy202": "पृथ्वी की उत्पत्ति एवं विकास",
+  "khgy2-khgy203": "पृथ्वी की आंतरिक संरचना",
+  "khgy2-khgy204": "महासागरों और महाद्वीपों का वितरण",
+  "khgy2-khgy205": "भू-आकृतिक प्रक्रियाएँ",
+  "khgy2-khgy206": "भू-आकृतियाँ तथा उनका विकास",
+  "khgy2-khgy207": "वायुमंडल का संघटन तथा संरचना",
+  "khgy2-khgy208": "सौर विकिरण ऊष्मा संतुलन एवं तापमान",
+  "khgy2-khgy209": "वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ",
+  "khgy2-khgy210": "वायुमंडल में जल",
+  "khgy2-khgy211": "विश्व की जलवायु एवं जलवायु परिवर्तन",
+  "khgy2-khgy212": "महासागरीय जल",
+  "khgy2-khgy213": "महासागरीय जल संचलन",
+  "khgy2-khgy214": "जैव-विविधता एवं संरक्षण",
+  "khgy2-khgy2gl": "शब्दावली",
+  "khgy2-khgy2ps": "भौतिक भूगोल के मूल सिद्धांत - प्रारंभिक पृष्ठ और विषय-सूची",
+  "khgy3-khgy301": "मानचित्र का परिचय",
+  "khgy3-khgy302": "मानचित्र मापनी",
+  "khgy3-khgy303": "अक्षांश देशांतर और समय",
+  "khgy3-khgy304": "मानचित्र प्रक्षेप",
+  "khgy3-khgy305": "स्थलाकृतिक मानचित्र",
+  "khgy3-khgy306": "सुदूर संवेदन का परिचय",
+  "khgy3-khgy3ps": "भूगोल में प्रयोगात्मक कार्य भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "khhs1-khhs101": "लेखन कला और शहरी जीवन",
+  "khhs1-khhs102": "तीन महाद्वीपों में फैला हुआ साम्राज्य",
+  "khhs1-khhs103": "यायावर साम्राज्य",
+  "khhs1-khhs104": "तीन वर्ग",
+  "khhs1-khhs105": "बदलती हुई सांस्कृतिक परंपराएँ",
+  "khhs1-khhs106": "मूल निवासियों का विस्थापन",
+  "khhs1-khhs107": "आधुनिकीकरण के रास्ते",
+  "khhs1-khhs1ps": "विश्व इतिहास के कुछ विषय - प्रारंभिक पृष्ठ और विषय-सूची",
+  "khps1-khps101": "राजनीतिक सिद्धांत - एक परिचय",
+  "khps1-khps102": "स्वतंत्रता",
+  "khps1-khps103": "समानता",
+  "khps1-khps104": "सामाजिक न्याय",
+  "khps1-khps105": "अधिकार",
+  "khps1-khps106": "नागरिकता",
+  "khps1-khps107": "राष्ट्रवाद",
+  "khps1-khps108": "धर्मनिरपेक्षता",
+  "khps1-khps1ps": "राजनीतिक सिद्धांत - प्रारंभिक पृष्ठ और विषय-सूची",
+  "khps2-khps201": "संविधान - क्यों और कैसे",
+  "khps2-khps202": "भारतीय संविधान में अधिकार",
+  "khps2-khps203": "चुनाव और प्रतिनिधित्व",
+  "khps2-khps204": "कार्यपालिका",
+  "khps2-khps205": "विधायिका",
+  "khps2-khps206": "न्यायपालिका",
+  "khps2-khps207": "संघवाद",
+  "khps2-khps208": "स्थानीय शासन",
+  "khps2-khps209": "संविधान - एक जीवंत दस्तावेज",
+  "khps2-khps210": "संविधान का राजनीतिक दर्शन",
+  "khps2-khps2ps": "भारत का संविधान सिद्धांत और व्यवहार - प्रारंभिक पृष्ठ और विषय-सूची",
+  "khec1-khec101": "स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था",
+  "khec1-khec102": "भारतीय अर्थव्यवस्था 1950-1990",
+  "khec1-khec103": "उदारीकरण निजीकरण और वैश्वीकरण - एक समीक्षा",
+  "khec1-khec104": "भारत में मानव पूँजी का निर्माण",
+  "khec1-khec105": "ग्रामीण विकास",
+  "khec1-khec106": "रोजगार - संवृद्धि अनौपचारीकरण एवं अन्य मुद्दे",
+  "khec1-khec107": "पर्यावरण और धारणीय विकास",
+  "khec1-khec108": "भारत और इसके पड़ोसी देशों के तुलनात्मक विकास अनुभव",
+  "khec1-khec1gl": "पारिभाषिक शब्दावली",
+  "khec1-khec1ps": "भारतीय अर्थव्यवस्था का विकास - प्रारंभिक पृष्ठ और विषय-सूची",
+  "khst1-khst101": "परिचय",
+  "khst1-khst102": "आँकड़ों का संग्रह",
+  "khst1-khst103": "आँकड़ों का संगठन",
+  "khst1-khst104": "आँकड़ों का प्रस्तुतीकरण",
+  "khst1-khst105": "केंद्रीय प्रवृत्ति की माप",
+  "khst1-khst106": "सहसंबंध",
+  "khst1-khst107": "सूचकांक",
+  "khst1-khst108": "सांख्यिकीय विधियों के उपयोग",
+  "khst1-khst1ps": "अर्थशास्त्र में सांख्यिकी - प्रारंभिक पृष्ठ और विषय-सूची",
+  "kecs1-kecs101": "Computer System",
+  "kecs1-kecs102": "Encoding Schemes and Number System",
+  "kecs1-kecs103": "Emerging Trends",
+  "kecs1-kecs104": "Introduction to Problem Solving",
+  "kecs1-kecs105": "Getting Started with Python",
+  "kecs1-kecs106": "Flow of Control",
+  "kecs1-kecs107": "Functions",
+  "kecs1-kecs108": "Strings",
+  "kecs1-kecs109": "Lists",
+  "kecs1-kecs110": "Tuples and Dictionaries",
+  "kecs1-kecs111": "Societal Impact",
+  "kecs1-kecs1ps": "Computer Science - Front Matter and Contents",
+  "kebt1-kebt101": "Biotechnology - An Introduction",
+  "kebt1-kebt102": "Cellular Organelles",
+  "kebt1-kebt103": "Biomolecules",
+  "kebt1-kebt104": "Enzymes and Bioenergetics",
+  "kebt1-kebt105": "Cellular Processes",
+  "kebt1-kebt106": "Basic Principles of Inheritance",
+  "kebt1-kebt107": "Basic Processes",
+  "kebt1-kebt108": "Genetic Disorder",
+  "kebt1-kebt109": "Introduction to Bioinformatics",
+  "kebt1-kebt110": "Protein Informatics and Cheminformatics",
+  "kebt1-kebt111": "Programming and Systems Biology",
+  "kebt1-kebt112": "Tools and Techniques",
+  "kebt1-kebt1ps": "Biotechnology - Front Matter and Contents",
+  "khsy1-khsy101": {
+    "title": "समाजशास्त्र एवं समाज",
+    "chapter": "01"
+  },
+  "khsy1-khsy102": {
+    "title": "समाजशास्त्र में प्रयुक्त शब्दावली, संकल्पनाएँ एवं उनका उपयोग",
+    "chapter": "02"
+  },
+  "khsy1-khsy103": {
+    "title": "सामाजिक संस्थाओं को समझना",
+    "chapter": "03"
+  },
+  "khsy1-khsy104": {
+    "title": "संस्कृति तथा समाजीकरण",
+    "chapter": "04"
+  },
+  "khsy1-khsy105": {
+    "title": "समाजशास्त्र - अनुसंधान पद्धतियाँ",
+    "chapter": "05"
+  },
+  "khsy1-khsy1ps": {
+    "title": "समाजशास्त्र परिचय - प्रारंभिक पृष्ठ और विषय-सूची",
+    "chapter": "ps"
+  },
+  "khsy2-khsy201": {
+    "title": "समाज में सामाजिक संरचना, स्तरीकरण और सामाजिक प्रक्रियाएँ",
+    "chapter": "01"
+  },
+  "khsy2-khsy202": {
+    "title": "ग्रामीण तथा नगरीय समाज में सामाजिक परिवर्तन तथा सामाजिक व्यवस्था",
+    "chapter": "02"
+  },
+  "khsy2-khsy203": {
+    "title": "पर्यावरण और समाज",
+    "chapter": "03"
+  },
+  "khsy2-khsy204": {
+    "title": "पाश्चात्य समाजशास्त्री - एक परिचय",
+    "chapter": "04"
+  },
+  "khsy2-khsy205": {
+    "title": "भारतीय समाजशास्त्री",
+    "chapter": "05"
+  },
+  "khsy2-khsy2ps": {
+    "title": "समाज का बोध - प्रारंभिक पृष्ठ और विषय-सूची",
+    "chapter": "ps"
+  },
+  "kesy1-kesy101": {
+    "title": "Sociology and Society",
+    "chapter": "01"
+  },
+  "kesy1-kesy102": {
+    "title": "Terms, Concepts and Their Use in Sociology",
+    "chapter": "02"
+  },
+  "kesy1-kesy103": {
+    "title": "Understanding Social Institutions",
+    "chapter": "03"
+  },
+  "kesy1-kesy104": {
+    "title": "Culture and Socialisation",
+    "chapter": "04"
+  },
+  "kesy1-kesy105": {
+    "title": "Doing Sociology - Research Methods",
+    "chapter": "05"
+  },
+  "kesy1-kesy1ps": {
+    "title": "Introducing Sociology - Front Matter and Contents",
+    "chapter": "ps"
+  },
+  "kesy2-kesy201": {
+    "title": "Social Structure, Stratification and Social Processes in Society",
+    "chapter": "01"
+  },
+  "kesy2-kesy202": {
+    "title": "Social Change and Social Order in Rural and Urban Society",
+    "chapter": "02"
+  },
+  "kesy2-kesy203": {
+    "title": "Environment and Society",
+    "chapter": "03"
+  },
+  "kesy2-kesy204": {
+    "title": "Introducing Western Sociologists",
+    "chapter": "04"
+  },
+  "kesy2-kesy205": {
+    "title": "Indian Sociologists",
+    "chapter": "05"
+  },
+  "kesy2-kesy2ps": {
+    "title": "Understanding Society - Front Matter and Contents",
+    "chapter": "ps"
+  },
+  "keps2-keps201": {
+    "title": "Constitution - Why and How",
+    "chapter": "01"
+  },
+  "keps2-keps202": {
+    "title": "Rights in the Indian Constitution",
+    "chapter": "02"
+  },
+  "keps2-keps203": {
+    "title": "Election and Representation",
+    "chapter": "03"
+  },
+  "keps2-keps204": {
+    "title": "Executive",
+    "chapter": "04"
+  },
+  "keps2-keps205": {
+    "title": "Legislature",
+    "chapter": "05"
+  },
+  "keps2-keps206": {
+    "title": "Judiciary",
+    "chapter": "06"
+  },
+  "keps2-keps207": {
+    "title": "Federalism",
+    "chapter": "07"
+  },
+  "keps2-keps208": {
+    "title": "Local Governments",
+    "chapter": "08"
+  },
+  "keps2-keps209": {
+    "title": "Constitution as a Living Document",
+    "chapter": "09"
+  },
+  "keps2-keps210": {
+    "title": "The Philosophy of the Constitution",
+    "chapter": "10"
+  },
+  "keps2-keps2ps": {
+    "title": "Indian Constitution at Work - Front Matter and Contents",
+    "chapter": "ps"
+  },
+  "kest1-kest101": {
+    "title": "Introduction",
+    "chapter": "01"
+  },
+  "kest1-kest102": {
+    "title": "Collection of Data",
+    "chapter": "02"
+  },
+  "kest1-kest103": {
+    "title": "Organisation of Data",
+    "chapter": "03"
+  },
+  "kest1-kest104": {
+    "title": "Presentation of Data",
+    "chapter": "04"
+  },
+  "kest1-kest105": {
+    "title": "Measures of Central Tendency",
+    "chapter": "05"
+  },
+  "kest1-kest106": {
+    "title": "Correlation",
+    "chapter": "06"
+  },
+  "kest1-kest107": {
+    "title": "Index Numbers",
+    "chapter": "07"
+  },
+  "kest1-kest108": {
+    "title": "Use of Statistical Tools",
+    "chapter": "08"
+  },
+  "kest1-kest1ps": {
+    "title": "Statistics for Economics - Front Matter and Contents",
+    "chapter": "ps"
+  }
+}

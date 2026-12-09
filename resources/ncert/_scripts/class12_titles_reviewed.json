@@ -1,0 +1,459 @@
+{
+  "lhmh1-lhmh101": "संबंध एवं फलन",
+  "lhmh1-lhmh102": "प्रतिलोम त्रिकोणमितीय फलन",
+  "lhmh1-lhmh103": "आव्यूह",
+  "lhmh1-lhmh104": "सारणिक",
+  "lhmh1-lhmh105": "सांतत्य तथा अवकलनीयता",
+  "lhmh1-lhmh106": "अवकलज के अनुप्रयोग",
+  "lhmh1-lhmh1a1": "परिशिष्ट 1 - गणित में उपपत्तियाँ",
+  "lhmh1-lhmh1a2": "परिशिष्ट 2 - गणितीय निदर्शन",
+  "lhmh1-lhmh1an": "उत्तरमाला",
+  "lhmh1-lhmh1ps": "गणित भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhmh2-lhmh201": {
+    "title": "समाकलन",
+    "chapter": "07"
+  },
+  "lhmh2-lhmh202": {
+    "title": "समाकलनों के अनुप्रयोग",
+    "chapter": "08"
+  },
+  "lhmh2-lhmh203": {
+    "title": "अवकल समीकरण",
+    "chapter": "09"
+  },
+  "lhmh2-lhmh204": {
+    "title": "सदिश बीजगणित",
+    "chapter": "10"
+  },
+  "lhmh2-lhmh205": {
+    "title": "त्रि-विमीय ज्यामिति",
+    "chapter": "11"
+  },
+  "lhmh2-lhmh206": {
+    "title": "रैखिक प्रोग्रामन",
+    "chapter": "12"
+  },
+  "lhmh2-lhmh207": {
+    "title": "प्रायिकता",
+    "chapter": "13"
+  },
+  "lhmh2-lhmh2ps": "गणित भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhph1-lhph101": "वैद्युत आवेश तथा क्षेत्र",
+  "lhph1-lhph102": "स्थिरवैद्युत विभव तथा धारिता",
+  "lhph1-lhph103": "विद्युत धारा",
+  "lhph1-lhph104": "गतिमान आवेश और चुंबकत्व",
+  "lhph1-lhph105": "चुंबकत्व एवं द्रव्य",
+  "lhph1-lhph106": "वैद्युतचुंबकीय प्रेरण",
+  "lhph1-lhph107": "प्रत्यावर्ती धारा",
+  "lhph1-lhph108": "वैद्युतचुंबकीय तरंगें",
+  "lhph1-lhph1an": "उत्तर",
+  "lhph1-lhph1ps": "भौतिकी भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhph2-lhph201": {
+    "title": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+    "chapter": "09"
+  },
+  "lhph2-lhph202": {
+    "title": "तरंग-प्रकाशिकी",
+    "chapter": "10"
+  },
+  "lhph2-lhph203": {
+    "title": "विकिरण तथा द्रव्य की द्वैत प्रकृति",
+    "chapter": "11"
+  },
+  "lhph2-lhph204": {
+    "title": "परमाणु",
+    "chapter": "12"
+  },
+  "lhph2-lhph205": {
+    "title": "नाभिक",
+    "chapter": "13"
+  },
+  "lhph2-lhph206": {
+    "title": "अर्धचालक इलेक्ट्रॉनिकी - पदार्थ युक्तियाँ तथा सरल परिपथ",
+    "chapter": "14"
+  },
+  "lhph2-lhph2an": "परिशिष्ट और उत्तर",
+  "lhph2-lhph2ps": "भौतिकी भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhch1-lhch101": "विलयन",
+  "lhch1-lhch102": "वैद्युतरसायन",
+  "lhch1-lhch103": "रासायनिक बलगतिकी",
+  "lhch1-lhch104": "d- एवं f-ब्लॉक के तत्व",
+  "lhch1-lhch105": "उपसहसंयोजन यौगिक",
+  "lhch1-lhch1a1": "परिशिष्ट - तत्त्व परमाणु-संख्या और मोलर-द्रव्यमान",
+  "lhch1-lhch1an": "कुछ अभ्यासार्थ प्रश्नों के उत्तर",
+  "lhch1-lhch1ps": "रसायन भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhch2-lhch201": {
+    "title": "हैलोऐल्केन तथा हैलोऐरीन",
+    "chapter": "06"
+  },
+  "lhch2-lhch202": {
+    "title": "ऐल्कोहॉल फ़ीनॉल एवं ईथर",
+    "chapter": "07"
+  },
+  "lhch2-lhch203": {
+    "title": "ऐल्डिहाइड कीटोन एवं कार्बोक्सिलिक अम्ल",
+    "chapter": "08"
+  },
+  "lhch2-lhch204": {
+    "title": "ऐमीन",
+    "chapter": "09"
+  },
+  "lhch2-lhch205": {
+    "title": "जैव-अणु",
+    "chapter": "10"
+  },
+  "lhch2-lhch2an": "कुछ अभ्यासार्थ प्रश्नों के उत्तर",
+  "lhch2-lhch2ps": "रसायन भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhhs1-lhhs101": "ईंटें मनके तथा अस्थियाँ - हड़प्पा सभ्यता",
+  "lhhs1-lhhs102": "राजा किसान और नगर - आरंभिक राज्य और अर्थव्यवस्थाएँ",
+  "lhhs1-lhhs103": "बंधुत्व जाति तथा वर्ग - आरंभिक समाज",
+  "lhhs1-lhhs104": "विचारक विश्वास और इमारतें - सांस्कृतिक विकास",
+  "lhhs1-lhhs1ps": "भारतीय इतिहास के कुछ विषय भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhhs2-lhhs201": {
+    "title": "यात्रियों के नजरिए - समाज के बारे में उनकी समझ",
+    "chapter": "05"
+  },
+  "lhhs2-lhhs202": {
+    "title": "भक्ति-सूफी परंपराएँ",
+    "chapter": "06"
+  },
+  "lhhs2-lhhs203": {
+    "title": "एक साम्राज्य की राजधानी - विजयनगर",
+    "chapter": "07"
+  },
+  "lhhs2-lhhs204": {
+    "title": "किसान जमींदार और राज्य",
+    "chapter": "08"
+  },
+  "lhhs2-lhhs2ps": "भारतीय इतिहास के कुछ विषय भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhhs3-lhhs301": {
+    "title": "उपनिवेशवाद और देहात",
+    "chapter": "09"
+  },
+  "lhhs3-lhhs302": {
+    "title": "विद्रोही और राज",
+    "chapter": "10"
+  },
+  "lhhs3-lhhs303": {
+    "title": "महात्मा गाँधी और राष्ट्रीय आंदोलन",
+    "chapter": "11"
+  },
+  "lhhs3-lhhs304": {
+    "title": "संविधान का निर्माण",
+    "chapter": "12"
+  },
+  "lhhs3-lhhs3ps": "भारतीय इतिहास के कुछ विषय भाग 3 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhgy1-lhgy101": "मानव भूगोल - प्रकृति एवं विषय क्षेत्र",
+  "lhgy1-lhgy102": "विश्व जनसंख्या - वितरण घनत्व और वृद्धि",
+  "lhgy1-lhgy103": "मानव विकास",
+  "lhgy1-lhgy104": "प्राथमिक क्रियाएँ",
+  "lhgy1-lhgy105": "द्वितीयक क्रियाएँ",
+  "lhgy1-lhgy106": "तृतीयक और चतुर्थ क्रियाकलाप",
+  "lhgy1-lhgy107": "परिवहन एवं संचार",
+  "lhgy1-lhgy108": "अंतर्राष्ट्रीय व्यापार",
+  "lhgy1-lhgy1a1": "परिशिष्ट - मानव विकास सूचकांक",
+  "lhgy1-lhgy1gl": "शब्दावली",
+  "lhgy1-lhgy1ps": "मानव भूगोल के मूल सिद्धांत - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhgy2-lhgy201": "जनसंख्या - वितरण घनत्व वृद्धि और संघटन",
+  "lhgy2-lhgy202": "मानव बस्तियाँ",
+  "lhgy2-lhgy203": "भूसंसाधन तथा कृषि",
+  "lhgy2-lhgy204": "जल-संसाधन",
+  "lhgy2-lhgy205": "खनिज तथा ऊर्जा संसाधन",
+  "lhgy2-lhgy206": "भारत के संदर्भ में नियोजन और सततपोषणीय विकास",
+  "lhgy2-lhgy207": "परिवहन तथा संचार",
+  "lhgy2-lhgy208": "अंतर्राष्ट्रीय व्यापार",
+  "lhgy2-lhgy209": "भौगोलिक परिप्रेक्ष्य में चयनित कुछ मुद्दे एवं समस्याएँ",
+  "lhgy2-lhgy2a1": "परिशिष्ट शब्दावली और संदर्भ पुस्तकें",
+  "lhgy2-lhgy2ps": "भारत लोग और अर्थव्यवस्था - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhgy3-lhgy301": "आँकड़े - स्रोत और संकलन",
+  "lhgy3-lhgy302": "आँकड़ों का प्रक्रमण",
+  "lhgy3-lhgy303": "आँकड़ों का आलेखी निरूपण",
+  "lhgy3-lhgy304": "स्थानिक सूचना प्रौद्योगिकी",
+  "lhgy3-lhgy3ps": "भूगोल में प्रयोगात्मक कार्य भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhps1-lhps101": "दो ध्रुवीयता का अंत",
+  "lhps1-lhps102": "सत्ता के समकालीन केंद्र",
+  "lhps1-lhps103": "समकालीन दक्षिण एशिया",
+  "lhps1-lhps104": "अंतर्राष्ट्रीय संगठन",
+  "lhps1-lhps105": "समकालीन विश्व में सुरक्षा",
+  "lhps1-lhps106": "पर्यावरण और प्राकृतिक संसाधन",
+  "lhps1-lhps107": "वैश्वीकरण",
+  "lhps1-lhps1ps": "समकालीन विश्व राजनीति - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhps2-lhps201": "राष्ट्र-निर्माण की चुनौतियाँ",
+  "lhps2-lhps202": "एक दल के प्रभुत्व का दौर",
+  "lhps2-lhps203": "नियोजित विकास की राजनीति",
+  "lhps2-lhps204": "भारत के विदेश संबंध",
+  "lhps2-lhps205": "कांग्रेस प्रणाली - चुनौतियाँ और पुनर्स्थापना",
+  "lhps2-lhps206": "लोकतांत्रिक व्यवस्था का संकट",
+  "lhps2-lhps207": "क्षेत्रीय आकांक्षाएँ",
+  "lhps2-lhps208": "भारतीय राजनीति - नए बदलाव",
+  "lhps2-lhps2ps": "स्वतंत्र भारत में राजनीति - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhec2-lhec201": "परिचय",
+  "lhec2-lhec202": "उपभोक्ता के व्यवहार का सिद्धांत",
+  "lhec2-lhec203": "उत्पादन तथा लागत",
+  "lhec2-lhec204": "पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत",
+  "lhec2-lhec205": "बाजार संतुलन",
+  "lhec2-lhec2gl": "शब्दावली",
+  "lhec2-lhec2ps": "व्यष्टि अर्थशास्त्र एक परिचय - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhec1-lhec101": "परिचय",
+  "lhec1-lhec102": "राष्ट्रीय आय का लेखांकन",
+  "lhec1-lhec103": "मुद्रा और बैंकिंग",
+  "lhec1-lhec104": "आय और रोजगार के निर्धारण",
+  "lhec1-lhec105": "सरकारी बजट एवं अर्थव्यवस्था",
+  "lhec1-lhec106": "खुली अर्थव्यवस्था समष्टि अर्थशास्त्र",
+  "lhec1-lhec1gs": "शब्दावली",
+  "lhec1-lhec1ps": "समष्टि अर्थशास्त्र एक परिचय - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lhbo1-lhbo101": "पुष्पी पादपों में लैंगिक प्रजनन",
+  "lhbo1-lhbo102": "मानव जनन",
+  "lhbo1-lhbo103": "जनन स्वास्थ्य",
+  "lhbo1-lhbo104": "वंशागति तथा विविधता के सिद्धांत",
+  "lhbo1-lhbo105": "वंशागति के आणविक आधार",
+  "lhbo1-lhbo106": "विकास",
+  "lhbo1-lhbo107": "मानव स्वास्थ्य तथा रोग",
+  "lhbo1-lhbo108": "मानव कल्याण में सूक्ष्मजीव",
+  "lhbo1-lhbo109": "जैव प्रौद्योगिकी - सिद्धांत व प्रक्रम",
+  "lhbo1-lhbo110": "जैव प्रौद्योगिकी एवं उसके उपयोग",
+  "lhbo1-lhbo111": "जीव और समष्टियाँ",
+  "lhbo1-lhbo112": "पारितंत्र",
+  "lhbo1-lhbo113": "जैव-विविधता एवं संरक्षण",
+  "lhbo1-lhbo1ps": "जीव विज्ञान - प्रारंभिक पृष्ठ और विषय-सूची",
+  "lebt1-lebt101": "An Overview of Recombinant DNA Technology",
+  "lebt1-lebt102": "Host-Vector System",
+  "lebt1-lebt103": "Gene Cloning",
+  "lebt1-lebt104": "Applications of Recombinant DNA Technology",
+  "lebt1-lebt105": "Genome Technology and Engineering",
+  "lebt1-lebt106": "Microbial Culture",
+  "lebt1-lebt107": "Plant Tissue Culture",
+  "lebt1-lebt108": "Animal Cell Culture",
+  "lebt1-lebt109": "Stem Cell Culture and Organ Culture",
+  "lebt1-lebt110": "Bioprocessing and Biomanufacturing",
+  "lebt1-lebt111": "Bioremediation",
+  "lebt1-lebt112": "Recent Innovations in Biotechnology",
+  "lebt1-lebt113": "Entrepreneurship",
+  "lebt1-lebt1ps": "Biotechnology - Front Matter and Contents",
+  "lecs1-lecs101": "Exception Handling in Python",
+  "lecs1-lecs102": "File Handling in Python",
+  "lecs1-lecs103": "Stack",
+  "lecs1-lecs104": "Queue",
+  "lecs1-lecs105": "Sorting",
+  "lecs1-lecs106": "Searching",
+  "lecs1-lecs107": "Understanding Data",
+  "lecs1-lecs108": "Database Concepts",
+  "lecs1-lecs109": "Structured Query Language (SQL)",
+  "lecs1-lecs110": "Computer Networks",
+  "lecs1-lecs111": "Data Communication",
+  "lecs1-lecs112": "Security Aspects",
+  "lecs1-lecs113": "Project Based Learning",
+  "lecs1-lecs1ps": "Computer Science - Front Matter and Contents",
+  "lhsy1-lhsy101": {
+    "title": "भारतीय समाज - एक परिचय",
+    "chapter": "01"
+  },
+  "lhsy1-lhsy102": {
+    "title": "भारतीय समाज की जनसांख्यिकीय संरचना",
+    "chapter": "02"
+  },
+  "lhsy1-lhsy103": {
+    "title": "सामाजिक संस्थाएँ - निरंतरता एवं परिवर्तन",
+    "chapter": "03"
+  },
+  "lhsy1-lhsy104": {
+    "title": "बाज़ार एक सामाजिक संस्था के रूप में",
+    "chapter": "04"
+  },
+  "lhsy1-lhsy105": {
+    "title": "सामाजिक विषमता एवं बहिष्कार के स्वरूप",
+    "chapter": "05"
+  },
+  "lhsy1-lhsy106": {
+    "title": "सांस्कृतिक विविधता की चुनौतियाँ",
+    "chapter": "06"
+  },
+  "lhsy1-lhsy107": {
+    "title": "परियोजना कार्य के लिए सुझाव",
+    "chapter": "07"
+  },
+  "lhsy1-lhsy1ps": {
+    "title": "भारतीय समाज - प्रारंभिक पृष्ठ और विषय-सूची",
+    "chapter": "ps"
+  },
+  "lhsy1-lhsy1gl": {
+    "title": "भारतीय समाज - शब्दावली",
+    "chapter": "gl"
+  },
+  "lhsy2-lhsy201": {
+    "title": "संरचनात्मक परिवर्तन",
+    "chapter": "01"
+  },
+  "lhsy2-lhsy202": {
+    "title": "सांस्कृतिक परिवर्तन",
+    "chapter": "02"
+  },
+  "lhsy2-lhsy203": {
+    "title": "संविधान एवं सामाजिक परिवर्तन",
+    "chapter": "03"
+  },
+  "lhsy2-lhsy204": {
+    "title": "ग्रामीण समाज में विकास एवं परिवर्तन",
+    "chapter": "04"
+  },
+  "lhsy2-lhsy205": {
+    "title": "औद्योगिक समाज में परिवर्तन और विकास",
+    "chapter": "05"
+  },
+  "lhsy2-lhsy206": {
+    "title": "भूमंडलीकरण और सामाजिक परिवर्तन",
+    "chapter": "06"
+  },
+  "lhsy2-lhsy207": {
+    "title": "जनसंपर्क साधन और जनसंचार",
+    "chapter": "07"
+  },
+  "lhsy2-lhsy208": {
+    "title": "सामाजिक आंदोलन",
+    "chapter": "08"
+  },
+  "lhsy2-lhsy2ps": {
+    "title": "भारत में सामाजिक परिवर्तन एवं विकास - प्रारंभिक पृष्ठ और विषय-सूची",
+    "chapter": "ps"
+  },
+  "lhsy2-lhsy2gl": {
+    "title": "भारत में सामाजिक परिवर्तन एवं विकास - शब्दावली",
+    "chapter": "gl"
+  },
+  "lehs1-lehs101": {
+    "title": "Bricks, Beads and Bones - The Harappan Civilisation",
+    "chapter": "01"
+  },
+  "lehs1-lehs102": {
+    "title": "Kings, Farmers and Towns - Early States and Economies",
+    "chapter": "02"
+  },
+  "lehs1-lehs103": {
+    "title": "Kinship, Caste and Class - Early Societies",
+    "chapter": "03"
+  },
+  "lehs1-lehs104": {
+    "title": "Thinkers, Beliefs and Buildings - Cultural Developments",
+    "chapter": "04"
+  },
+  "lehs1-lehs1ps": {
+    "title": "Themes in Indian History Part I - Front Matter and Contents",
+    "chapter": "ps"
+  },
+  "lehs2-lehs201": {
+    "title": "Through the Eyes of Travellers - Perceptions of Society",
+    "chapter": "05"
+  },
+  "lehs2-lehs202": {
+    "title": "Bhakti-Sufi Traditions - Changes in Religious Beliefs and Devotional Texts",
+    "chapter": "06"
+  },
+  "lehs2-lehs203": {
+    "title": "An Imperial Capital - Vijayanagara",
+    "chapter": "07"
+  },
+  "lehs2-lehs204": {
+    "title": "Peasants, Zamindars and the State - Agrarian Society and the Mughal Empire",
+    "chapter": "08"
+  },
+  "lehs2-lehs2ps": {
+    "title": "Themes in Indian History Part II - Front Matter and Contents",
+    "chapter": "ps"
+  },
+  "lehs3-lehs301": {
+    "title": "Colonialism and the Countryside - Exploring Official Archives",
+    "chapter": "09"
+  },
+  "lehs3-lehs302": {
+    "title": "Rebels and the Raj - The Revolt of 1857 and Its Representations",
+    "chapter": "10"
+  },
+  "lehs3-lehs303": {
+    "title": "Mahatma Gandhi and the Nationalist Movement - Civil Disobedience and Beyond",
+    "chapter": "11"
+  },
+  "lehs3-lehs304": {
+    "title": "Framing the Constitution - The Beginning of a New Era",
+    "chapter": "12"
+  },
+  "lehs3-lehs3ps": {
+    "title": "Themes in Indian History Part III - Front Matter and Contents",
+    "chapter": "ps"
+  },
+  "lesy1-lesy101": {
+    "title": "Introducing Indian Society",
+    "chapter": "01"
+  },
+  "lesy1-lesy102": {
+    "title": "The Demographic Structure of the Indian Society",
+    "chapter": "02"
+  },
+  "lesy1-lesy103": {
+    "title": "Social Institutions - Continuity and Change",
+    "chapter": "03"
+  },
+  "lesy1-lesy104": {
+    "title": "The Market as a Social Institution",
+    "chapter": "04"
+  },
+  "lesy1-lesy105": {
+    "title": "Patterns of Social Inequality and Exclusion",
+    "chapter": "05"
+  },
+  "lesy1-lesy106": {
+    "title": "The Challenges of Cultural Diversity",
+    "chapter": "06"
+  },
+  "lesy1-lesy107": {
+    "title": "Suggestions for Project Work",
+    "chapter": "07"
+  },
+  "lesy1-lesy1ps": {
+    "title": "Indian Society - Front Matter and Contents",
+    "chapter": "ps"
+  },
+  "lesy1-lesy1gs": {
+    "title": "Indian Society - Glossary",
+    "chapter": "gl"
+  },
+  "lesy2-lesy201": {
+    "title": "Structural Change",
+    "chapter": "01"
+  },
+  "lesy2-lesy202": {
+    "title": "Cultural Change",
+    "chapter": "02"
+  },
+  "lesy2-lesy203": {
+    "title": "The Constitution and Social Change",
+    "chapter": "03"
+  },
+  "lesy2-lesy204": {
+    "title": "Change and Development in Rural Society",
+    "chapter": "04"
+  },
+  "lesy2-lesy205": {
+    "title": "Change and Development in Industrial Society",
+    "chapter": "05"
+  },
+  "lesy2-lesy206": {
+    "title": "Globalisation and Social Change",
+    "chapter": "06"
+  },
+  "lesy2-lesy207": {
+    "title": "Mass Media and Communications",
+    "chapter": "07"
+  },
+  "lesy2-lesy208": {
+    "title": "Social Movements",
+    "chapter": "08"
+  },
+  "lesy2-lesy2ps": {
+    "title": "Social Change and Development in India - Front Matter and Contents",
+    "chapter": "ps"
+  },
+  "lesy2-lesy2gl": {
+    "title": "Social Change and Development in India - Glossary",
+    "chapter": "gl"
+  }
+}

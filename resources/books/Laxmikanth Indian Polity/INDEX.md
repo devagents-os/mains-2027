@@ -1,0 +1,114 @@
+# Indian Polity - M. Laxmikanth - Sixth Edition
+
+> **Extraction limits** Mathematical layout and private-use symbols require the linked original PDF.
+
+- [Front Matter](001%20-%20Front%20Matter.md) · PDF pages 1–11
+- [Preface to the Sixth Edition](002%20-%20Preface%20to%20the%20Sixth%20Edition.md) · PDF pages 12–13
+- [Preface to the First Edition](003%20-%20Preface%20to%20the%20First%20Edition.md) · PDF pages 14–14
+- [Acknowledgements](004%20-%20Acknowledgements.md) · PDF pages 15–15
+- [Year-Wise Break-up of the UPSC Questions on Indian Polity (General Studies—Prelims)](005%20-%20Year-Wise%20Break-up%20of%20the%20UPSC%20Questions%20on%20Indian%20Polity%20%28General%20Studies%E2%80%94Prelims%29.md) · PDF pages 16–17
+- [Year-Wise Break-up of the UPSC Marks on Indian Polity (General Studies—Mains)](006%20-%20Year-Wise%20Break-up%20of%20the%20UPSC%20Marks%20on%20Indian%20Polity%20%28General%20Studies%E2%80%94Mains%29.md) · PDF pages 18–19
+- [About the Civil Services Examination](007%20-%20About%20the%20Civil%20Services%20Examination.md) · PDF pages 20–45
+- [List of Tables](008%20-%20List%20of%20Tables.md) · PDF pages 46–50
+- [Part-I: Constitutional Framework](009%20-%20Part-I-%20Constitutional%20Framework.md) · PDF pages 51–51
+- [1 Historical Background](010%20-%201%20Historical%20Background.md) · PDF pages 52–70
+- [2 Making of the Constitution](011%20-%202%20Making%20of%20the%20Constitution.md) · PDF pages 71–92
+- [3 Salient Features of the Constitution](012%20-%203%20Salient%20Features%20of%20the%20Constitution.md) · PDF pages 93–122
+- [4 Preamble of the Constitution](013%20-%204%20Preamble%20of%20the%20Constitution.md) · PDF pages 123–137
+- [5 Union and its Territory](014%20-%205%20Union%20and%20its%20Territory.md) · PDF pages 138–163
+- [6 Citizenship](015%20-%206%20Citizenship.md) · PDF pages 164–187
+- [7 Fundamental Rights](016%20-%207%20Fundamental%20Rights.md) · PDF pages 188–250
+- [8 Directive Principles of State Policy](017%20-%208%20Directive%20Principles%20of%20State%20Policy.md) · PDF pages 251–274
+- [9 Fundamental Duties](018%20-%209%20Fundamental%20Duties.md) · PDF pages 275–283
+- [10 Amendment of the Constitution](019%20-%2010%20Amendment%20of%20the%20Constitution.md) · PDF pages 284–291
+- [11 Basic Structure of the Constitution](020%20-%2011%20Basic%20Structure%20of%20the%20Constitution.md) · PDF pages 292–300
+- [Part-II: System of Government](021%20-%20Part-II-%20System%20of%20Government.md) · PDF pages 301–301
+- [12 Parliamentary System](022%20-%2012%20Parliamentary%20System.md) · PDF pages 302–314
+- [13 Federal System](023%20-%2013%20Federal%20System.md) · PDF pages 315–327
+- [14 Centre–State Relations](024%20-%2014%20Centre%E2%80%93State%20Relations.md) · PDF pages 328–371
+- [15 Inter-State Relations](025%20-%2015%20Inter-State%20Relations.md) · PDF pages 372–384
+- [16 Emergency Provisions](026%20-%2016%20Emergency%20Provisions.md) · PDF pages 385–411
+- [Part-III: Central Government](027%20-%20Part-III-%20Central%20Government.md) · PDF pages 412–412
+- [17 President](028%20-%2017%20President.md) · PDF pages 413–441
+- [18 Vice-President](029%20-%2018%20Vice-President.md) · PDF pages 442–452
+- [19 Prime Minister](030%20-%2019%20Prime%20Minister.md) · PDF pages 453–464
+- [20 Central Council of Ministers](031%20-%2020%20Central%20Council%20of%20Ministers.md) · PDF pages 465–483
+- [21 Cabinet Committees](032%20-%2021%20Cabinet%20Committees.md) · PDF pages 484–489
+- [22 Parliament](033%20-%2022%20Parliament.md) · PDF pages 490–577
+- [23 Parliamentary Committees](034%20-%2023%20Parliamentary%20Committees.md) · PDF pages 578–599
+- [24 Parliamentary Forums](035%20-%2024%20Parliamentary%20Forums.md) · PDF pages 600–607
+- [25 Parliamentary Group](036%20-%2025%20Parliamentary%20Group.md) · PDF pages 608–615
+- [26 Supreme Court](037%20-%2026%20Supreme%20Court.md) · PDF pages 616–640
+- [27 Judicial Review](038%20-%2027%20Judicial%20Review.md) · PDF pages 641–652
+- [28 Judicial Activism](039%20-%2028%20Judicial%20Activism.md) · PDF pages 653–665
+- [29 Public Interest Litigation](040%20-%2029%20Public%20Interest%20Litigation.md) · PDF pages 666–674
+- [Part-IV: State Government](041%20-%20Part-IV-%20State%20Government.md) · PDF pages 675–675
+- [30 Governor](042%20-%2030%20Governor.md) · PDF pages 676–697
+- [31 Chief Minister](043%20-%2031%20Chief%20Minister.md) · PDF pages 698–705
+- [32 State Council of Ministers](044%20-%2032%20State%20Council%20of%20Ministers.md) · PDF pages 706–717
+- [33 State Legislature](045%20-%2033%20State%20Legislature.md) · PDF pages 718–759
+- [34 High Court](046%20-%2034%20High%20Court.md) · PDF pages 760–780
+- [35 Tribunals](047%20-%2035%20Tribunals.md) · PDF pages 781–788
+- [36 Subordinate Courts](048%20-%2036%20Subordinate%20Courts.md) · PDF pages 789–808
+- [37 Special Provisions for Some States](049%20-%2037%20Special%20Provisions%20for%20Some%20States.md) · PDF pages 809–820
+- [Part-V: Local Government](050%20-%20Part-V-%20Local%20Government.md) · PDF pages 821–821
+- [38 Panchayati Raj](051%20-%2038%20Panchayati%20Raj.md) · PDF pages 822–857
+- [39 Municipalities](052%20-%2039%20Municipalities.md) · PDF pages 858–884
+- [Part-VI: Union Territories and Special Areas](053%20-%20Part-VI-%20Union%20Territories%20and%20Special%20Areas.md) · PDF pages 885–885
+- [40 Union Territories](054%20-%2040%20Union%20Territories.md) · PDF pages 886–896
+- [41 Scheduled and Tribal Areas](055%20-%2041%20Scheduled%20and%20Tribal%20Areas.md) · PDF pages 897–905
+- [Part-VII: Constitutional Bodies](056%20-%20Part-VII-%20Constitutional%20Bodies.md) · PDF pages 906–906
+- [42 Election Commission](057%20-%2042%20Election%20Commission.md) · PDF pages 907–914
+- [43 Union Public Service Commission](058%20-%2043%20Union%20Public%20Service%20Commission.md) · PDF pages 915–924
+- [44 State Public Service Commission](059%20-%2044%20State%20Public%20Service%20Commission.md) · PDF pages 925–934
+- [45 Finance Commission](060%20-%2045%20Finance%20Commission.md) · PDF pages 935–940
+- [46 Goods and Services Tax Council](061%20-%2046%20Goods%20and%20Services%20Tax%20Council.md) · PDF pages 941–946
+- [47 National Commission for SCs](062%20-%2047%20National%20Commission%20for%20SCs.md) · PDF pages 947–952
+- [48 National Commission for STs](063%20-%2048%20National%20Commission%20for%20STs.md) · PDF pages 953–958
+- [49 National Commission for BCs](064%20-%2049%20National%20Commission%20for%20BCs.md) · PDF pages 959–962
+- [50 Special Officer for Linguistic Minorities](065%20-%2050%20Special%20Officer%20for%20Linguistic%20Minorities.md) · PDF pages 963–968
+- [51 Comptroller and Auditor General of India](066%20-%2051%20Comptroller%20and%20Auditor%20General%20of%20India.md) · PDF pages 969–978
+- [52 Attorney General of India](067%20-%2052%20Attorney%20General%20of%20India.md) · PDF pages 979–984
+- [53 Advocate General of the State](068%20-%2053%20Advocate%20General%20of%20the%20State.md) · PDF pages 985–989
+- [Part-VIII: Non-Constitutional Bodies](069%20-%20Part-VIII-%20Non-Constitutional%20Bodies.md) · PDF pages 990–990
+- [54 NITI Aayog](070%20-%2054%20NITI%20Aayog.md) · PDF pages 991–1016
+- [55 National Human Rights Commission](071%20-%2055%20National%20Human%20Rights%20Commission.md) · PDF pages 1017–1025
+- [56 State Human Rights Commission](072%20-%2056%20State%20Human%20Rights%20Commission.md) · PDF pages 1026–1033
+- [57 Central Information Commission](073%20-%2057%20Central%20Information%20Commission.md) · PDF pages 1034–1041
+- [58 State Information Commission](074%20-%2058%20State%20Information%20Commission.md) · PDF pages 1042–1048
+- [59 Central Vigilance Commission](075%20-%2059%20Central%20Vigilance%20Commission.md) · PDF pages 1049–1059
+- [60 Central Bureau of Investigation](076%20-%2060%20Central%20Bureau%20of%20Investigation.md) · PDF pages 1060–1069
+- [61 Lokpal and Lokayuktas](077%20-%2061%20Lokpal%20and%20Lokayuktas.md) · PDF pages 1070–1083
+- [62 National Investigation Agency](078%20-%2062%20National%20Investigation%20Agency.md) · PDF pages 1084–1090
+- [63 National Disaster Management Authority](079%20-%2063%20National%20Disaster%20Management%20Authority.md) · PDF pages 1091–1098
+- [Part-IX: Other Constitutional Dimensions](080%20-%20Part-IX-%20Other%20Constitutional%20Dimensions.md) · PDF pages 1099–1099
+- [64 Co-operative Societies](081%20-%2064%20Co-operative%20Societies.md) · PDF pages 1100–1108
+- [65 Official Language](082%20-%2065%20Official%20Language.md) · PDF pages 1109–1123
+- [66 Public Services](083%20-%2066%20Public%20Services.md) · PDF pages 1124–1132
+- [67 Rights and Liabilities of the Government](084%20-%2067%20Rights%20and%20Liabilities%20of%20the%20Government.md) · PDF pages 1133–1143
+- [68 Special Provisions Relating to Certain Classes](085%20-%2068%20Special%20Provisions%20Relating%20to%20Certain%20Classes.md) · PDF pages 1144–1151
+- [Part-X: Political Dynamics](086%20-%20Part-X-%20Political%20Dynamics.md) · PDF pages 1152–1152
+- [69 Political Parties](087%20-%2069%20Political%20Parties.md) · PDF pages 1153–1170
+- [70 Role of Regional Parties](088%20-%2070%20Role%20of%20Regional%20Parties.md) · PDF pages 1171–1178
+- [71 Elections](089%20-%2071%20Elections.md) · PDF pages 1179–1200
+- [72 Election Laws](090%20-%2072%20Election%20Laws.md) · PDF pages 1201–1208
+- [73 Electoral Reforms](091%20-%2073%20Electoral%20Reforms.md) · PDF pages 1209–1230
+- [74 Voting Behaviour](092%20-%2074%20Voting%20Behaviour.md) · PDF pages 1231–1239
+- [75 Coalition Government](093%20-%2075%20Coalition%20Government.md) · PDF pages 1240–1247
+- [76 Anti-Defection Law](094%20-%2076%20Anti-Defection%20Law.md) · PDF pages 1248–1255
+- [77 Pressure Groups](095%20-%2077%20Pressure%20Groups.md) · PDF pages 1256–1263
+- [78 National Integration](096%20-%2078%20National%20Integration.md) · PDF pages 1264–1275
+- [79 Foreign Policy](097%20-%2079%20Foreign%20Policy.md) · PDF pages 1276–1291
+- [Part-XI: Working of the Constitution](098%20-%20Part-XI-%20Working%20of%20the%20Constitution.md) · PDF pages 1292–1292
+- [80 National Commission to Review the Working of the Constitution](099%20-%2080%20National%20Commission%20to%20Review%20the%20Working%20of%20the%20Constitution.md) · PDF pages 1293–1325
+- [Appendices](100%20-%20Appendices.md) · PDF pages 1326–1326
+- [Appendix I: Articles of the Constitution (1–395)](101%20-%20Appendix%20I-%20Articles%20of%20the%20Constitution%20%281%E2%80%93395%29.md) · PDF pages 1327–1371
+- [Appendix II: Subjects of Union, State and Concurrent Lists](102%20-%20Appendix%20II-%20Subjects%20of%20Union%2C%20State%20and%20Concurrent%20Lists.md) · PDF pages 1372–1382
+- [Appendix III: Table of Precedence](103%20-%20Appendix%20III-%20Table%20of%20Precedence.md) · PDF pages 1383–1386
+- [Appendix IV: Constitutional Amendments at a Glance](104%20-%20Appendix%20IV-%20Constitutional%20Amendments%20at%20a%20Glance.md) · PDF pages 1387–1408
+- [Appendix V: Presidents, Vice-Presidents, Prime Ministers, etc.](105%20-%20Appendix%20V-%20Presidents%2C%20Vice-Presidents%2C%20Prime%20Ministers%2C%20etc.md) · PDF pages 1409–1417
+- [Appendix VI: Chairpersons of the National Commissions](106%20-%20Appendix%20VI-%20Chairpersons%20of%20the%20National%20Commissions.md) · PDF pages 1418–1426
+- [Appendix VII: UPSC Questions on Indian Polity (General Studies—Prelims 2010–2019)](107%20-%20Appendix%20VII-%20UPSC%20Questions%20on%20Indian%20Polity%20%28General%20Studies%E2%80%94Prelims%202010%E2%80%932019%29.md) · PDF pages 1427–1476
+- [Appendix VIII: Practice Questions on Indian Polity (General Studies—Prelims)](108%20-%20Appendix%20VIII-%20Practice%20Questions%20on%20Indian%20Polity%20%28General%20Studies%E2%80%94Prelims%29.md) · PDF pages 1477–1505
+- [Appendix IX: UPSC Questions on Indian Polity (General Studies—Mains 2010–2019)](109%20-%20Appendix%20IX-%20UPSC%20Questions%20on%20Indian%20Polity%20%28General%20Studies%E2%80%94Mains%202010%E2%80%932019%29.md) · PDF pages 1506–1523
+- [Appendix X: Practice Questions on Indian Polity (General Studies—Mains)](110%20-%20Appendix%20X-%20Practice%20Questions%20on%20Indian%20Polity%20%28General%20Studies%E2%80%94Mains%29.md) · PDF pages 1524–1547

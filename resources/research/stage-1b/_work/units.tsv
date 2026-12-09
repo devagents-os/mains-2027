@@ -1,0 +1,706 @@
+unit	book	title	path	pages	lang
+jhss2-01	jhss2	विकास	ncert/Class 10/Economics/jhss2 - 01 - विकास.md	16	Hindi
+jhss2-02	jhss2	भारतीय अर्थव्यवस्था के क्षेत्रक	ncert/Class 10/Economics/jhss2 - 02 - भारतीय अर्थव्यवस्था के क्षेत्रक.md	20	Hindi
+jhss2-03	jhss2	मुद्रा और साख	ncert/Class 10/Economics/jhss2 - 03 - मुद्रा और साख.md	16	Hindi
+jhss2-04	jhss2	वैश्वीकरण और भारतीय अर्थव्यवस्था	ncert/Class 10/Economics/jhss2 - 04 - वैश्वीकरण और भारतीय अर्थव्यवस्था.md	20	Hindi
+jhss2-05	jhss2	उपभोक्ता अधिकार	ncert/Class 10/Economics/jhss2 - 05 - उपभोक्ता अधिकार.md	19	Hindi
+jhss2-ps	jhss2	आर्थिक विकास की समझ - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 10/Economics/jhss2 - ps - आर्थिक विकास की समझ - प्रारंभिक पृष्ठ और विषय-सूची.md	13	Hindi
+jhss1-01	jhss1	संसाधन एवं विकास	ncert/Class 10/Geography/jhss1 - 01 - संसाधन एवं विकास.md	12	Hindi
+jhss1-02	jhss1	वन एवं वन्य जीव संसाधन	ncert/Class 10/Geography/jhss1 - 02 - वन एवं वन्य जीव संसाधन.md	6	Hindi
+jhss1-03	jhss1	जल संसाधन	ncert/Class 10/Geography/jhss1 - 03 - जल संसाधन.md	11	Hindi
+jhss1-04	jhss1	कृषि	ncert/Class 10/Geography/jhss1 - 04 - कृषि.md	12	Hindi
+jhss1-05	jhss1	खनिज तथा ऊर्जा संसाधन	ncert/Class 10/Geography/jhss1 - 05 - खनिज तथा ऊर्जा संसाधन.md	16	Hindi
+jhss1-06	jhss1	विनिर्माण उद्योग	ncert/Class 10/Geography/jhss1 - 06 - विनिर्माण उद्योग.md	14	Hindi
+jhss1-07	jhss1	राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ	ncert/Class 10/Geography/jhss1 - 07 - राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ.md	14	Hindi
+jhss1-a1	jhss1	परिशिष्ट-क और ख तथा शब्दावली	ncert/Class 10/Geography/jhss1 - a1 - परिशिष्ट-क और ख तथा शब्दावली.md	3	Hindi
+jhss1-ps	jhss1	समकालीन भारत-2 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 10/Geography/jhss1 - ps - समकालीन भारत-2 - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+jhss3-01	jhss3	यूरोप में राष्ट्रवाद का उदय	ncert/Class 10/History/jhss3 - 01 - यूरोप में राष्ट्रवाद का उदय.md	28	Hindi
+jhss3-02	jhss3	भारत में राष्ट्रवाद	ncert/Class 10/History/jhss3 - 02 - भारत में राष्ट्रवाद.md	22	Hindi
+jhss3-03	jhss3	भूमंडलीकृत विश्व का बनना	ncert/Class 10/History/jhss3 - 03 - भूमंडलीकृत विश्व का बनना.md	28	Hindi
+jhss3-04	jhss3	औद्योगीकरण का युग	ncert/Class 10/History/jhss3 - 04 - औद्योगीकरण का युग.md	24	Hindi
+jhss3-05	jhss3	मुद्रण संस्कृति और आधुनिक दुनिया	ncert/Class 10/History/jhss3 - 05 - मुद्रण संस्कृति और आधुनिक दुनिया.md	26	Hindi
+jhss3-ps	jhss3	भारत और समकालीन विश्व-2 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 10/History/jhss3 - ps - भारत और समकालीन विश्व-2 - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+jhmh1-01	jhmh1	वास्तविक संख्याएँ	ncert/Class 10/Mathematics/jhmh1 - 01 - वास्तविक संख्याएँ.md	12	Hindi
+jhmh1-02	jhmh1	बहुपद	ncert/Class 10/Mathematics/jhmh1 - 02 - बहुपद.md	15	Hindi
+jhmh1-03	jhmh1	दो चर वाले रैखिक समीकरण युग्म	ncert/Class 10/Mathematics/jhmh1 - 03 - दो चर वाले रैखिक समीकरण युग्म.md	16	Hindi
+jhmh1-04	jhmh1	द्विघात समीकरण	ncert/Class 10/Mathematics/jhmh1 - 04 - द्विघात समीकरण.md	12	Hindi
+jhmh1-05	jhmh1	समांतर श्रेढ़ियाँ	ncert/Class 10/Mathematics/jhmh1 - 05 - समांतर श्रेढ़ियाँ.md	28	Hindi
+jhmh1-06	jhmh1	त्रिभुज	ncert/Class 10/Mathematics/jhmh1 - 06 - त्रिभुज.md	27	Hindi
+jhmh1-07	jhmh1	निर्देशांक ज्यामिति	ncert/Class 10/Mathematics/jhmh1 - 07 - निर्देशांक ज्यामिति.md	16	Hindi
+jhmh1-08	jhmh1	त्रिकोणमिति का परिचय	ncert/Class 10/Mathematics/jhmh1 - 08 - त्रिकोणमिति का परिचय.md	23	Hindi
+jhmh1-09	jhmh1	त्रिकोणमिति के कुछ अनुप्रयोग	ncert/Class 10/Mathematics/jhmh1 - 09 - त्रिकोणमिति के कुछ अनुप्रयोग.md	11	Hindi
+jhmh1-10	jhmh1	वृत्त	ncert/Class 10/Mathematics/jhmh1 - 10 - वृत्त.md	10	Hindi
+jhmh1-11	jhmh1	वृत्तों से संबंधित क्षेत्रफल	ncert/Class 10/Mathematics/jhmh1 - 11 - वृत्तों से संबंधित क्षेत्रफल.md	7	Hindi
+jhmh1-12	jhmh1	पृष्ठीय क्षेत्रफल और आयतन	ncert/Class 10/Mathematics/jhmh1 - 12 - पृष्ठीय क्षेत्रफल और आयतन.md	12	Hindi
+jhmh1-13	jhmh1	सांख्यिकी	ncert/Class 10/Mathematics/jhmh1 - 13 - सांख्यिकी.md	33	Hindi
+jhmh1-14	jhmh1	प्रायिकता	ncert/Class 10/Mathematics/jhmh1 - 14 - प्रायिकता.md	18	Hindi
+jhmh1-a1	jhmh1	परिशिष्ट A1 - गणितीय उपपत्तियाँ	ncert/Class 10/Mathematics/jhmh1 - a1 - परिशिष्ट A1 - गणितीय उपपत्तियाँ.md	25	Hindi
+jhmh1-a2	jhmh1	परिशिष्ट A2 - गणितीय निदर्शन	ncert/Class 10/Mathematics/jhmh1 - a2 - परिशिष्ट A2 - गणितीय निदर्शन.md	13	Hindi
+jhmh1-an	jhmh1	उत्तर-संकेत	ncert/Class 10/Mathematics/jhmh1 - an - उत्तर-संकेत.md	14	Hindi
+jhmh1-ps	jhmh1	गणित - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 10/Mathematics/jhmh1 - ps - गणित - प्रारंभिक पृष्ठ और विषय-सूची.md	16	Hindi
+jhss4-01	jhss4	सत्ता की साझेदारी	ncert/Class 10/Political Science/jhss4 - 01 - सत्ता की साझेदारी.md	12	Hindi
+jhss4-02	jhss4	संघवाद	ncert/Class 10/Political Science/jhss4 - 02 - संघवाद.md	16	Hindi
+jhss4-03	jhss4	जाति धर्म और लैंगिक मसले	ncert/Class 10/Political Science/jhss4 - 03 - जाति धर्म और लैंगिक मसले.md	17	Hindi
+jhss4-04	jhss4	राजनीतिक दल	ncert/Class 10/Political Science/jhss4 - 04 - राजनीतिक दल.md	17	Hindi
+jhss4-05	jhss4	लोकतंत्र के परिणाम	ncert/Class 10/Political Science/jhss4 - 05 - लोकतंत्र के परिणाम.md	12	Hindi
+jhss4-ps	jhss4	लोकतांत्रिक राजनीति-2 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 10/Political Science/jhss4 - ps - लोकतांत्रिक राजनीति-2 - प्रारंभिक पृष्ठ और विषय-सूची.md	14	Hindi
+jhsc1-01	jhsc1	रासायनिक अभिक्रियाएँ एवं समीकरण	ncert/Class 10/Science/jhsc1 - 01 - रासायनिक अभिक्रियाएँ एवं समीकरण.md	18	Hindi
+jhsc1-02	jhsc1	अम्ल क्षारक एवं लवण	ncert/Class 10/Science/jhsc1 - 02 - अम्ल क्षारक एवं लवण.md	22	Hindi
+jhsc1-03	jhsc1	धातु एवं अधातु	ncert/Class 10/Science/jhsc1 - 03 - धातु एवं अधातु.md	23	Hindi
+jhsc1-04	jhsc1	कार्बन एवं उसके यौगिक	ncert/Class 10/Science/jhsc1 - 04 - कार्बन एवं उसके यौगिक.md	24	Hindi
+jhsc1-05	jhsc1	जैव प्रक्रम	ncert/Class 10/Science/jhsc1 - 05 - जैव प्रक्रम.md	23	Hindi
+jhsc1-06	jhsc1	नियंत्रण एवं समन्वय	ncert/Class 10/Science/jhsc1 - 06 - नियंत्रण एवं समन्वय.md	14	Hindi
+jhsc1-07	jhsc1	जीव जनन कैसे करते हैं	ncert/Class 10/Science/jhsc1 - 07 - जीव जनन कैसे करते हैं.md	16	Hindi
+jhsc1-08	jhsc1	आनुवंशिकता	ncert/Class 10/Science/jhsc1 - 08 - आनुवंशिकता.md	7	Hindi
+jhsc1-09	jhsc1	प्रकाश - परावर्तन तथा अपवर्तन	ncert/Class 10/Science/jhsc1 - 09 - प्रकाश - परावर्तन तथा अपवर्तन.md	30	Hindi
+jhsc1-10	jhsc1	मानव नेत्र तथा रंग-बिरंगा संसार	ncert/Class 10/Science/jhsc1 - 10 - मानव नेत्र तथा रंग-बिरंगा संसार.md	12	Hindi
+jhsc1-11	jhsc1	विद्युत	ncert/Class 10/Science/jhsc1 - 11 - विद्युत.md	26	Hindi
+jhsc1-12	jhsc1	विद्युत धारा के चुंबकीय प्रभाव	ncert/Class 10/Science/jhsc1 - 12 - विद्युत धारा के चुंबकीय प्रभाव.md	14	Hindi
+jhsc1-13	jhsc1	हमारा पर्यावरण	ncert/Class 10/Science/jhsc1 - 13 - हमारा पर्यावरण.md	10	Hindi
+jhsc1-an	jhsc1	उत्तरमाला	ncert/Class 10/Science/jhsc1 - an - उत्तरमाला.md	3	Hindi
+jhsc1-ps	jhsc1	विज्ञान - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 10/Science/jhsc1 - ps - विज्ञान - प्रारंभिक पृष्ठ और विषय-सूची.md	14	Hindi
+khbo1-01	khbo1	जीव जगत	ncert/Class 11/Biology/khbo1 - 01 - जीव जगत.md	9	Hindi
+khbo1-02	khbo1	जीव जगत का वर्गीकरण	ncert/Class 11/Biology/khbo1 - 02 - जीव जगत का वर्गीकरण.md	13	Hindi
+khbo1-03	khbo1	वनस्पति जगत	ncert/Class 11/Biology/khbo1 - 03 - वनस्पति जगत.md	14	Hindi
+khbo1-04	khbo1	प्राणि जगत	ncert/Class 11/Biology/khbo1 - 04 - प्राणि जगत.md	17	Hindi
+khbo1-05	khbo1	पुष्पी पादपों की आकारिकी	ncert/Class 11/Biology/khbo1 - 05 - पुष्पी पादपों की आकारिकी.md	16	Hindi
+khbo1-06	khbo1	पुष्पी पादपों का शारीर	ncert/Class 11/Biology/khbo1 - 06 - पुष्पी पादपों का शारीर.md	8	Hindi
+khbo1-07	khbo1	प्राणियों में संरचनात्मक संगठन	ncert/Class 11/Biology/khbo1 - 07 - प्राणियों में संरचनात्मक संगठन.md	7	Hindi
+khbo1-08	khbo1	कोशिका - जीवन की इकाई	ncert/Class 11/Biology/khbo1 - 08 - कोशिका - जीवन की इकाई.md	19	Hindi
+khbo1-09	khbo1	जैव अणु	ncert/Class 11/Biology/khbo1 - 09 - जैव अणु.md	16	Hindi
+khbo1-10	khbo1	कोशिका चक्र और कोशिका विभाजन	ncert/Class 11/Biology/khbo1 - 10 - कोशिका चक्र और कोशिका विभाजन.md	11	Hindi
+khbo1-11	khbo1	उच्च पादपों में प्रकाश-संश्लेषण	ncert/Class 11/Biology/khbo1 - 11 - उच्च पादपों में प्रकाश-संश्लेषण.md	22	Hindi
+khbo1-12	khbo1	पादप में श्वसन	ncert/Class 11/Biology/khbo1 - 12 - पादप में श्वसन.md	13	Hindi
+khbo1-13	khbo1	पादप वृद्धि एवं परिवर्धन	ncert/Class 11/Biology/khbo1 - 13 - पादप वृद्धि एवं परिवर्धन.md	15	Hindi
+khbo1-14	khbo1	श्वसन और गैसों का विनिमय	ncert/Class 11/Biology/khbo1 - 14 - श्वसन और गैसों का विनिमय.md	12	Hindi
+khbo1-15	khbo1	शरीर द्रव तथा परिसंचरण	ncert/Class 11/Biology/khbo1 - 15 - शरीर द्रव तथा परिसंचरण.md	12	Hindi
+khbo1-16	khbo1	उत्सर्जी उत्पाद एवं उनका निष्कासन	ncert/Class 11/Biology/khbo1 - 16 - उत्सर्जी उत्पाद एवं उनका निष्कासन.md	12	Hindi
+khbo1-17	khbo1	गमन एवं संचलन	ncert/Class 11/Biology/khbo1 - 17 - गमन एवं संचलन.md	13	Hindi
+khbo1-18	khbo1	तंत्रिकीय नियंत्रण एवं समन्वय	ncert/Class 11/Biology/khbo1 - 18 - तंत्रिकीय नियंत्रण एवं समन्वय.md	9	Hindi
+khbo1-19	khbo1	रासायनिक समन्वय तथा एकीकरण	ncert/Class 11/Biology/khbo1 - 19 - रासायनिक समन्वय तथा एकीकरण.md	14	Hindi
+khbo1-ps	khbo1	जीव विज्ञान - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Biology/khbo1 - ps - जीव विज्ञान - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+kebt1-01	kebt1	Biotechnology - An Introduction	ncert/Class 11/Biotechnology/kebt1 - 01 - Biotechnology - An Introduction.md	22	English
+kebt1-02	kebt1	Cellular Organelles	ncert/Class 11/Biotechnology/kebt1 - 02 - Cellular Organelles.md	27	English
+kebt1-03	kebt1	Biomolecules	ncert/Class 11/Biotechnology/kebt1 - 03 - Biomolecules.md	35	English
+kebt1-04	kebt1	Enzymes and Bioenergetics	ncert/Class 11/Biotechnology/kebt1 - 04 - Enzymes and Bioenergetics.md	18	English
+kebt1-05	kebt1	Cellular Processes	ncert/Class 11/Biotechnology/kebt1 - 05 - Cellular Processes.md	42	English
+kebt1-06	kebt1	Basic Principles of Inheritance	ncert/Class 11/Biotechnology/kebt1 - 06 - Basic Principles of Inheritance.md	21	English
+kebt1-07	kebt1	Basic Processes	ncert/Class 11/Biotechnology/kebt1 - 07 - Basic Processes.md	51	English
+kebt1-08	kebt1	Genetic Disorder	ncert/Class 11/Biotechnology/kebt1 - 08 - Genetic Disorder.md	16	English
+kebt1-09	kebt1	Introduction to Bioinformatics	ncert/Class 11/Biotechnology/kebt1 - 09 - Introduction to Bioinformatics.md	23	English
+kebt1-10	kebt1	Protein Informatics and Cheminformatics	ncert/Class 11/Biotechnology/kebt1 - 10 - Protein Informatics and Cheminformatics.md	14	English
+kebt1-11	kebt1	Programming and Systems Biology	ncert/Class 11/Biotechnology/kebt1 - 11 - Programming and Systems Biology.md	9	English
+kebt1-12	kebt1	Tools and Techniques	ncert/Class 11/Biotechnology/kebt1 - 12 - Tools and Techniques.md	38	English
+kebt1-ps	kebt1	Biotechnology - Front Matter and Contents	ncert/Class 11/Biotechnology/kebt1 - ps - Biotechnology - Front Matter and Contents.md	12	English
+khch1-01	khch1	रसायन विज्ञान की कुछ मूल अवधारणाएँ	ncert/Class 11/Chemistry/khch1 - 01 - रसायन विज्ञान की कुछ मूल अवधारणाएँ.md	27	Hindi
+khch1-02	khch1	परमाणु की संरचना	ncert/Class 11/Chemistry/khch1 - 02 - परमाणु की संरचना.md	45	Hindi
+khch1-03	khch1	तत्त्वों का वर्गीकरण एवं गुणधर्मों में आवर्तिता	ncert/Class 11/Chemistry/khch1 - 03 - तत्त्वों का वर्गीकरण एवं गुणधर्मों में आवर्तिता.md	27	Hindi
+khch1-04	khch1	रासायनिक आबंधन तथा आण्विक संरचना	ncert/Class 11/Chemistry/khch1 - 04 - रासायनिक आबंधन तथा आण्विक संरचना.md	36	Hindi
+khch1-05	khch1	ऊष्मागतिकी	ncert/Class 11/Chemistry/khch1 - 05 - ऊष्मागतिकी.md	31	Hindi
+khch1-06	khch1	साम्यावस्था	ncert/Class 11/Chemistry/khch1 - 06 - साम्यावस्था.md	46	Hindi
+khch1-a1	khch1	परिशिष्ट - एसआई मात्रक और संदर्भ सारणियाँ	ncert/Class 11/Chemistry/khch1 - a1 - परिशिष्ट - एसआई मात्रक और संदर्भ सारणियाँ.md	24	Hindi
+khch1-ps	khch1	रसायन भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Chemistry/khch1 - ps - रसायन भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+khch2-07	khch2	अपचयोपचय अभिक्रियाएँ	ncert/Class 11/Chemistry/khch2 - 07 - अपचयोपचय अभिक्रियाएँ.md	20	Hindi
+khch2-08	khch2	कार्बनिक रसायन - कुछ आधारभूत सिद्धांत तथा तकनीकें	ncert/Class 11/Chemistry/khch2 - 08 - कार्बनिक रसायन - कुछ आधारभूत सिद्धांत तथा तकनीकें.md	39	Hindi
+khch2-09	khch2	हाइड्रोकार्बन	ncert/Class 11/Chemistry/khch2 - 09 - हाइड्रोकार्बन.md	37	Hindi
+khch2-an	khch2	उत्तरमाला	ncert/Class 11/Chemistry/khch2 - an - उत्तरमाला.md	4	Hindi
+khch2-ps	khch2	रसायन भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Chemistry/khch2 - ps - रसायन भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+kecs1-01	kecs1	Computer System	ncert/Class 11/Computer Science/kecs1 - 01 - Computer System.md	26	English
+kecs1-02	kecs1	Encoding Schemes and Number System	ncert/Class 11/Computer Science/kecs1 - 02 - Encoding Schemes and Number System.md	18	English
+kecs1-03	kecs1	Emerging Trends	ncert/Class 11/Computer Science/kecs1 - 03 - Emerging Trends.md	16	English
+kecs1-04	kecs1	Introduction to Problem Solving	ncert/Class 11/Computer Science/kecs1 - 04 - Introduction to Problem Solving.md	26	English
+kecs1-05	kecs1	Getting Started with Python	ncert/Class 11/Computer Science/kecs1 - 05 - Getting Started with Python.md	34	English
+kecs1-06	kecs1	Flow of Control	ncert/Class 11/Computer Science/kecs1 - 06 - Flow of Control.md	22	English
+kecs1-07	kecs1	Functions	ncert/Class 11/Computer Science/kecs1 - 07 - Functions.md	32	English
+kecs1-08	kecs1	Strings	ncert/Class 11/Computer Science/kecs1 - 08 - Strings.md	14	English
+kecs1-09	kecs1	Lists	ncert/Class 11/Computer Science/kecs1 - 09 - Lists.md	18	English
+kecs1-10	kecs1	Tuples and Dictionaries	ncert/Class 11/Computer Science/kecs1 - 10 - Tuples and Dictionaries.md	22	English
+kecs1-11	kecs1	Societal Impact	ncert/Class 11/Computer Science/kecs1 - 11 - Societal Impact.md	24	English
+kecs1-ps	kecs1	Computer Science - Front Matter and Contents	ncert/Class 11/Computer Science/kecs1 - ps - Computer Science - Front Matter and Contents.md	12	English
+kest1-01	kest1	Introduction	ncert/Class 11/Economics (English)/kest1 - 01 - Introduction.md	8	English
+kest1-02	kest1	Collection of Data	ncert/Class 11/Economics (English)/kest1 - 02 - Collection of Data.md	13	English
+kest1-03	kest1	Organisation of Data	ncert/Class 11/Economics (English)/kest1 - 03 - Organisation of Data.md	18	English
+kest1-04	kest1	Presentation of Data	ncert/Class 11/Economics (English)/kest1 - 04 - Presentation of Data.md	18	English
+kest1-05	kest1	Measures of Central Tendency	ncert/Class 11/Economics (English)/kest1 - 05 - Measures of Central Tendency.md	16	English
+kest1-06	kest1	Correlation	ncert/Class 11/Economics (English)/kest1 - 06 - Correlation.md	16	English
+kest1-07	kest1	Index Numbers	ncert/Class 11/Economics (English)/kest1 - 07 - Index Numbers.md	15	English
+kest1-08	kest1	Use of Statistical Tools	ncert/Class 11/Economics (English)/kest1 - 08 - Use of Statistical Tools.md	16	English
+kest1-ps	kest1	Statistics for Economics - Front Matter and Contents	ncert/Class 11/Economics (English)/kest1 - ps - Statistics for Economics - Front Matter and Contents.md	12	English
+khec1-01	khec1	स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था	ncert/Class 11/Economics/khec1 - 01 - स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था.md	15	Hindi
+khec1-02	khec1	भारतीय अर्थव्यवस्था 1950-1990	ncert/Class 11/Economics/khec1 - 02 - भारतीय अर्थव्यवस्था 1950-1990.md	21	Hindi
+khec1-03	khec1	उदारीकरण निजीकरण और वैश्वीकरण - एक समीक्षा	ncert/Class 11/Economics/khec1 - 03 - उदारीकरण निजीकरण और वैश्वीकरण - एक समीक्षा.md	22	Hindi
+khec1-04	khec1	भारत में मानव पूँजी का निर्माण	ncert/Class 11/Economics/khec1 - 04 - भारत में मानव पूँजी का निर्माण.md	20	Hindi
+khec1-05	khec1	ग्रामीण विकास	ncert/Class 11/Economics/khec1 - 05 - ग्रामीण विकास.md	17	Hindi
+khec1-06	khec1	रोजगार - संवृद्धि अनौपचारीकरण एवं अन्य मुद्दे	ncert/Class 11/Economics/khec1 - 06 - रोजगार - संवृद्धि अनौपचारीकरण एवं अन्य मुद्दे.md	23	Hindi
+khec1-07	khec1	पर्यावरण और धारणीय विकास	ncert/Class 11/Economics/khec1 - 07 - पर्यावरण और धारणीय विकास.md	18	Hindi
+khec1-08	khec1	भारत और इसके पड़ोसी देशों के तुलनात्मक विकास अनुभव	ncert/Class 11/Economics/khec1 - 08 - भारत और इसके पड़ोसी देशों के तुलनात्मक विकास अनुभव.md	19	Hindi
+khec1-gl	khec1	पारिभाषिक शब्दावली	ncert/Class 11/Economics/khec1 - gl - पारिभाषिक शब्दावली.md	11	Hindi
+khec1-ps	khec1	भारतीय अर्थव्यवस्था का विकास - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Economics/khec1 - ps - भारतीय अर्थव्यवस्था का विकास - प्रारंभिक पृष्ठ और विषय-सूची.md	14	Hindi
+khst1-01	khst1	परिचय	ncert/Class 11/Economics/khst1 - 01 - परिचय.md	8	Hindi
+khst1-02	khst1	आँकड़ों का संग्रह	ncert/Class 11/Economics/khst1 - 02 - आँकड़ों का संग्रह.md	13	Hindi
+khst1-03	khst1	आँकड़ों का संगठन	ncert/Class 11/Economics/khst1 - 03 - आँकड़ों का संगठन.md	17	Hindi
+khst1-04	khst1	आँकड़ों का प्रस्तुतीकरण	ncert/Class 11/Economics/khst1 - 04 - आँकड़ों का प्रस्तुतीकरण.md	19	Hindi
+khst1-05	khst1	केंद्रीय प्रवृत्ति की माप	ncert/Class 11/Economics/khst1 - 05 - केंद्रीय प्रवृत्ति की माप.md	16	Hindi
+khst1-06	khst1	सहसंबंध	ncert/Class 11/Economics/khst1 - 06 - सहसंबंध.md	15	Hindi
+khst1-07	khst1	सूचकांक	ncert/Class 11/Economics/khst1 - 07 - सूचकांक.md	15	Hindi
+khst1-08	khst1	सांख्यिकीय विधियों के उपयोग	ncert/Class 11/Economics/khst1 - 08 - सांख्यिकीय विधियों के उपयोग.md	15	Hindi
+khst1-ps	khst1	अर्थशास्त्र में सांख्यिकी - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Economics/khst1 - ps - अर्थशास्त्र में सांख्यिकी - प्रारंभिक पृष्ठ और विषय-सूची.md	10	Hindi
+khgy1-01	khgy1	भारत - स्थिति	ncert/Class 11/Geography/khgy1 - 01 - भारत - स्थिति.md	6	Hindi
+khgy1-02	khgy1	संरचना तथा भूआकृति विज्ञान	ncert/Class 11/Geography/khgy1 - 02 - संरचना तथा भूआकृति विज्ञान.md	10	Hindi
+khgy1-03	khgy1	अपवाह तंत्र	ncert/Class 11/Geography/khgy1 - 03 - अपवाह तंत्र.md	10	Hindi
+khgy1-04	khgy1	जलवायु	ncert/Class 11/Geography/khgy1 - 04 - जलवायु.md	15	Hindi
+khgy1-05	khgy1	प्राकृतिक वनस्पति	ncert/Class 11/Geography/khgy1 - 05 - प्राकृतिक वनस्पति.md	10	Hindi
+khgy1-06	khgy1	प्राकृतिक संकट तथा आपदाएँ	ncert/Class 11/Geography/khgy1 - 06 - प्राकृतिक संकट तथा आपदाएँ.md	21	Hindi
+khgy1-ps	khgy1	भारत भौतिक पर्यावरण - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Geography/khgy1 - ps - भारत भौतिक पर्यावरण - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+khgy2-01	khgy2	भूगोल एक विषय के रूप में	ncert/Class 11/Geography/khgy2 - 01 - भूगोल एक विषय के रूप में.md	12	Hindi
+khgy2-02	khgy2	पृथ्वी की उत्पत्ति एवं विकास	ncert/Class 11/Geography/khgy2 - 02 - पृथ्वी की उत्पत्ति एवं विकास.md	6	Hindi
+khgy2-03	khgy2	पृथ्वी की आंतरिक संरचना	ncert/Class 11/Geography/khgy2 - 03 - पृथ्वी की आंतरिक संरचना.md	10	Hindi
+khgy2-04	khgy2	महासागरों और महाद्वीपों का वितरण	ncert/Class 11/Geography/khgy2 - 04 - महासागरों और महाद्वीपों का वितरण.md	10	Hindi
+khgy2-05	khgy2	भू-आकृतिक प्रक्रियाएँ	ncert/Class 11/Geography/khgy2 - 05 - भू-आकृतिक प्रक्रियाएँ.md	12	Hindi
+khgy2-06	khgy2	भू-आकृतियाँ तथा उनका विकास	ncert/Class 11/Geography/khgy2 - 06 - भू-आकृतियाँ तथा उनका विकास.md	18	Hindi
+khgy2-07	khgy2	वायुमंडल का संघटन तथा संरचना	ncert/Class 11/Geography/khgy2 - 07 - वायुमंडल का संघटन तथा संरचना.md	4	Hindi
+khgy2-08	khgy2	सौर विकिरण ऊष्मा संतुलन एवं तापमान	ncert/Class 11/Geography/khgy2 - 08 - सौर विकिरण ऊष्मा संतुलन एवं तापमान.md	9	Hindi
+khgy2-09	khgy2	वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ	ncert/Class 11/Geography/khgy2 - 09 - वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ.md	10	Hindi
+khgy2-10	khgy2	वायुमंडल में जल	ncert/Class 11/Geography/khgy2 - 10 - वायुमंडल में जल.md	5	Hindi
+khgy2-11	khgy2	विश्व की जलवायु एवं जलवायु परिवर्तन	ncert/Class 11/Geography/khgy2 - 11 - विश्व की जलवायु एवं जलवायु परिवर्तन.md	9	Hindi
+khgy2-12	khgy2	महासागरीय जल	ncert/Class 11/Geography/khgy2 - 12 - महासागरीय जल.md	10	Hindi
+khgy2-13	khgy2	महासागरीय जल संचलन	ncert/Class 11/Geography/khgy2 - 13 - महासागरीय जल संचलन.md	7	Hindi
+khgy2-14	khgy2	जैव-विविधता एवं संरक्षण	ncert/Class 11/Geography/khgy2 - 14 - जैव-विविधता एवं संरक्षण.md	7	Hindi
+khgy2-gl	khgy2	शब्दावली	ncert/Class 11/Geography/khgy2 - gl - शब्दावली.md	5	Hindi
+khgy2-ps	khgy2	भौतिक भूगोल के मूल सिद्धांत - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Geography/khgy2 - ps - भौतिक भूगोल के मूल सिद्धांत - प्रारंभिक पृष्ठ और विषय-सूची.md	10	Hindi
+khgy3-01	khgy3	मानचित्र का परिचय	ncert/Class 11/Geography/khgy3 - 01 - मानचित्र का परिचय.md	15	Hindi
+khgy3-02	khgy3	मानचित्र मापनी	ncert/Class 11/Geography/khgy3 - 02 - मानचित्र मापनी.md	8	Hindi
+khgy3-03	khgy3	अक्षांश देशांतर और समय	ncert/Class 11/Geography/khgy3 - 03 - अक्षांश देशांतर और समय.md	7	Hindi
+khgy3-04	khgy3	मानचित्र प्रक्षेप	ncert/Class 11/Geography/khgy3 - 04 - मानचित्र प्रक्षेप.md	14	Hindi
+khgy3-05	khgy3	स्थलाकृतिक मानचित्र	ncert/Class 11/Geography/khgy3 - 05 - स्थलाकृतिक मानचित्र.md	20	Hindi
+khgy3-06	khgy3	सुदूर संवेदन का परिचय	ncert/Class 11/Geography/khgy3 - 06 - सुदूर संवेदन का परिचय.md	24	Hindi
+khgy3-ps	khgy3	भूगोल में प्रयोगात्मक कार्य भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Geography/khgy3 - ps - भूगोल में प्रयोगात्मक कार्य भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+khhs1-01	khhs1	लेखन कला और शहरी जीवन	ncert/Class 11/History/khhs1 - 01 - लेखन कला और शहरी जीवन.md	28	Hindi
+khhs1-02	khhs1	तीन महाद्वीपों में फैला हुआ साम्राज्य	ncert/Class 11/History/khhs1 - 02 - तीन महाद्वीपों में फैला हुआ साम्राज्य.md	29	Hindi
+khhs1-03	khhs1	यायावर साम्राज्य	ncert/Class 11/History/khhs1 - 03 - यायावर साम्राज्य.md	19	Hindi
+khhs1-04	khhs1	तीन वर्ग	ncert/Class 11/History/khhs1 - 04 - तीन वर्ग.md	29	Hindi
+khhs1-05	khhs1	बदलती हुई सांस्कृतिक परंपराएँ	ncert/Class 11/History/khhs1 - 05 - बदलती हुई सांस्कृतिक परंपराएँ.md	17	Hindi
+khhs1-06	khhs1	मूल निवासियों का विस्थापन	ncert/Class 11/History/khhs1 - 06 - मूल निवासियों का विस्थापन.md	30	Hindi
+khhs1-07	khhs1	आधुनिकीकरण के रास्ते	ncert/Class 11/History/khhs1 - 07 - आधुनिकीकरण के रास्ते.md	32	Hindi
+khhs1-ps	khhs1	विश्व इतिहास के कुछ विषय - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/History/khhs1 - ps - विश्व इतिहास के कुछ विषय - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+khmh1-01	khmh1	समुच्चय	ncert/Class 11/Mathematics/khmh1 - 01 - समुच्चय.md	27	Hindi
+khmh1-02	khmh1	संबंध एवं फलन	ncert/Class 11/Mathematics/khmh1 - 02 - संबंध एवं फलन.md	21	Hindi
+khmh1-03	khmh1	त्रिकोणमितीय फलन	ncert/Class 11/Mathematics/khmh1 - 03 - त्रिकोणमितीय फलन.md	34	Hindi
+khmh1-04	khmh1	सम्मिश्र संख्याएँ और द्विघातीय समीकरण	ncert/Class 11/Mathematics/khmh1 - 04 - सम्मिश्र संख्याएँ और द्विघातीय समीकरण.md	12	Hindi
+khmh1-05	khmh1	रैखिक असमिकाएँ	ncert/Class 11/Mathematics/khmh1 - 05 - रैखिक असमिकाएँ.md	12	Hindi
+khmh1-06	khmh1	क्रमचय और संचय	ncert/Class 11/Mathematics/khmh1 - 06 - क्रमचय और संचय.md	27	Hindi
+khmh1-07	khmh1	द्विपद प्रमेय	ncert/Class 11/Mathematics/khmh1 - 07 - द्विपद प्रमेय.md	9	Hindi
+khmh1-08	khmh1	अनुक्रम तथा श्रेणी	ncert/Class 11/Mathematics/khmh1 - 08 - अनुक्रम तथा श्रेणी.md	16	Hindi
+khmh1-09	khmh1	सरल रेखाएँ	ncert/Class 11/Mathematics/khmh1 - 09 - सरल रेखाएँ.md	26	Hindi
+khmh1-10	khmh1	शंकु परिच्छेद	ncert/Class 11/Mathematics/khmh1 - 10 - शंकु परिच्छेद.md	32	Hindi
+khmh1-11	khmh1	त्रिविमीय ज्यामिति का परिचय	ncert/Class 11/Mathematics/khmh1 - 11 - त्रिविमीय ज्यामिति का परिचय.md	9	Hindi
+khmh1-12	khmh1	सीमा और अवकलज	ncert/Class 11/Mathematics/khmh1 - 12 - सीमा और अवकलज.md	41	Hindi
+khmh1-13	khmh1	सांख्यिकी	ncert/Class 11/Mathematics/khmh1 - 13 - सांख्यिकी.md	33	Hindi
+khmh1-14	khmh1	प्रायिकता	ncert/Class 11/Mathematics/khmh1 - 14 - प्रायिकता.md	26	Hindi
+khmh1-a1	khmh1	परिशिष्ट 1 - अनंत श्रेणी	ncert/Class 11/Mathematics/khmh1 - a1 - परिशिष्ट 1 - अनंत श्रेणी.md	9	Hindi
+khmh1-a2	khmh1	परिशिष्ट 2 - गणितीय निदर्शन	ncert/Class 11/Mathematics/khmh1 - a2 - परिशिष्ट 2 - गणितीय निदर्शन.md	12	Hindi
+khmh1-an	khmh1	उत्तरमाला	ncert/Class 11/Mathematics/khmh1 - an - उत्तरमाला.md	23	Hindi
+khmh1-ps	khmh1	गणित - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Mathematics/khmh1 - ps - गणित - प्रारंभिक पृष्ठ और विषय-सूची.md	16	Hindi
+khmh1-sm	khmh1	पूरक पाठ्य सामग्री	ncert/Class 11/Mathematics/khmh1 - sm - पूरक पाठ्य सामग्री.md	7	Hindi
+khph1-01	khph1	मात्रक एवं मापन	ncert/Class 11/Physics/khph1 - 01 - मात्रक एवं मापन.md	12	Hindi
+khph1-02	khph1	सरल रेखा में गति	ncert/Class 11/Physics/khph1 - 02 - सरल रेखा में गति.md	15	Hindi
+khph1-03	khph1	समतल में गति	ncert/Class 11/Physics/khph1 - 03 - समतल में गति.md	22	Hindi
+khph1-04	khph1	गति के नियम	ncert/Class 11/Physics/khph1 - 04 - गति के नियम.md	22	Hindi
+khph1-05	khph1	कार्य ऊर्जा और शक्ति	ncert/Class 11/Physics/khph1 - 05 - कार्य ऊर्जा और शक्ति.md	22	Hindi
+khph1-06	khph1	कणों के निकाय तथा घूर्णी गति	ncert/Class 11/Physics/khph1 - 06 - कणों के निकाय तथा घूर्णी गति.md	36	Hindi
+khph1-07	khph1	गुरुत्वाकर्षण	ncert/Class 11/Physics/khph1 - 07 - गुरुत्वाकर्षण.md	18	Hindi
+khph1-a1	khph1	परिशिष्ट - ग्रीक वर्णमाला और संदर्भ सारणियाँ	ncert/Class 11/Physics/khph1 - a1 - परिशिष्ट - ग्रीक वर्णमाला और संदर्भ सारणियाँ.md	16	Hindi
+khph1-an	khph1	अभ्यास तथा अतिरिक्त अभ्यासों के उत्तर	ncert/Class 11/Physics/khph1 - an - अभ्यास तथा अतिरिक्त अभ्यासों के उत्तर.md	9	Hindi
+khph1-ps	khph1	भौतिकी भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Physics/khph1 - ps - भौतिकी भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची.md	16	Hindi
+khph2-08	khph2	ठोसों के यांत्रिक गुण	ncert/Class 11/Physics/khph2 - 08 - ठोसों के यांत्रिक गुण.md	14	Hindi
+khph2-09	khph2	तरलों के यांत्रिकी गुण	ncert/Class 11/Physics/khph2 - 09 - तरलों के यांत्रिकी गुण.md	24	Hindi
+khph2-10	khph2	द्रव्य के तापीय गुण	ncert/Class 11/Physics/khph2 - 10 - द्रव्य के तापीय गुण.md	26	Hindi
+khph2-11	khph2	ऊष्मागतिकी	ncert/Class 11/Physics/khph2 - 11 - ऊष्मागतिकी.md	18	Hindi
+khph2-12	khph2	अणुगति सिद्धांत	ncert/Class 11/Physics/khph2 - 12 - अणुगति सिद्धांत.md	16	Hindi
+khph2-13	khph2	दोलन	ncert/Class 11/Physics/khph2 - 13 - दोलन.md	19	Hindi
+khph2-14	khph2	तरंगें	ncert/Class 11/Physics/khph2 - 14 - तरंगें.md	23	Hindi
+khph2-an	khph2	अभ्यास तथा अतिरिक्त अभ्यासों के उत्तर	ncert/Class 11/Physics/khph2 - an - अभ्यास तथा अतिरिक्त अभ्यासों के उत्तर.md	18	Hindi
+khph2-ps	khph2	भौतिकी भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Physics/khph2 - ps - भौतिकी भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची.md	18	Hindi
+keps2-01	keps2	Constitution - Why and How	ncert/Class 11/Political Science (English)/keps2 - 01 - Constitution - Why and How.md	25	English
+keps2-02	keps2	Rights in the Indian Constitution	ncert/Class 11/Political Science (English)/keps2 - 02 - Rights in the Indian Constitution.md	25	English
+keps2-03	keps2	Election and Representation	ncert/Class 11/Political Science (English)/keps2 - 03 - Election and Representation.md	27	English
+keps2-04	keps2	Executive	ncert/Class 11/Political Science (English)/keps2 - 04 - Executive.md	22	English
+keps2-05	keps2	Legislature	ncert/Class 11/Political Science (English)/keps2 - 05 - Legislature.md	24	English
+keps2-06	keps2	Judiciary	ncert/Class 11/Political Science (English)/keps2 - 06 - Judiciary.md	26	English
+keps2-07	keps2	Federalism	ncert/Class 11/Political Science (English)/keps2 - 07 - Federalism.md	26	English
+keps2-08	keps2	Local Governments	ncert/Class 11/Political Science (English)/keps2 - 08 - Local Governments.md	20	English
+keps2-09	keps2	Constitution as a Living Document	ncert/Class 11/Political Science (English)/keps2 - 09 - Constitution as a Living Document.md	24	English
+keps2-10	keps2	The Philosophy of the Constitution	ncert/Class 11/Political Science (English)/keps2 - 10 - The Philosophy of the Constitution.md	23	English
+keps2-ps	keps2	Indian Constitution at Work - Front Matter and Contents	ncert/Class 11/Political Science (English)/keps2 - ps - Indian Constitution at Work - Front Matter and Contents.md	14	English
+khps1-01	khps1	राजनीतिक सिद्धांत - एक परिचय	ncert/Class 11/Political Science/khps1 - 01 - राजनीतिक सिद्धांत - एक परिचय.md	16	Hindi
+khps1-02	khps1	स्वतंत्रता	ncert/Class 11/Political Science/khps1 - 02 - स्वतंत्रता.md	14	Hindi
+khps1-03	khps1	समानता	ncert/Class 11/Political Science/khps1 - 03 - समानता.md	21	Hindi
+khps1-04	khps1	सामाजिक न्याय	ncert/Class 11/Political Science/khps1 - 04 - सामाजिक न्याय.md	13	Hindi
+khps1-05	khps1	अधिकार	ncert/Class 11/Political Science/khps1 - 05 - अधिकार.md	12	Hindi
+khps1-06	khps1	नागरिकता	ncert/Class 11/Political Science/khps1 - 06 - नागरिकता.md	17	Hindi
+khps1-07	khps1	राष्ट्रवाद	ncert/Class 11/Political Science/khps1 - 07 - राष्ट्रवाद.md	13	Hindi
+khps1-08	khps1	धर्मनिरपेक्षता	ncert/Class 11/Political Science/khps1 - 08 - धर्मनिरपेक्षता.md	20	Hindi
+khps1-ps	khps1	राजनीतिक सिद्धांत - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Political Science/khps1 - ps - राजनीतिक सिद्धांत - प्रारंभिक पृष्ठ और विषय-सूची.md	14	Hindi
+khps2-01	khps2	संविधान - क्यों और कैसे	ncert/Class 11/Political Science/khps2 - 01 - संविधान - क्यों और कैसे.md	25	Hindi
+khps2-02	khps2	भारतीय संविधान में अधिकार	ncert/Class 11/Political Science/khps2 - 02 - भारतीय संविधान में अधिकार.md	25	Hindi
+khps2-03	khps2	चुनाव और प्रतिनिधित्व	ncert/Class 11/Political Science/khps2 - 03 - चुनाव और प्रतिनिधित्व.md	27	Hindi
+khps2-04	khps2	कार्यपालिका	ncert/Class 11/Political Science/khps2 - 04 - कार्यपालिका.md	22	Hindi
+khps2-05	khps2	विधायिका	ncert/Class 11/Political Science/khps2 - 05 - विधायिका.md	24	Hindi
+khps2-06	khps2	न्यायपालिका	ncert/Class 11/Political Science/khps2 - 06 - न्यायपालिका.md	26	Hindi
+khps2-07	khps2	संघवाद	ncert/Class 11/Political Science/khps2 - 07 - संघवाद.md	26	Hindi
+khps2-08	khps2	स्थानीय शासन	ncert/Class 11/Political Science/khps2 - 08 - स्थानीय शासन.md	20	Hindi
+khps2-09	khps2	संविधान - एक जीवंत दस्तावेज	ncert/Class 11/Political Science/khps2 - 09 - संविधान - एक जीवंत दस्तावेज.md	24	Hindi
+khps2-10	khps2	संविधान का राजनीतिक दर्शन	ncert/Class 11/Political Science/khps2 - 10 - संविधान का राजनीतिक दर्शन.md	22	Hindi
+khps2-ps	khps2	भारत का संविधान सिद्धांत और व्यवहार - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Political Science/khps2 - ps - भारत का संविधान सिद्धांत और व्यवहार - प्रारंभिक पृष्ठ और विषय-सूची.md	14	Hindi
+kesy1-01	kesy1	Sociology and Society	ncert/Class 11/Sociology (English)/kesy1 - 01 - Sociology and Society.md	23	English
+kesy1-02	kesy1	Terms, Concepts and Their Use in Sociology	ncert/Class 11/Sociology (English)/kesy1 - 02 - Terms, Concepts and Their Use in Sociology.md	16	English
+kesy1-03	kesy1	Understanding Social Institutions	ncert/Class 11/Sociology (English)/kesy1 - 03 - Understanding Social Institutions.md	23	English
+kesy1-04	kesy1	Culture and Socialisation	ncert/Class 11/Sociology (English)/kesy1 - 04 - Culture and Socialisation.md	19	English
+kesy1-05	kesy1	Doing Sociology - Research Methods	ncert/Class 11/Sociology (English)/kesy1 - 05 - Doing Sociology - Research Methods.md	21	English
+kesy1-ps	kesy1	Introducing Sociology - Front Matter and Contents	ncert/Class 11/Sociology (English)/kesy1 - ps - Introducing Sociology - Front Matter and Contents.md	10	English
+kesy2-01	kesy2	Social Structure, Stratification and Social Processes in Society	ncert/Class 11/Sociology (English)/kesy2 - 01 - Social Structure, Stratification and Social Processes in Society.md	20	English
+kesy2-02	kesy2	Social Change and Social Order in Rural and Urban Society	ncert/Class 11/Sociology (English)/kesy2 - 02 - Social Change and Social Order in Rural and Urban Society.md	29	English
+kesy2-03	kesy2	Environment and Society	ncert/Class 11/Sociology (English)/kesy2 - 03 - Environment and Society.md	15	English
+kesy2-04	kesy2	Introducing Western Sociologists	ncert/Class 11/Sociology (English)/kesy2 - 04 - Introducing Western Sociologists.md	17	English
+kesy2-05	kesy2	Indian Sociologists	ncert/Class 11/Sociology (English)/kesy2 - 05 - Indian Sociologists.md	21	English
+kesy2-ps	kesy2	Understanding Society - Front Matter and Contents	ncert/Class 11/Sociology (English)/kesy2 - ps - Understanding Society - Front Matter and Contents.md	14	English
+khsy1-01	khsy1	समाजशास्त्र एवं समाज	ncert/Class 11/Sociology/khsy1 - 01 - समाजशास्त्र एवं समाज.md	26	Hindi
+khsy1-02	khsy1	समाजशास्त्र में प्रयुक्त शब्दावली, संकल्पनाएँ एवं उनका उपयोग	ncert/Class 11/Sociology/khsy1 - 02 - समाजशास्त्र में प्रयुक्त शब्दावली, संकल्पनाएँ एवं उनका उपयोग.md	19	Hindi
+khsy1-03	khsy1	सामाजिक संस्थाओं को समझना	ncert/Class 11/Sociology/khsy1 - 03 - सामाजिक संस्थाओं को समझना.md	25	Hindi
+khsy1-04	khsy1	संस्कृति तथा समाजीकरण	ncert/Class 11/Sociology/khsy1 - 04 - संस्कृति तथा समाजीकरण.md	22	Hindi
+khsy1-05	khsy1	समाजशास्त्र - अनुसंधान पद्धतियाँ	ncert/Class 11/Sociology/khsy1 - 05 - समाजशास्त्र - अनुसंधान पद्धतियाँ.md	24	Hindi
+khsy1-ps	khsy1	समाजशास्त्र परिचय - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Sociology/khsy1 - ps - समाजशास्त्र परिचय - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+khsy2-01	khsy2	समाज में सामाजिक संरचना, स्तरीकरण और सामाजिक प्रक्रियाएँ	ncert/Class 11/Sociology/khsy2 - 01 - समाज में सामाजिक संरचना, स्तरीकरण और सामाजिक प्रक्रियाएँ.md	21	Hindi
+khsy2-02	khsy2	ग्रामीण तथा नगरीय समाज में सामाजिक परिवर्तन तथा सामाजिक व्यवस्था	ncert/Class 11/Sociology/khsy2 - 02 - ग्रामीण तथा नगरीय समाज में सामाजिक परिवर्तन तथा सामाजिक व्यवस्था.md	29	Hindi
+khsy2-03	khsy2	पर्यावरण और समाज	ncert/Class 11/Sociology/khsy2 - 03 - पर्यावरण और समाज.md	17	Hindi
+khsy2-04	khsy2	पाश्चात्य समाजशास्त्री - एक परिचय	ncert/Class 11/Sociology/khsy2 - 04 - पाश्चात्य समाजशास्त्री - एक परिचय.md	19	Hindi
+khsy2-05	khsy2	भारतीय समाजशास्त्री	ncert/Class 11/Sociology/khsy2 - 05 - भारतीय समाजशास्त्री.md	24	Hindi
+khsy2-ps	khsy2	समाज का बोध - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 11/Sociology/khsy2 - ps - समाज का बोध - प्रारंभिक पृष्ठ और विषय-सूची.md	14	Hindi
+lhbo1-01	lhbo1	पुष्पी पादपों में लैंगिक प्रजनन	ncert/Class 12/Biology/lhbo1 - 01 - पुष्पी पादपों में लैंगिक प्रजनन.md	27	Hindi
+lhbo1-02	lhbo1	मानव जनन	ncert/Class 12/Biology/lhbo1 - 02 - मानव जनन.md	18	Hindi
+lhbo1-03	lhbo1	जनन स्वास्थ्य	ncert/Class 12/Biology/lhbo1 - 03 - जनन स्वास्थ्य.md	12	Hindi
+lhbo1-04	lhbo1	वंशागति तथा विविधता के सिद्धांत	ncert/Class 12/Biology/lhbo1 - 04 - वंशागति तथा विविधता के सिद्धांत.md	30	Hindi
+lhbo1-05	lhbo1	वंशागति के आणविक आधार	ncert/Class 12/Biology/lhbo1 - 05 - वंशागति के आणविक आधार.md	33	Hindi
+lhbo1-06	lhbo1	विकास	ncert/Class 12/Biology/lhbo1 - 06 - विकास.md	18	Hindi
+lhbo1-07	lhbo1	मानव स्वास्थ्य तथा रोग	ncert/Class 12/Biology/lhbo1 - 07 - मानव स्वास्थ्य तथा रोग.md	25	Hindi
+lhbo1-08	lhbo1	मानव कल्याण में सूक्ष्मजीव	ncert/Class 12/Biology/lhbo1 - 08 - मानव कल्याण में सूक्ष्मजीव.md	13	Hindi
+lhbo1-09	lhbo1	जैव प्रौद्योगिकी - सिद्धांत व प्रक्रम	ncert/Class 12/Biology/lhbo1 - 09 - जैव प्रौद्योगिकी - सिद्धांत व प्रक्रम.md	17	Hindi
+lhbo1-10	lhbo1	जैव प्रौद्योगिकी एवं उसके उपयोग	ncert/Class 12/Biology/lhbo1 - 10 - जैव प्रौद्योगिकी एवं उसके उपयोग.md	12	Hindi
+lhbo1-11	lhbo1	जीव और समष्टियाँ	ncert/Class 12/Biology/lhbo1 - 11 - जीव और समष्टियाँ.md	18	Hindi
+lhbo1-12	lhbo1	पारितंत्र	ncert/Class 12/Biology/lhbo1 - 12 - पारितंत्र.md	12	Hindi
+lhbo1-13	lhbo1	जैव-विविधता एवं संरक्षण	ncert/Class 12/Biology/lhbo1 - 13 - जैव-विविधता एवं संरक्षण.md	13	Hindi
+lhbo1-ps	lhbo1	जीव विज्ञान - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Biology/lhbo1 - ps - जीव विज्ञान - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+lebt1-01	lebt1	An Overview of Recombinant DNA Technology	ncert/Class 12/Biotechnology/lebt1 - 01 - An Overview of Recombinant DNA Technology.md	8	English
+lebt1-02	lebt1	Host-Vector System	ncert/Class 12/Biotechnology/lebt1 - 02 - Host-Vector System.md	18	English
+lebt1-03	lebt1	Gene Cloning	ncert/Class 12/Biotechnology/lebt1 - 03 - Gene Cloning.md	40	English
+lebt1-04	lebt1	Applications of Recombinant DNA Technology	ncert/Class 12/Biotechnology/lebt1 - 04 - Applications of Recombinant DNA Technology.md	44	English
+lebt1-05	lebt1	Genome Technology and Engineering	ncert/Class 12/Biotechnology/lebt1 - 05 - Genome Technology and Engineering.md	30	English
+lebt1-06	lebt1	Microbial Culture	ncert/Class 12/Biotechnology/lebt1 - 06 - Microbial Culture.md	26	English
+lebt1-07	lebt1	Plant Tissue Culture	ncert/Class 12/Biotechnology/lebt1 - 07 - Plant Tissue Culture.md	18	English
+lebt1-08	lebt1	Animal Cell Culture	ncert/Class 12/Biotechnology/lebt1 - 08 - Animal Cell Culture.md	24	English
+lebt1-09	lebt1	Stem Cell Culture and Organ Culture	ncert/Class 12/Biotechnology/lebt1 - 09 - Stem Cell Culture and Organ Culture.md	22	English
+lebt1-10	lebt1	Bioprocessing and Biomanufacturing	ncert/Class 12/Biotechnology/lebt1 - 10 - Bioprocessing and Biomanufacturing.md	22	English
+lebt1-11	lebt1	Bioremediation	ncert/Class 12/Biotechnology/lebt1 - 11 - Bioremediation.md	36	English
+lebt1-12	lebt1	Recent Innovations in Biotechnology	ncert/Class 12/Biotechnology/lebt1 - 12 - Recent Innovations in Biotechnology.md	34	English
+lebt1-13	lebt1	Entrepreneurship	ncert/Class 12/Biotechnology/lebt1 - 13 - Entrepreneurship.md	20	English
+lebt1-ps	lebt1	Biotechnology - Front Matter and Contents	ncert/Class 12/Biotechnology/lebt1 - ps - Biotechnology - Front Matter and Contents.md	14	English
+lhch1-01	lhch1	विलयन	ncert/Class 12/Chemistry/lhch1 - 01 - विलयन.md	30	Hindi
+lhch1-02	lhch1	वैद्युतरसायन	ncert/Class 12/Chemistry/lhch1 - 02 - वैद्युतरसायन.md	32	Hindi
+lhch1-03	lhch1	रासायनिक बलगतिकी	ncert/Class 12/Chemistry/lhch1 - 03 - रासायनिक बलगतिकी.md	28	Hindi
+lhch1-04	lhch1	d- एवं f-ब्लॉक के तत्व	ncert/Class 12/Chemistry/lhch1 - 04 - d- एवं f-ब्लॉक के तत्व.md	29	Hindi
+lhch1-05	lhch1	उपसहसंयोजन यौगिक	ncert/Class 12/Chemistry/lhch1 - 05 - उपसहसंयोजन यौगिक.md	26	Hindi
+lhch1-a1	lhch1	परिशिष्ट - तत्त्व परमाणु-संख्या और मोलर-द्रव्यमान	ncert/Class 12/Chemistry/lhch1 - a1 - परिशिष्ट - तत्त्व परमाणु-संख्या और मोलर-द्रव्यमान.md	14	Hindi
+lhch1-an	lhch1	कुछ अभ्यासार्थ प्रश्नों के उत्तर	ncert/Class 12/Chemistry/lhch1 - an - कुछ अभ्यासार्थ प्रश्नों के उत्तर.md	3	Hindi
+lhch1-ps	lhch1	रसायन भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Chemistry/lhch1 - ps - रसायन भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची.md	14	Hindi
+lhch2-06	lhch2	हैलोऐल्केन तथा हैलोऐरीन	ncert/Class 12/Chemistry/lhch2 - 06 - हैलोऐल्केन तथा हैलोऐरीन.md	35	Hindi
+lhch2-07	lhch2	ऐल्कोहॉल फ़ीनॉल एवं ईथर	ncert/Class 12/Chemistry/lhch2 - 07 - ऐल्कोहॉल फ़ीनॉल एवं ईथर.md	35	Hindi
+lhch2-08	lhch2	ऐल्डिहाइड कीटोन एवं कार्बोक्सिलिक अम्ल	ncert/Class 12/Chemistry/lhch2 - 08 - ऐल्डिहाइड कीटोन एवं कार्बोक्सिलिक अम्ल.md	33	Hindi
+lhch2-09	lhch2	ऐमीन	ncert/Class 12/Chemistry/lhch2 - 09 - ऐमीन.md	22	Hindi
+lhch2-10	lhch2	जैव-अणु	ncert/Class 12/Chemistry/lhch2 - 10 - जैव-अणु.md	22	Hindi
+lhch2-an	lhch2	कुछ अभ्यासार्थ प्रश्नों के उत्तर	ncert/Class 12/Chemistry/lhch2 - an - कुछ अभ्यासार्थ प्रश्नों के उत्तर.md	5	Hindi
+lhch2-ps	lhch2	रसायन भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Chemistry/lhch2 - ps - रसायन भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+lecs1-01	lecs1	Exception Handling in Python	ncert/Class 12/Computer Science/lecs1 - 01 - Exception Handling in Python.md	18	English
+lecs1-02	lecs1	File Handling in Python	ncert/Class 12/Computer Science/lecs1 - 02 - File Handling in Python.md	20	English
+lecs1-03	lecs1	Stack	ncert/Class 12/Computer Science/lecs1 - 03 - Stack.md	14	English
+lecs1-04	lecs1	Queue	ncert/Class 12/Computer Science/lecs1 - 04 - Queue.md	14	English
+lecs1-05	lecs1	Sorting	ncert/Class 12/Computer Science/lecs1 - 05 - Sorting.md	14	English
+lecs1-06	lecs1	Searching	ncert/Class 12/Computer Science/lecs1 - 06 - Searching.md	16	English
+lecs1-07	lecs1	Understanding Data	ncert/Class 12/Computer Science/lecs1 - 07 - Understanding Data.md	14	English
+lecs1-08	lecs1	Database Concepts	ncert/Class 12/Computer Science/lecs1 - 08 - Database Concepts.md	20	English
+lecs1-09	lecs1	Structured Query Language (SQL)	ncert/Class 12/Computer Science/lecs1 - 09 - Structured Query Language (SQL).md	50	English
+lecs1-10	lecs1	Computer Networks	ncert/Class 12/Computer Science/lecs1 - 10 - Computer Networks.md	22	English
+lecs1-11	lecs1	Data Communication	ncert/Class 12/Computer Science/lecs1 - 11 - Data Communication.md	20	English
+lecs1-12	lecs1	Security Aspects	ncert/Class 12/Computer Science/lecs1 - 12 - Security Aspects.md	18	English
+lecs1-13	lecs1	Project Based Learning	ncert/Class 12/Computer Science/lecs1 - 13 - Project Based Learning.md	8	English
+lecs1-ps	lecs1	Computer Science - Front Matter and Contents	ncert/Class 12/Computer Science/lecs1 - ps - Computer Science - Front Matter and Contents.md	12	English
+lhec1-01	lhec1	परिचय	ncert/Class 12/Economics/lhec1 - 01 - परिचय.md	8	Hindi
+lhec1-02	lhec1	राष्ट्रीय आय का लेखांकन	ncert/Class 12/Economics/lhec1 - 02 - राष्ट्रीय आय का लेखांकन.md	29	Hindi
+lhec1-03	lhec1	मुद्रा और बैंकिंग	ncert/Class 12/Economics/lhec1 - 03 - मुद्रा और बैंकिंग.md	18	Hindi
+lhec1-04	lhec1	आय और रोजगार के निर्धारण	ncert/Class 12/Economics/lhec1 - 04 - आय और रोजगार के निर्धारण.md	14	Hindi
+lhec1-05	lhec1	सरकारी बजट एवं अर्थव्यवस्था	ncert/Class 12/Economics/lhec1 - 05 - सरकारी बजट एवं अर्थव्यवस्था.md	20	Hindi
+lhec1-06	lhec1	खुली अर्थव्यवस्था समष्टि अर्थशास्त्र	ncert/Class 12/Economics/lhec1 - 06 - खुली अर्थव्यवस्था समष्टि अर्थशास्त्र.md	16	Hindi
+lhec1-gs	lhec1	शब्दावली	ncert/Class 12/Economics/lhec1 - gs - शब्दावली.md	7	Hindi
+lhec1-ps	lhec1	समष्टि अर्थशास्त्र एक परिचय - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Economics/lhec1 - ps - समष्टि अर्थशास्त्र एक परिचय - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+lhec2-01	lhec2	परिचय	ncert/Class 12/Economics/lhec2 - 01 - परिचय.md	8	Hindi
+lhec2-02	lhec2	उपभोक्ता के व्यवहार का सिद्धांत	ncert/Class 12/Economics/lhec2 - 02 - उपभोक्ता के व्यवहार का सिद्धांत.md	32	Hindi
+lhec2-03	lhec2	उत्पादन तथा लागत	ncert/Class 12/Economics/lhec2 - 03 - उत्पादन तथा लागत.md	20	Hindi
+lhec2-04	lhec2	पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत	ncert/Class 12/Economics/lhec2 - 04 - पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत.md	20	Hindi
+lhec2-05	lhec2	बाजार संतुलन	ncert/Class 12/Economics/lhec2 - 05 - बाजार संतुलन.md	19	Hindi
+lhec2-gl	lhec2	शब्दावली	ncert/Class 12/Economics/lhec2 - gl - शब्दावली.md	3	Hindi
+lhec2-ps	lhec2	व्यष्टि अर्थशास्त्र एक परिचय - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Economics/lhec2 - ps - व्यष्टि अर्थशास्त्र एक परिचय - प्रारंभिक पृष्ठ और विषय-सूची.md	10	Hindi
+lhgy1-01	lhgy1	मानव भूगोल - प्रकृति एवं विषय क्षेत्र	ncert/Class 12/Geography/lhgy1 - 01 - मानव भूगोल - प्रकृति एवं विषय क्षेत्र.md	6	Hindi
+lhgy1-02	lhgy1	विश्व जनसंख्या - वितरण घनत्व और वृद्धि	ncert/Class 12/Geography/lhgy1 - 02 - विश्व जनसंख्या - वितरण घनत्व और वृद्धि.md	6	Hindi
+lhgy1-03	lhgy1	मानव विकास	ncert/Class 12/Geography/lhgy1 - 03 - मानव विकास.md	8	Hindi
+lhgy1-04	lhgy1	प्राथमिक क्रियाएँ	ncert/Class 12/Geography/lhgy1 - 04 - प्राथमिक क्रियाएँ.md	14	Hindi
+lhgy1-05	lhgy1	द्वितीयक क्रियाएँ	ncert/Class 12/Geography/lhgy1 - 05 - द्वितीयक क्रियाएँ.md	9	Hindi
+lhgy1-06	lhgy1	तृतीयक और चतुर्थ क्रियाकलाप	ncert/Class 12/Geography/lhgy1 - 06 - तृतीयक और चतुर्थ क्रियाकलाप.md	9	Hindi
+lhgy1-07	lhgy1	परिवहन एवं संचार	ncert/Class 12/Geography/lhgy1 - 07 - परिवहन एवं संचार.md	17	Hindi
+lhgy1-08	lhgy1	अंतर्राष्ट्रीय व्यापार	ncert/Class 12/Geography/lhgy1 - 08 - अंतर्राष्ट्रीय व्यापार.md	8	Hindi
+lhgy1-a1	lhgy1	परिशिष्ट - मानव विकास सूचकांक	ncert/Class 12/Geography/lhgy1 - a1 - परिशिष्ट - मानव विकास सूचकांक.md	3	Hindi
+lhgy1-gl	lhgy1	शब्दावली	ncert/Class 12/Geography/lhgy1 - gl - शब्दावली.md	4	Hindi
+lhgy1-ps	lhgy1	मानव भूगोल के मूल सिद्धांत - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Geography/lhgy1 - ps - मानव भूगोल के मूल सिद्धांत - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+lhgy2-01	lhgy2	जनसंख्या - वितरण घनत्व वृद्धि और संघटन	ncert/Class 12/Geography/lhgy2 - 01 - जनसंख्या - वितरण घनत्व वृद्धि और संघटन.md	14	Hindi
+lhgy2-02	lhgy2	मानव बस्तियाँ	ncert/Class 12/Geography/lhgy2 - 02 - मानव बस्तियाँ.md	6	Hindi
+lhgy2-03	lhgy2	भूसंसाधन तथा कृषि	ncert/Class 12/Geography/lhgy2 - 03 - भूसंसाधन तथा कृषि.md	20	Hindi
+lhgy2-04	lhgy2	जल-संसाधन	ncert/Class 12/Geography/lhgy2 - 04 - जल-संसाधन.md	12	Hindi
+lhgy2-05	lhgy2	खनिज तथा ऊर्जा संसाधन	ncert/Class 12/Geography/lhgy2 - 05 - खनिज तथा ऊर्जा संसाधन.md	12	Hindi
+lhgy2-06	lhgy2	भारत के संदर्भ में नियोजन और सततपोषणीय विकास	ncert/Class 12/Geography/lhgy2 - 06 - भारत के संदर्भ में नियोजन और सततपोषणीय विकास.md	9	Hindi
+lhgy2-07	lhgy2	परिवहन तथा संचार	ncert/Class 12/Geography/lhgy2 - 07 - परिवहन तथा संचार.md	10	Hindi
+lhgy2-08	lhgy2	अंतर्राष्ट्रीय व्यापार	ncert/Class 12/Geography/lhgy2 - 08 - अंतर्राष्ट्रीय व्यापार.md	9	Hindi
+lhgy2-09	lhgy2	भौगोलिक परिप्रेक्ष्य में चयनित कुछ मुद्दे एवं समस्याएँ	ncert/Class 12/Geography/lhgy2 - 09 - भौगोलिक परिप्रेक्ष्य में चयनित कुछ मुद्दे एवं समस्याएँ.md	11	Hindi
+lhgy2-a1	lhgy2	परिशिष्ट शब्दावली और संदर्भ पुस्तकें	ncert/Class 12/Geography/lhgy2 - a1 - परिशिष्ट शब्दावली और संदर्भ पुस्तकें.md	12	Hindi
+lhgy2-ps	lhgy2	भारत लोग और अर्थव्यवस्था - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Geography/lhgy2 - ps - भारत लोग और अर्थव्यवस्था - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+lhgy3-01	lhgy3	आँकड़े - स्रोत और संकलन	ncert/Class 12/Geography/lhgy3 - 01 - आँकड़े - स्रोत और संकलन.md	12	Hindi
+lhgy3-02	lhgy3	आँकड़ों का प्रक्रमण	ncert/Class 12/Geography/lhgy3 - 02 - आँकड़ों का प्रक्रमण.md	10	Hindi
+lhgy3-03	lhgy3	आँकड़ों का आलेखी निरूपण	ncert/Class 12/Geography/lhgy3 - 03 - आँकड़ों का आलेखी निरूपण.md	23	Hindi
+lhgy3-04	lhgy3	स्थानिक सूचना प्रौद्योगिकी	ncert/Class 12/Geography/lhgy3 - 04 - स्थानिक सूचना प्रौद्योगिकी.md	19	Hindi
+lhgy3-ps	lhgy3	भूगोल में प्रयोगात्मक कार्य भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Geography/lhgy3 - ps - भूगोल में प्रयोगात्मक कार्य भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+lehs1-01	lehs1	Bricks, Beads and Bones - The Harappan Civilisation	ncert/Class 12/History (English)/lehs1 - 01 - Bricks, Beads and Bones - The Harappan Civilisation.md	27	English
+lehs1-02	lehs1	Kings, Farmers and Towns - Early States and Economies	ncert/Class 12/History (English)/lehs1 - 02 - Kings, Farmers and Towns - Early States and Economies.md	25	English
+lehs1-03	lehs1	Kinship, Caste and Class - Early Societies	ncert/Class 12/History (English)/lehs1 - 03 - Kinship, Caste and Class - Early Societies.md	29	English
+lehs1-04	lehs1	Thinkers, Beliefs and Buildings - Cultural Developments	ncert/Class 12/History (English)/lehs1 - 04 - Thinkers, Beliefs and Buildings - Cultural Developments.md	33	English
+lehs1-ps	lehs1	Themes in Indian History Part I - Front Matter and Contents	ncert/Class 12/History (English)/lehs1 - ps - Themes in Indian History Part I - Front Matter and Contents.md	14	English
+lehs2-05	lehs2	Through the Eyes of Travellers - Perceptions of Society	ncert/Class 12/History (English)/lehs2 - 05 - Through the Eyes of Travellers - Perceptions of Society.md	25	English
+lehs2-06	lehs2	Bhakti-Sufi Traditions - Changes in Religious Beliefs and Devotional Texts	ncert/Class 12/History (English)/lehs2 - 06 - Bhakti-Sufi Traditions - Changes in Religious Beliefs and Devotional Texts.md	30	English
+lehs2-07	lehs2	An Imperial Capital - Vijayanagara	ncert/Class 12/History (English)/lehs2 - 07 - An Imperial Capital - Vijayanagara.md	26	English
+lehs2-08	lehs2	Peasants, Zamindars and the State - Agrarian Society and the Mughal Empire	ncert/Class 12/History (English)/lehs2 - 08 - Peasants, Zamindars and the State - Agrarian Society and the Mughal Empire.md	31	English
+lehs2-ps	lehs2	Themes in Indian History Part II - Front Matter and Contents	ncert/Class 12/History (English)/lehs2 - ps - Themes in Indian History Part II - Front Matter and Contents.md	16	English
+lehs3-09	lehs3	Colonialism and the Countryside - Exploring Official Archives	ncert/Class 12/History (English)/lehs3 - 09 - Colonialism and the Countryside - Exploring Official Archives.md	31	English
+lehs3-10	lehs3	Rebels and the Raj - The Revolt of 1857 and Its Representations	ncert/Class 12/History (English)/lehs3 - 10 - Rebels and the Raj - The Revolt of 1857 and Its Representations.md	28	English
+lehs3-11	lehs3	Mahatma Gandhi and the Nationalist Movement - Civil Disobedience and Beyond	ncert/Class 12/History (English)/lehs3 - 11 - Mahatma Gandhi and the Nationalist Movement - Civil Disobedience and Beyond.md	30	English
+lehs3-12	lehs3	Framing the Constitution - The Beginning of a New Era	ncert/Class 12/History (English)/lehs3 - 12 - Framing the Constitution - The Beginning of a New Era.md	29	English
+lehs3-ps	lehs3	Themes in Indian History Part III - Front Matter and Contents	ncert/Class 12/History (English)/lehs3 - ps - Themes in Indian History Part III - Front Matter and Contents.md	14	English
+lhhs1-01	lhhs1	ईंटें मनके तथा अस्थियाँ - हड़प्पा सभ्यता	ncert/Class 12/History/lhhs1 - 01 - ईंटें मनके तथा अस्थियाँ - हड़प्पा सभ्यता.md	27	Hindi
+lhhs1-02	lhhs1	राजा किसान और नगर - आरंभिक राज्य और अर्थव्यवस्थाएँ	ncert/Class 12/History/lhhs1 - 02 - राजा किसान और नगर - आरंभिक राज्य और अर्थव्यवस्थाएँ.md	25	Hindi
+lhhs1-03	lhhs1	बंधुत्व जाति तथा वर्ग - आरंभिक समाज	ncert/Class 12/History/lhhs1 - 03 - बंधुत्व जाति तथा वर्ग - आरंभिक समाज.md	29	Hindi
+lhhs1-04	lhhs1	विचारक विश्वास और इमारतें - सांस्कृतिक विकास	ncert/Class 12/History/lhhs1 - 04 - विचारक विश्वास और इमारतें - सांस्कृतिक विकास.md	33	Hindi
+lhhs1-ps	lhhs1	भारतीय इतिहास के कुछ विषय भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/History/lhhs1 - ps - भारतीय इतिहास के कुछ विषय भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची.md	14	Hindi
+lhhs2-05	lhhs2	यात्रियों के नजरिए - समाज के बारे में उनकी समझ	ncert/Class 12/History/lhhs2 - 05 - यात्रियों के नजरिए - समाज के बारे में उनकी समझ.md	25	Hindi
+lhhs2-06	lhhs2	भक्ति-सूफी परंपराएँ	ncert/Class 12/History/lhhs2 - 06 - भक्ति-सूफी परंपराएँ.md	30	Hindi
+lhhs2-07	lhhs2	एक साम्राज्य की राजधानी - विजयनगर	ncert/Class 12/History/lhhs2 - 07 - एक साम्राज्य की राजधानी - विजयनगर.md	26	Hindi
+lhhs2-08	lhhs2	किसान जमींदार और राज्य	ncert/Class 12/History/lhhs2 - 08 - किसान जमींदार और राज्य.md	29	Hindi
+lhhs2-ps	lhhs2	भारतीय इतिहास के कुछ विषय भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/History/lhhs2 - ps - भारतीय इतिहास के कुछ विषय भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची.md	14	Hindi
+lhhs3-09	lhhs3	उपनिवेशवाद और देहात	ncert/Class 12/History/lhhs3 - 09 - उपनिवेशवाद और देहात.md	31	Hindi
+lhhs3-10	lhhs3	विद्रोही और राज	ncert/Class 12/History/lhhs3 - 10 - विद्रोही और राज.md	28	Hindi
+lhhs3-11	lhhs3	महात्मा गाँधी और राष्ट्रीय आंदोलन	ncert/Class 12/History/lhhs3 - 11 - महात्मा गाँधी और राष्ट्रीय आंदोलन.md	30	Hindi
+lhhs3-12	lhhs3	संविधान का निर्माण	ncert/Class 12/History/lhhs3 - 12 - संविधान का निर्माण.md	29	Hindi
+lhhs3-ps	lhhs3	भारतीय इतिहास के कुछ विषय भाग 3 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/History/lhhs3 - ps - भारतीय इतिहास के कुछ विषय भाग 3 - प्रारंभिक पृष्ठ और विषय-सूची.md	14	Hindi
+lhmh1-01	lhmh1	संबंध एवं फलन	ncert/Class 12/Mathematics/lhmh1 - 01 - संबंध एवं फलन.md	19	Hindi
+lhmh1-02	lhmh1	प्रतिलोम त्रिकोणमितीय फलन	ncert/Class 12/Mathematics/lhmh1 - 02 - प्रतिलोम त्रिकोणमितीय फलन.md	17	Hindi
+lhmh1-03	lhmh1	आव्यूह	ncert/Class 12/Mathematics/lhmh1 - 03 - आव्यूह.md	42	Hindi
+lhmh1-04	lhmh1	सारणिक	ncert/Class 12/Mathematics/lhmh1 - 04 - सारणिक.md	31	Hindi
+lhmh1-05	lhmh1	सांतत्य तथा अवकलनीयता	ncert/Class 12/Mathematics/lhmh1 - 05 - सांतत्य तथा अवकलनीयता.md	46	Hindi
+lhmh1-06	lhmh1	अवकलज के अनुप्रयोग	ncert/Class 12/Mathematics/lhmh1 - 06 - अवकलज के अनुप्रयोग.md	41	Hindi
+lhmh1-a1	lhmh1	परिशिष्ट 1 - गणित में उपपत्तियाँ	ncert/Class 12/Mathematics/lhmh1 - a1 - परिशिष्ट 1 - गणित में उपपत्तियाँ.md	9	Hindi
+lhmh1-a2	lhmh1	परिशिष्ट 2 - गणितीय निदर्शन	ncert/Class 12/Mathematics/lhmh1 - a2 - परिशिष्ट 2 - गणितीय निदर्शन.md	12	Hindi
+lhmh1-an	lhmh1	उत्तरमाला	ncert/Class 12/Mathematics/lhmh1 - an - उत्तरमाला.md	17	Hindi
+lhmh1-ps	lhmh1	गणित भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Mathematics/lhmh1 - ps - गणित भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची.md	14	Hindi
+lhmh2-07	lhmh2	समाकलन	ncert/Class 12/Mathematics/lhmh2 - 07 - समाकलन.md	68	Hindi
+lhmh2-08	lhmh2	समाकलनों के अनुप्रयोग	ncert/Class 12/Mathematics/lhmh2 - 08 - समाकलनों के अनुप्रयोग.md	8	Hindi
+lhmh2-09	lhmh2	अवकल समीकरण	ncert/Class 12/Mathematics/lhmh2 - 09 - अवकल समीकरण.md	38	Hindi
+lhmh2-10	lhmh2	सदिश बीजगणित	ncert/Class 12/Mathematics/lhmh2 - 10 - सदिश बीजगणित.md	37	Hindi
+lhmh2-11	lhmh2	त्रि-विमीय ज्यामिति	ncert/Class 12/Mathematics/lhmh2 - 11 - त्रि-विमीय ज्यामिति.md	17	Hindi
+lhmh2-12	lhmh2	रैखिक प्रोग्रामन	ncert/Class 12/Mathematics/lhmh2 - 12 - रैखिक प्रोग्रामन.md	12	Hindi
+lhmh2-13	lhmh2	प्रायिकता	ncert/Class 12/Mathematics/lhmh2 - 13 - प्रायिकता.md	34	Hindi
+lhmh2-ps	lhmh2	गणित भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Mathematics/lhmh2 - ps - गणित भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची.md	16	Hindi
+lhph1-01	lhph1	वैद्युत आवेश तथा क्षेत्र	ncert/Class 12/Physics/lhph1 - 01 - वैद्युत आवेश तथा क्षेत्र.md	43	Hindi
+lhph1-02	lhph1	स्थिरवैद्युत विभव तथा धारिता	ncert/Class 12/Physics/lhph1 - 02 - स्थिरवैद्युत विभव तथा धारिता.md	35	Hindi
+lhph1-03	lhph1	विद्युत धारा	ncert/Class 12/Physics/lhph1 - 03 - विद्युत धारा.md	26	Hindi
+lhph1-04	lhph1	गतिमान आवेश और चुंबकत्व	ncert/Class 12/Physics/lhph1 - 04 - गतिमान आवेश और चुंबकत्व.md	30	Hindi
+lhph1-05	lhph1	चुंबकत्व एवं द्रव्य	ncert/Class 12/Physics/lhph1 - 05 - चुंबकत्व एवं द्रव्य.md	17	Hindi
+lhph1-06	lhph1	वैद्युतचुंबकीय प्रेरण	ncert/Class 12/Physics/lhph1 - 06 - वैद्युतचुंबकीय प्रेरण.md	22	Hindi
+lhph1-07	lhph1	प्रत्यावर्ती धारा	ncert/Class 12/Physics/lhph1 - 07 - प्रत्यावर्ती धारा.md	24	Hindi
+lhph1-08	lhph1	वैद्युतचुंबकीय तरंगें	ncert/Class 12/Physics/lhph1 - 08 - वैद्युतचुंबकीय तरंगें.md	14	Hindi
+lhph1-an	lhph1	उत्तर	ncert/Class 12/Physics/lhph1 - an - उत्तर.md	9	Hindi
+lhph1-ps	lhph1	भौतिकी भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Physics/lhph1 - ps - भौतिकी भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची.md	16	Hindi
+lhph2-09	lhph2	किरण प्रकाशिकी एवं प्रकाशिक यंत्र	ncert/Class 12/Physics/lhph2 - 09 - किरण प्रकाशिकी एवं प्रकाशिक यंत्र.md	34	Hindi
+lhph2-10	lhph2	तरंग-प्रकाशिकी	ncert/Class 12/Physics/lhph2 - 10 - तरंग-प्रकाशिकी.md	19	Hindi
+lhph2-11	lhph2	विकिरण तथा द्रव्य की द्वैत प्रकृति	ncert/Class 12/Physics/lhph2 - 11 - विकिरण तथा द्रव्य की द्वैत प्रकृति.md	16	Hindi
+lhph2-12	lhph2	परमाणु	ncert/Class 12/Physics/lhph2 - 12 - परमाणु.md	16	Hindi
+lhph2-13	lhph2	नाभिक	ncert/Class 12/Physics/lhph2 - 13 - नाभिक.md	17	Hindi
+lhph2-14	lhph2	अर्धचालक इलेक्ट्रॉनिकी - पदार्थ युक्तियाँ तथा सरल परिपथ	ncert/Class 12/Physics/lhph2 - 14 - अर्धचालक इलेक्ट्रॉनिकी - पदार्थ युक्तियाँ तथा सरल परिपथ.md	20	Hindi
+lhph2-an	lhph2	परिशिष्ट और उत्तर	ncert/Class 12/Physics/lhph2 - an - परिशिष्ट और उत्तर.md	16	Hindi
+lhph2-ps	lhph2	भौतिकी भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Physics/lhph2 - ps - भौतिकी भाग 2 - प्रारंभिक पृष्ठ और विषय-सूची.md	14	Hindi
+lhps1-01	lhps1	दो ध्रुवीयता का अंत	ncert/Class 12/Political Science/lhps1 - 01 - दो ध्रुवीयता का अंत.md	14	Hindi
+lhps1-02	lhps1	सत्ता के समकालीन केंद्र	ncert/Class 12/Political Science/lhps1 - 02 - सत्ता के समकालीन केंद्र.md	14	Hindi
+lhps1-03	lhps1	समकालीन दक्षिण एशिया	ncert/Class 12/Political Science/lhps1 - 03 - समकालीन दक्षिण एशिया.md	16	Hindi
+lhps1-04	lhps1	अंतर्राष्ट्रीय संगठन	ncert/Class 12/Political Science/lhps1 - 04 - अंतर्राष्ट्रीय संगठन.md	18	Hindi
+lhps1-05	lhps1	समकालीन विश्व में सुरक्षा	ncert/Class 12/Political Science/lhps1 - 05 - समकालीन विश्व में सुरक्षा.md	18	Hindi
+lhps1-06	lhps1	पर्यावरण और प्राकृतिक संसाधन	ncert/Class 12/Political Science/lhps1 - 06 - पर्यावरण और प्राकृतिक संसाधन.md	18	Hindi
+lhps1-07	lhps1	वैश्वीकरण	ncert/Class 12/Political Science/lhps1 - 07 - वैश्वीकरण.md	16	Hindi
+lhps1-ps	lhps1	समकालीन विश्व राजनीति - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Political Science/lhps1 - ps - समकालीन विश्व राजनीति - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+lhps2-01	lhps2	राष्ट्र-निर्माण की चुनौतियाँ	ncert/Class 12/Political Science/lhps2 - 01 - राष्ट्र-निर्माण की चुनौतियाँ.md	24	Hindi
+lhps2-02	lhps2	एक दल के प्रभुत्व का दौर	ncert/Class 12/Political Science/lhps2 - 02 - एक दल के प्रभुत्व का दौर.md	18	Hindi
+lhps2-03	lhps2	नियोजित विकास की राजनीति	ncert/Class 12/Political Science/lhps2 - 03 - नियोजित विकास की राजनीति.md	10	Hindi
+lhps2-04	lhps2	भारत के विदेश संबंध	ncert/Class 12/Political Science/lhps2 - 04 - भारत के विदेश संबंध.md	18	Hindi
+lhps2-05	lhps2	कांग्रेस प्रणाली - चुनौतियाँ और पुनर्स्थापना	ncert/Class 12/Political Science/lhps2 - 05 - कांग्रेस प्रणाली - चुनौतियाँ और पुनर्स्थापना.md	20	Hindi
+lhps2-06	lhps2	लोकतांत्रिक व्यवस्था का संकट	ncert/Class 12/Political Science/lhps2 - 06 - लोकतांत्रिक व्यवस्था का संकट.md	20	Hindi
+lhps2-07	lhps2	क्षेत्रीय आकांक्षाएँ	ncert/Class 12/Political Science/lhps2 - 07 - क्षेत्रीय आकांक्षाएँ.md	24	Hindi
+lhps2-08	lhps2	भारतीय राजनीति - नए बदलाव	ncert/Class 12/Political Science/lhps2 - 08 - भारतीय राजनीति - नए बदलाव.md	23	Hindi
+lhps2-ps	lhps2	स्वतंत्र भारत में राजनीति - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Political Science/lhps2 - ps - स्वतंत्र भारत में राजनीति - प्रारंभिक पृष्ठ और विषय-सूची.md	15	Hindi
+lesy1-01	lesy1	Introducing Indian Society	ncert/Class 12/Sociology (English)/lesy1 - 01 - Introducing Indian Society.md	4	English
+lesy1-02	lesy1	The Demographic Structure of the Indian Society	ncert/Class 12/Sociology (English)/lesy1 - 02 - The Demographic Structure of the Indian Society.md	30	English
+lesy1-03	lesy1	Social Institutions - Continuity and Change	ncert/Class 12/Sociology (English)/lesy1 - 03 - Social Institutions - Continuity and Change.md	18	English
+lesy1-04	lesy1	The Market as a Social Institution	ncert/Class 12/Sociology (English)/lesy1 - 04 - The Market as a Social Institution.md	16	English
+lesy1-05	lesy1	Patterns of Social Inequality and Exclusion	ncert/Class 12/Sociology (English)/lesy1 - 05 - Patterns of Social Inequality and Exclusion.md	28	English
+lesy1-06	lesy1	The Challenges of Cultural Diversity	ncert/Class 12/Sociology (English)/lesy1 - 06 - The Challenges of Cultural Diversity.md	20	English
+lesy1-07	lesy1	Suggestions for Project Work	ncert/Class 12/Sociology (English)/lesy1 - 07 - Suggestions for Project Work.md	12	English
+lesy1-gl	lesy1	Indian Society - Glossary	ncert/Class 12/Sociology (English)/lesy1 - gl - Indian Society - Glossary.md	10	English
+lesy1-ps	lesy1	Indian Society - Front Matter and Contents	ncert/Class 12/Sociology (English)/lesy1 - ps - Indian Society - Front Matter and Contents.md	14	English
+lesy2-01	lesy2	Structural Change	ncert/Class 12/Sociology (English)/lesy2 - 01 - Structural Change.md	14	English
+lesy2-02	lesy2	Cultural Change	ncert/Class 12/Sociology (English)/lesy2 - 02 - Cultural Change.md	16	English
+lesy2-03	lesy2	The Constitution and Social Change	ncert/Class 12/Sociology (English)/lesy2 - 03 - The Constitution and Social Change.md	10	English
+lesy2-04	lesy2	Change and Development in Rural Society	ncert/Class 12/Sociology (English)/lesy2 - 04 - Change and Development in Rural Society.md	18	English
+lesy2-05	lesy2	Change and Development in Industrial Society	ncert/Class 12/Sociology (English)/lesy2 - 05 - Change and Development in Industrial Society.md	12	English
+lesy2-06	lesy2	Globalisation and Social Change	ncert/Class 12/Sociology (English)/lesy2 - 06 - Globalisation and Social Change.md	18	English
+lesy2-07	lesy2	Mass Media and Communications	ncert/Class 12/Sociology (English)/lesy2 - 07 - Mass Media and Communications.md	20	English
+lesy2-08	lesy2	Social Movements	ncert/Class 12/Sociology (English)/lesy2 - 08 - Social Movements.md	20	English
+lesy2-gl	lesy2	Social Change and Development in India - Glossary	ncert/Class 12/Sociology (English)/lesy2 - gl - Social Change and Development in India - Glossary.md	2	English
+lesy2-ps	lesy2	Social Change and Development in India - Front Matter and Contents	ncert/Class 12/Sociology (English)/lesy2 - ps - Social Change and Development in India - Front Matter and Contents.md	14	English
+lhsy1-01	lhsy1	भारतीय समाज - एक परिचय	ncert/Class 12/Sociology/lhsy1 - 01 - भारतीय समाज - एक परिचय.md	6	Hindi
+lhsy1-02	lhsy1	भारतीय समाज की जनसांख्यिकीय संरचना	ncert/Class 12/Sociology/lhsy1 - 02 - भारतीय समाज की जनसांख्यिकीय संरचना.md	32	Hindi
+lhsy1-03	lhsy1	सामाजिक संस्थाएँ - निरंतरता एवं परिवर्तन	ncert/Class 12/Sociology/lhsy1 - 03 - सामाजिक संस्थाएँ - निरंतरता एवं परिवर्तन.md	18	Hindi
+lhsy1-04	lhsy1	बाज़ार एक सामाजिक संस्था के रूप में	ncert/Class 12/Sociology/lhsy1 - 04 - बाज़ार एक सामाजिक संस्था के रूप में.md	16	Hindi
+lhsy1-05	lhsy1	सामाजिक विषमता एवं बहिष्कार के स्वरूप	ncert/Class 12/Sociology/lhsy1 - 05 - सामाजिक विषमता एवं बहिष्कार के स्वरूप.md	30	Hindi
+lhsy1-06	lhsy1	सांस्कृतिक विविधता की चुनौतियाँ	ncert/Class 12/Sociology/lhsy1 - 06 - सांस्कृतिक विविधता की चुनौतियाँ.md	22	Hindi
+lhsy1-07	lhsy1	परियोजना कार्य के लिए सुझाव	ncert/Class 12/Sociology/lhsy1 - 07 - परियोजना कार्य के लिए सुझाव.md	12	Hindi
+lhsy1-gl	lhsy1	भारतीय समाज - शब्दावली	ncert/Class 12/Sociology/lhsy1 - gl - भारतीय समाज - शब्दावली.md	10	Hindi
+lhsy1-ps	lhsy1	भारतीय समाज - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Sociology/lhsy1 - ps - भारतीय समाज - प्रारंभिक पृष्ठ और विषय-सूची.md	14	Hindi
+lhsy2-01	lhsy2	संरचनात्मक परिवर्तन	ncert/Class 12/Sociology/lhsy2 - 01 - संरचनात्मक परिवर्तन.md	14	Hindi
+lhsy2-02	lhsy2	सांस्कृतिक परिवर्तन	ncert/Class 12/Sociology/lhsy2 - 02 - सांस्कृतिक परिवर्तन.md	16	Hindi
+lhsy2-03	lhsy2	संविधान एवं सामाजिक परिवर्तन	ncert/Class 12/Sociology/lhsy2 - 03 - संविधान एवं सामाजिक परिवर्तन.md	10	Hindi
+lhsy2-04	lhsy2	ग्रामीण समाज में विकास एवं परिवर्तन	ncert/Class 12/Sociology/lhsy2 - 04 - ग्रामीण समाज में विकास एवं परिवर्तन.md	16	Hindi
+lhsy2-05	lhsy2	औद्योगिक समाज में परिवर्तन और विकास	ncert/Class 12/Sociology/lhsy2 - 05 - औद्योगिक समाज में परिवर्तन और विकास.md	14	Hindi
+lhsy2-06	lhsy2	भूमंडलीकरण और सामाजिक परिवर्तन	ncert/Class 12/Sociology/lhsy2 - 06 - भूमंडलीकरण और सामाजिक परिवर्तन.md	20	Hindi
+lhsy2-07	lhsy2	जनसंपर्क साधन और जनसंचार	ncert/Class 12/Sociology/lhsy2 - 07 - जनसंपर्क साधन और जनसंचार.md	20	Hindi
+lhsy2-08	lhsy2	सामाजिक आंदोलन	ncert/Class 12/Sociology/lhsy2 - 08 - सामाजिक आंदोलन.md	20	Hindi
+lhsy2-gl	lhsy2	भारत में सामाजिक परिवर्तन एवं विकास - शब्दावली	ncert/Class 12/Sociology/lhsy2 - gl - भारत में सामाजिक परिवर्तन एवं विकास - शब्दावली.md	2	Hindi
+lhsy2-ps	lhsy2	भारत में सामाजिक परिवर्तन एवं विकास - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 12/Sociology/lhsy2 - ps - भारत में सामाजिक परिवर्तन एवं विकास - प्रारंभिक पृष्ठ और विषय-सूची.md	12	Hindi
+iemh1-01	iemh1	Orienting Yourself - The Use of Coordinates	ncert/Class 9/Mathematics (English)/iemh1 - 01 - Orienting Yourself - The Use of Coordinates.md	15	English
+iemh1-02	iemh1	Introduction to Linear Polynomials	ncert/Class 9/Mathematics (English)/iemh1 - 02 - Introduction to Linear Polynomials.md	25	English
+iemh1-03	iemh1	The World of Numbers	ncert/Class 9/Mathematics (English)/iemh1 - 03 - The World of Numbers.md	27	English
+iemh1-04	iemh1	Exploring Algebraic Identities	ncert/Class 9/Mathematics (English)/iemh1 - 04 - Exploring Algebraic Identities.md	24	English
+iemh1-05	iemh1	I’m Up and Down, and Round and Round	ncert/Class 9/Mathematics (English)/iemh1 - 05 - I’m Up and Down, and Round and Round.md	26	English
+iemh1-06	iemh1	Measuring Space - Perimeter and Area	ncert/Class 9/Mathematics (English)/iemh1 - 06 - Measuring Space - Perimeter and Area.md	37	English
+iemh1-07	iemh1	The Mathematics of Maybe - Introduction to Probability	ncert/Class 9/Mathematics (English)/iemh1 - 07 - The Mathematics of Maybe - Introduction to Probability.md	19	English
+iemh1-08	iemh1	Predicting What Comes Next - Exploring Sequences and Progressions	ncert/Class 9/Mathematics (English)/iemh1 - 08 - Predicting What Comes Next - Exploring Sequences and Progressions.md	27	English
+iemh1-ps	iemh1	Ganita Manjari Part I - Front Matter and Contents	ncert/Class 9/Mathematics (English)/iemh1 - ps - Ganita Manjari Part I - Front Matter and Contents.md	20	English
+iemh2-09	iemh2	Propositions and their Converses	ncert/Class 9/Mathematics/iemh2 - 09 - Propositions and their Converses.md	7	English
+iemh2-10	iemh2	How Quantities Combine - Understanding Data	ncert/Class 9/Mathematics/iemh2 - 10 - How Quantities Combine - Understanding Data.md	29	English
+iemh2-11	iemh2	The World of Algorithms	ncert/Class 9/Mathematics/iemh2 - 11 - The World of Algorithms.md	14	English
+iemh2-12	iemh2	Quadrilaterals	ncert/Class 9/Mathematics/iemh2 - 12 - Quadrilaterals.md	34	English
+iemh2-13	iemh2	Two Variables One Line	ncert/Class 9/Mathematics/iemh2 - 13 - Two Variables One Line.md	38	English
+iemh2-14	iemh2	Math of Space - Surface Area and Volume	ncert/Class 9/Mathematics/iemh2 - 14 - Math of Space - Surface Area and Volume.md	42	English
+iemh2-ps	iemh2	Ganita Manjari Part 2 - Front Matter and Contents	ncert/Class 9/Mathematics/iemh2 - ps - Ganita Manjari Part 2 - Front Matter and Contents.md	20	English
+ihmh1-01	ihmh1	स्वयं को प्रवृत्त करना - निर्देशांकों का उपयोग	ncert/Class 9/Mathematics/ihmh1 - 01 - स्वयं को प्रवृत्त करना - निर्देशांकों का उपयोग.md	15	Hindi
+ihmh1-02	ihmh1	रैखिक बहुपदों का परिचय	ncert/Class 9/Mathematics/ihmh1 - 02 - रैखिक बहुपदों का परिचय.md	25	Hindi
+ihmh1-03	ihmh1	संख्याओं का संसार	ncert/Class 9/Mathematics/ihmh1 - 03 - संख्याओं का संसार.md	27	Hindi
+ihmh1-04	ihmh1	बीजीय सर्वसमिकाओं का अन्वेषण	ncert/Class 9/Mathematics/ihmh1 - 04 - बीजीय सर्वसमिकाओं का अन्वेषण.md	24	Hindi
+ihmh1-05	ihmh1	मैं हूँ गोल-गोल ऊपर-नीचे	ncert/Class 9/Mathematics/ihmh1 - 05 - मैं हूँ गोल-गोल ऊपर-नीचे.md	26	Hindi
+ihmh1-06	ihmh1	समष्टि मापन - परिमाप और क्षेत्रफल	ncert/Class 9/Mathematics/ihmh1 - 06 - समष्टि मापन - परिमाप और क्षेत्रफल.md	37	Hindi
+ihmh1-07	ihmh1	संभावनाओं का गणित - प्रायिकता का परिचय	ncert/Class 9/Mathematics/ihmh1 - 07 - संभावनाओं का गणित - प्रायिकता का परिचय.md	19	Hindi
+ihmh1-08	ihmh1	अगले पद का पूर्वानुमान - अनुक्रमों और श्रेढ़ियों का अन्वेषण	ncert/Class 9/Mathematics/ihmh1 - 08 - अगले पद का पूर्वानुमान - अनुक्रमों और श्रेढ़ियों का अन्वेषण.md	27	Hindi
+ihmh1-ps	ihmh1	गणित मंजरी भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 9/Mathematics/ihmh1 - ps - गणित मंजरी भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची.md	20	Hindi
+ihsc1-01	ihsc1	अन्वेषण - माध्यमिक विज्ञान के संसार में प्रवेश	ncert/Class 9/Science/ihsc1 - 01 - अन्वेषण - माध्यमिक विज्ञान के संसार में प्रवेश.md	7	Hindi
+ihsc1-02	ihsc1	कोशिका - जीवन की निर्माण इकाई	ncert/Class 9/Science/ihsc1 - 02 - कोशिका - जीवन की निर्माण इकाई.md	20	Hindi
+ihsc1-03	ihsc1	क्रियाशील ऊतक	ncert/Class 9/Science/ihsc1 - 03 - क्रियाशील ऊतक.md	20	Hindi
+ihsc1-04	ihsc1	अपने परिवेश में गति का वर्णन	ncert/Class 9/Science/ihsc1 - 04 - अपने परिवेश में गति का वर्णन.md	24	Hindi
+ihsc1-05	ihsc1	मिश्रण एवं उनके पृथक्करण का अन्वेषण	ncert/Class 9/Science/ihsc1 - 05 - मिश्रण एवं उनके पृथक्करण का अन्वेषण.md	22	Hindi
+ihsc1-06	ihsc1	गति पर बलों का प्रभाव	ncert/Class 9/Science/ihsc1 - 06 - गति पर बलों का प्रभाव.md	22	Hindi
+ihsc1-07	ihsc1	कार्य ऊर्जा एवं सरल मशीनें	ncert/Class 9/Science/ihsc1 - 07 - कार्य ऊर्जा एवं सरल मशीनें.md	24	Hindi
+ihsc1-08	ihsc1	एक यात्रा - परमाणु के भीतर	ncert/Class 9/Science/ihsc1 - 08 - एक यात्रा - परमाणु के भीतर.md	22	Hindi
+ihsc1-09	ihsc1	द्रव्य का परमाण्विक आधार	ncert/Class 9/Science/ihsc1 - 09 - द्रव्य का परमाण्विक आधार.md	22	Hindi
+ihsc1-10	ihsc1	ध्वनि तरंगें - अभिलक्षण एवं अनुप्रयोग	ncert/Class 9/Science/ihsc1 - 10 - ध्वनि तरंगें - अभिलक्षण एवं अनुप्रयोग.md	24	Hindi
+ihsc1-11	ihsc1	जनन - जीवन की निरंतरता	ncert/Class 9/Science/ihsc1 - 11 - जनन - जीवन की निरंतरता.md	20	Hindi
+ihsc1-12	ihsc1	जीवजगत का स्वरूप - विविधता एवं वर्गीकरण	ncert/Class 9/Science/ihsc1 - 12 - जीवजगत का स्वरूप - विविधता एवं वर्गीकरण.md	24	Hindi
+ihsc1-13	ihsc1	पृथ्वी एक तंत्र - ऊर्जा द्रव्य और जीवन	ncert/Class 9/Science/ihsc1 - 13 - पृथ्वी एक तंत्र - ऊर्जा द्रव्य और जीवन.md	19	Hindi
+ihsc1-an	ihsc1	उत्तर कुंजी	ncert/Class 9/Science/ihsc1 - an - उत्तर कुंजी.md	2	Hindi
+ihsc1-ps	ihsc1	अन्वेषण - प्रारंभिक पृष्ठ और विषय-सूची	ncert/Class 9/Science/ihsc1 - ps - अन्वेषण - प्रारंभिक पृष्ठ और विषय-सूची.md	24	Hindi
+iest1-01	iest1	Understanding Social Science	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest1 - 01 - Understanding Social Science.md	12	English
+iest1-02	iest1	Shaping of the Earth's Surface	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest1 - 02 - Shaping of the Earth's Surface.md	26	English
+iest1-03	iest1	Atmosphere and Climate	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest1 - 03 - Atmosphere and Climate.md	22	English
+iest1-04	iest1	Early Humans and Beginning of Civilisation	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest1 - 04 - Early Humans and Beginning of Civilisation.md	34	English
+iest1-05	iest1	State and Society up to 1000 CE	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest1 - 05 - State and Society up to 1000 CE.md	42	English
+iest1-06	iest1	Democracy	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest1 - 06 - Democracy.md	24	English
+iest1-07	iest1	Elections	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest1 - 07 - Elections.md	22	English
+iest1-08	iest1	Building Blocks in Economics - The Problem of Choice	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest1 - 08 - Building Blocks in Economics - The Problem of Choice.md	12	English
+iest1-09	iest1	The Price Puzzle - What Drives the Market	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest1 - 09 - The Price Puzzle - What Drives the Market.md	26	English
+iest1-ps	iest1	Understanding Society India and Beyond Part 1 - Front Matter and Contents	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest1 - ps - Understanding Society India and Beyond Part 1 - Front Matter and Contents.md	24	English
+iest2-01	iest2	Oceans and Life	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest2 - 01 - Oceans and Life.md	20	English
+iest2-02	iest2	Life on Earth	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest2 - 02 - Life on Earth.md	24	English
+iest2-03	iest2	Resistance and Resilience (1000-1700 CE)	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest2 - 03 - Resistance and Resilience (1000-1700 CE).md	36	English
+iest2-04	iest2	Governance and Public Policy	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest2 - 04 - Governance and Public Policy.md	26	English
+iest2-05	iest2	Managing Your Personal Finances	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest2 - 05 - Managing Your Personal Finances.md	18	English
+iest2-06	iest2	From Ideas to Startups	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest2 - 06 - From Ideas to Startups.md	28	English
+iest2-ps	iest2	Understanding Society India and Beyond Part 2 - Front Matter and Contents	ncert/Class 9/Social Science (History-Geography-Politics-Economics)/iest2 - ps - Understanding Society India and Beyond Part 2 - Front Matter and Contents.md	24	English
+LXK-x001	LXK	Front Matter	books/Laxmikanth Indian Polity/001 - Front Matter.md	11	English
+LXK-x002	LXK	Preface to the Sixth Edition	books/Laxmikanth Indian Polity/002 - Preface to the Sixth Edition.md	2	English
+LXK-x003	LXK	Preface to the First Edition	books/Laxmikanth Indian Polity/003 - Preface to the First Edition.md	1	English
+LXK-x004	LXK	Acknowledgements	books/Laxmikanth Indian Polity/004 - Acknowledgements.md	1	English
+LXK-x005	LXK	Year-Wise Break-up of the UPSC Questions on Indian Polity (General Studies—Prelims)	books/Laxmikanth Indian Polity/005 - Year-Wise Break-up of the UPSC Questions on Indian Polity (General Studies—Prelims).md	2	English
+LXK-x006	LXK	Year-Wise Break-up of the UPSC Marks on Indian Polity (General Studies—Mains)	books/Laxmikanth Indian Polity/006 - Year-Wise Break-up of the UPSC Marks on Indian Polity (General Studies—Mains).md	2	English
+LXK-x007	LXK	About the Civil Services Examination	books/Laxmikanth Indian Polity/007 - About the Civil Services Examination.md	26	English
+LXK-x008	LXK	List of Tables	books/Laxmikanth Indian Polity/008 - List of Tables.md	5	English
+LXK-x009	LXK	Part-I- Constitutional Framework	books/Laxmikanth Indian Polity/009 - Part-I- Constitutional Framework.md	1	English
+LXK-01	LXK	1 Historical Background	books/Laxmikanth Indian Polity/010 - 1 Historical Background.md	19	English
+LXK-02	LXK	2 Making of the Constitution	books/Laxmikanth Indian Polity/011 - 2 Making of the Constitution.md	22	English
+LXK-03	LXK	3 Salient Features of the Constitution	books/Laxmikanth Indian Polity/012 - 3 Salient Features of the Constitution.md	30	English
+LXK-04	LXK	4 Preamble of the Constitution	books/Laxmikanth Indian Polity/013 - 4 Preamble of the Constitution.md	15	English
+LXK-05	LXK	5 Union and its Territory	books/Laxmikanth Indian Polity/014 - 5 Union and its Territory.md	26	English
+LXK-06	LXK	6 Citizenship	books/Laxmikanth Indian Polity/015 - 6 Citizenship.md	24	English
+LXK-07	LXK	7 Fundamental Rights	books/Laxmikanth Indian Polity/016 - 7 Fundamental Rights.md	63	English
+LXK-08	LXK	8 Directive Principles of State Policy	books/Laxmikanth Indian Polity/017 - 8 Directive Principles of State Policy.md	24	English
+LXK-09	LXK	9 Fundamental Duties	books/Laxmikanth Indian Polity/018 - 9 Fundamental Duties.md	9	English
+LXK-10	LXK	10 Amendment of the Constitution	books/Laxmikanth Indian Polity/019 - 10 Amendment of the Constitution.md	8	English
+LXK-11	LXK	11 Basic Structure of the Constitution	books/Laxmikanth Indian Polity/020 - 11 Basic Structure of the Constitution.md	9	English
+LXK-x021	LXK	Part-II- System of Government	books/Laxmikanth Indian Polity/021 - Part-II- System of Government.md	1	English
+LXK-12	LXK	12 Parliamentary System	books/Laxmikanth Indian Polity/022 - 12 Parliamentary System.md	13	English
+LXK-13	LXK	13 Federal System	books/Laxmikanth Indian Polity/023 - 13 Federal System.md	13	English
+LXK-14	LXK	14 Centre–State Relations	books/Laxmikanth Indian Polity/024 - 14 Centre–State Relations.md	44	English
+LXK-15	LXK	15 Inter-State Relations	books/Laxmikanth Indian Polity/025 - 15 Inter-State Relations.md	13	English
+LXK-16	LXK	16 Emergency Provisions	books/Laxmikanth Indian Polity/026 - 16 Emergency Provisions.md	27	English
+LXK-x027	LXK	Part-III- Central Government	books/Laxmikanth Indian Polity/027 - Part-III- Central Government.md	1	English
+LXK-17	LXK	17 President	books/Laxmikanth Indian Polity/028 - 17 President.md	29	English
+LXK-18	LXK	18 Vice-President	books/Laxmikanth Indian Polity/029 - 18 Vice-President.md	11	English
+LXK-19	LXK	19 Prime Minister	books/Laxmikanth Indian Polity/030 - 19 Prime Minister.md	12	English
+LXK-20	LXK	20 Central Council of Ministers	books/Laxmikanth Indian Polity/031 - 20 Central Council of Ministers.md	19	English
+LXK-21	LXK	21 Cabinet Committees	books/Laxmikanth Indian Polity/032 - 21 Cabinet Committees.md	6	English
+LXK-22	LXK	22 Parliament	books/Laxmikanth Indian Polity/033 - 22 Parliament.md	88	English
+LXK-23	LXK	23 Parliamentary Committees	books/Laxmikanth Indian Polity/034 - 23 Parliamentary Committees.md	22	English
+LXK-24	LXK	24 Parliamentary Forums	books/Laxmikanth Indian Polity/035 - 24 Parliamentary Forums.md	8	English
+LXK-25	LXK	25 Parliamentary Group	books/Laxmikanth Indian Polity/036 - 25 Parliamentary Group.md	8	English
+LXK-26	LXK	26 Supreme Court	books/Laxmikanth Indian Polity/037 - 26 Supreme Court.md	25	English
+LXK-27	LXK	27 Judicial Review	books/Laxmikanth Indian Polity/038 - 27 Judicial Review.md	12	English
+LXK-28	LXK	28 Judicial Activism	books/Laxmikanth Indian Polity/039 - 28 Judicial Activism.md	13	English
+LXK-29	LXK	29 Public Interest Litigation	books/Laxmikanth Indian Polity/040 - 29 Public Interest Litigation.md	9	English
+LXK-x041	LXK	Part-IV- State Government	books/Laxmikanth Indian Polity/041 - Part-IV- State Government.md	1	English
+LXK-30	LXK	30 Governor	books/Laxmikanth Indian Polity/042 - 30 Governor.md	22	English
+LXK-31	LXK	31 Chief Minister	books/Laxmikanth Indian Polity/043 - 31 Chief Minister.md	8	English
+LXK-32	LXK	32 State Council of Ministers	books/Laxmikanth Indian Polity/044 - 32 State Council of Ministers.md	12	English
+LXK-33	LXK	33 State Legislature	books/Laxmikanth Indian Polity/045 - 33 State Legislature.md	42	English
+LXK-34	LXK	34 High Court	books/Laxmikanth Indian Polity/046 - 34 High Court.md	21	English
+LXK-35	LXK	35 Tribunals	books/Laxmikanth Indian Polity/047 - 35 Tribunals.md	8	English
+LXK-36	LXK	36 Subordinate Courts	books/Laxmikanth Indian Polity/048 - 36 Subordinate Courts.md	20	English
+LXK-37	LXK	37 Special Provisions for Some States	books/Laxmikanth Indian Polity/049 - 37 Special Provisions for Some States.md	12	English
+LXK-x050	LXK	Part-V- Local Government	books/Laxmikanth Indian Polity/050 - Part-V- Local Government.md	1	English
+LXK-38	LXK	38 Panchayati Raj	books/Laxmikanth Indian Polity/051 - 38 Panchayati Raj.md	36	English
+LXK-39	LXK	39 Municipalities	books/Laxmikanth Indian Polity/052 - 39 Municipalities.md	27	English
+LXK-x053	LXK	Part-VI- Union Territories and Special Areas	books/Laxmikanth Indian Polity/053 - Part-VI- Union Territories and Special Areas.md	1	English
+LXK-40	LXK	40 Union Territories	books/Laxmikanth Indian Polity/054 - 40 Union Territories.md	11	English
+LXK-41	LXK	41 Scheduled and Tribal Areas	books/Laxmikanth Indian Polity/055 - 41 Scheduled and Tribal Areas.md	9	English
+LXK-x056	LXK	Part-VII- Constitutional Bodies	books/Laxmikanth Indian Polity/056 - Part-VII- Constitutional Bodies.md	1	English
+LXK-42	LXK	42 Election Commission	books/Laxmikanth Indian Polity/057 - 42 Election Commission.md	8	English
+LXK-43	LXK	43 Union Public Service Commission	books/Laxmikanth Indian Polity/058 - 43 Union Public Service Commission.md	10	English
+LXK-44	LXK	44 State Public Service Commission	books/Laxmikanth Indian Polity/059 - 44 State Public Service Commission.md	10	English
+LXK-45	LXK	45 Finance Commission	books/Laxmikanth Indian Polity/060 - 45 Finance Commission.md	6	English
+LXK-46	LXK	46 Goods and Services Tax Council	books/Laxmikanth Indian Polity/061 - 46 Goods and Services Tax Council.md	6	English
+LXK-47	LXK	47 National Commission for SCs	books/Laxmikanth Indian Polity/062 - 47 National Commission for SCs.md	6	English
+LXK-48	LXK	48 National Commission for STs	books/Laxmikanth Indian Polity/063 - 48 National Commission for STs.md	6	English
+LXK-49	LXK	49 National Commission for BCs	books/Laxmikanth Indian Polity/064 - 49 National Commission for BCs.md	4	English
+LXK-50	LXK	50 Special Officer for Linguistic Minorities	books/Laxmikanth Indian Polity/065 - 50 Special Officer for Linguistic Minorities.md	6	English
+LXK-51	LXK	51 Comptroller and Auditor General of India	books/Laxmikanth Indian Polity/066 - 51 Comptroller and Auditor General of India.md	10	English
+LXK-52	LXK	52 Attorney General of India	books/Laxmikanth Indian Polity/067 - 52 Attorney General of India.md	6	English
+LXK-53	LXK	53 Advocate General of the State	books/Laxmikanth Indian Polity/068 - 53 Advocate General of the State.md	5	English
+LXK-x069	LXK	Part-VIII- Non-Constitutional Bodies	books/Laxmikanth Indian Polity/069 - Part-VIII- Non-Constitutional Bodies.md	1	English
+LXK-54	LXK	54 NITI Aayog	books/Laxmikanth Indian Polity/070 - 54 NITI Aayog.md	26	English
+LXK-55	LXK	55 National Human Rights Commission	books/Laxmikanth Indian Polity/071 - 55 National Human Rights Commission.md	9	English
+LXK-56	LXK	56 State Human Rights Commission	books/Laxmikanth Indian Polity/072 - 56 State Human Rights Commission.md	8	English
+LXK-57	LXK	57 Central Information Commission	books/Laxmikanth Indian Polity/073 - 57 Central Information Commission.md	8	English
+LXK-58	LXK	58 State Information Commission	books/Laxmikanth Indian Polity/074 - 58 State Information Commission.md	7	English
+LXK-59	LXK	59 Central Vigilance Commission	books/Laxmikanth Indian Polity/075 - 59 Central Vigilance Commission.md	11	English
+LXK-60	LXK	60 Central Bureau of Investigation	books/Laxmikanth Indian Polity/076 - 60 Central Bureau of Investigation.md	10	English
+LXK-61	LXK	61 Lokpal and Lokayuktas	books/Laxmikanth Indian Polity/077 - 61 Lokpal and Lokayuktas.md	14	English
+LXK-62	LXK	62 National Investigation Agency	books/Laxmikanth Indian Polity/078 - 62 National Investigation Agency.md	7	English
+LXK-63	LXK	63 National Disaster Management Authority	books/Laxmikanth Indian Polity/079 - 63 National Disaster Management Authority.md	8	English
+LXK-x080	LXK	Part-IX- Other Constitutional Dimensions	books/Laxmikanth Indian Polity/080 - Part-IX- Other Constitutional Dimensions.md	1	English
+LXK-64	LXK	64 Co-operative Societies	books/Laxmikanth Indian Polity/081 - 64 Co-operative Societies.md	9	English
+LXK-65	LXK	65 Official Language	books/Laxmikanth Indian Polity/082 - 65 Official Language.md	15	English
+LXK-66	LXK	66 Public Services	books/Laxmikanth Indian Polity/083 - 66 Public Services.md	9	English
+LXK-67	LXK	67 Rights and Liabilities of the Government	books/Laxmikanth Indian Polity/084 - 67 Rights and Liabilities of the Government.md	11	English
+LXK-68	LXK	68 Special Provisions Relating to Certain Classes	books/Laxmikanth Indian Polity/085 - 68 Special Provisions Relating to Certain Classes.md	8	English
+LXK-x086	LXK	Part-X- Political Dynamics	books/Laxmikanth Indian Polity/086 - Part-X- Political Dynamics.md	1	English
+LXK-69	LXK	69 Political Parties	books/Laxmikanth Indian Polity/087 - 69 Political Parties.md	18	English
+LXK-70	LXK	70 Role of Regional Parties	books/Laxmikanth Indian Polity/088 - 70 Role of Regional Parties.md	8	English
+LXK-71	LXK	71 Elections	books/Laxmikanth Indian Polity/089 - 71 Elections.md	22	English
+LXK-72	LXK	72 Election Laws	books/Laxmikanth Indian Polity/090 - 72 Election Laws.md	8	English
+LXK-73	LXK	73 Electoral Reforms	books/Laxmikanth Indian Polity/091 - 73 Electoral Reforms.md	22	English
+LXK-74	LXK	74 Voting Behaviour	books/Laxmikanth Indian Polity/092 - 74 Voting Behaviour.md	9	English
+LXK-75	LXK	75 Coalition Government	books/Laxmikanth Indian Polity/093 - 75 Coalition Government.md	8	English
+LXK-76	LXK	76 Anti-Defection Law	books/Laxmikanth Indian Polity/094 - 76 Anti-Defection Law.md	8	English
+LXK-77	LXK	77 Pressure Groups	books/Laxmikanth Indian Polity/095 - 77 Pressure Groups.md	8	English
+LXK-78	LXK	78 National Integration	books/Laxmikanth Indian Polity/096 - 78 National Integration.md	12	English
+LXK-79	LXK	79 Foreign Policy	books/Laxmikanth Indian Polity/097 - 79 Foreign Policy.md	16	English
+LXK-x098	LXK	Part-XI- Working of the Constitution	books/Laxmikanth Indian Polity/098 - Part-XI- Working of the Constitution.md	1	English
+LXK-80	LXK	80 National Commission to Review the Working of the Constitution	books/Laxmikanth Indian Polity/099 - 80 National Commission to Review the Working of the Constitution.md	33	English
+LXK-x100	LXK	Appendices	books/Laxmikanth Indian Polity/100 - Appendices.md	1	English
+LXK-AppI	LXK	Appendix I- Articles of the Constitution (1–395)	books/Laxmikanth Indian Polity/101 - Appendix I- Articles of the Constitution (1–395).md	45	English
+LXK-AppII	LXK	Appendix II- Subjects of Union, State and Concurrent Lists	books/Laxmikanth Indian Polity/102 - Appendix II- Subjects of Union, State and Concurrent Lists.md	11	English
+LXK-AppIII	LXK	Appendix III- Table of Precedence	books/Laxmikanth Indian Polity/103 - Appendix III- Table of Precedence.md	4	English
+LXK-AppIV	LXK	Appendix IV- Constitutional Amendments at a Glance	books/Laxmikanth Indian Polity/104 - Appendix IV- Constitutional Amendments at a Glance.md	22	English
+LXK-AppV	LXK	Appendix V- Presidents, Vice-Presidents, Prime Ministers, etc	books/Laxmikanth Indian Polity/105 - Appendix V- Presidents, Vice-Presidents, Prime Ministers, etc.md	9	English
+LXK-AppVI	LXK	Appendix VI- Chairpersons of the National Commissions	books/Laxmikanth Indian Polity/106 - Appendix VI- Chairpersons of the National Commissions.md	9	English
+LXK-AppVII	LXK	Appendix VII- UPSC Questions on Indian Polity (General Studies—Prelims 2010–2019)	books/Laxmikanth Indian Polity/107 - Appendix VII- UPSC Questions on Indian Polity (General Studies—Prelims 2010–2019).md	50	English
+LXK-AppVIII	LXK	Appendix VIII- Practice Questions on Indian Polity (General Studies—Prelims)	books/Laxmikanth Indian Polity/108 - Appendix VIII- Practice Questions on Indian Polity (General Studies—Prelims).md	29	English
+LXK-AppIX	LXK	Appendix IX- UPSC Questions on Indian Polity (General Studies—Mains 2010–2019)	books/Laxmikanth Indian Polity/109 - Appendix IX- UPSC Questions on Indian Polity (General Studies—Mains 2010–2019).md	18	English
+LXK-AppX	LXK	Appendix X- Practice Questions on Indian Polity (General Studies—Mains)	books/Laxmikanth Indian Polity/110 - Appendix X- Practice Questions on Indian Polity (General Studies—Mains).md	24	English
+COI-I	COI	Constitution Part/Schedule I (pocket diglot PDF p.33-34)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	2	English
+COI-II	COI	Constitution Part/Schedule II (pocket diglot PDF p.35-36)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	2	English
+COI-III	COI	Constitution Part/Schedule III (pocket diglot PDF p.37-51)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	15	English
+COI-IV	COI	Constitution Part/Schedule IV (pocket diglot PDF p.52-56)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	5	English
+COI-V	COI	Constitution Part/Schedule V (pocket diglot PDF p.57-100)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	44	English
+COI-VI	COI	Constitution Part/Schedule VI (pocket diglot PDF p.101-141)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	41	English
+COI-VII	COI	Constitution Part/Schedule VII (pocket diglot PDF p.142-142)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	1	English
+COI-VIII	COI	Constitution Part/Schedule VIII (pocket diglot PDF p.143-149)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	7	English
+COI-IX	COI	Constitution Part/Schedule IX (pocket diglot PDF p.150-157)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	8	English
+COI-IXA	COI	Constitution Part/Schedule IXA (pocket diglot PDF p.158-167)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	10	English
+COI-IXB	COI	Constitution Part/Schedule IXB (pocket diglot PDF p.168-173)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	6	English
+COI-X	COI	Constitution Part/Schedule X (pocket diglot PDF p.174-175)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	2	English
+COI-XI	COI	Constitution Part/Schedule XI (pocket diglot PDF p.176-182)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	7	English
+COI-XII	COI	Constitution Part/Schedule XII (pocket diglot PDF p.183-201)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	19	English
+COI-XIII	COI	Constitution Part/Schedule XIII (pocket diglot PDF p.202-203)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	2	English
+COI-XIV	COI	Constitution Part/Schedule XIV (pocket diglot PDF p.204-216)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	13	English
+COI-XV	COI	Constitution Part/Schedule XV (pocket diglot PDF p.217-219)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	3	English
+COI-XVI	COI	Constitution Part/Schedule XVI (pocket diglot PDF p.220-233)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	14	English
+COI-XVII	COI	Constitution Part/Schedule XVII (pocket diglot PDF p.234-238)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	5	English
+COI-XVIII	COI	Constitution Part/Schedule XVIII (pocket diglot PDF p.239-249)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	11	English
+COI-XIX	COI	Constitution Part/Schedule XIX (pocket diglot PDF p.250-258)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	9	English
+COI-XX	COI	Constitution Part/Schedule XX (pocket diglot PDF p.259-260)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	2	English
+COI-XXI	COI	Constitution Part/Schedule XXI (pocket diglot PDF p.261-282)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	22	English
+COI-XXII	COI	Constitution Part/Schedule XXII (pocket diglot PDF p.283-293)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	11	English
+COI-Sch2-4	COI	Constitution Part/Schedule Sch2-4 (pocket diglot PDF p.294-306)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	13	English
+COI-Sch5-6	COI	Constitution Part/Schedule Sch5-6 (pocket diglot PDF p.307-340)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	34	English
+COI-Sch7	COI	Constitution Part/Schedule Sch7 (pocket diglot PDF p.341-355)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	15	English
+COI-Sch8-12	COI	Constitution Part/Schedule Sch8-12 (pocket diglot PDF p.356-402)	research/_library/govt-of-india/constitution-of-india/2024-05-01/english/all/coi.md	47	English
+LIB-arc05	LIB	arc2-report-05-public-order	research/_library/govt-of-india/arc2-report-05-public-order/2007/english/all/arc05.md	182	English
+LIB-arc06	LIB	arc2-report-06-local-governance	research/_library/govt-of-india/arc2-report-06-local-governance/2007/english/all/arc06.md	443	English
+LIB-arc07	LIB	arc2-report-07-capacity-building-conflict-resolution	research/_library/govt-of-india/arc2-report-07-capacity-building-conflict-resolution/2008/english/all/arc07.md	252	English
+LIB-arc08	LIB	arc2-report-08-combating-terrorism	research/_library/govt-of-india/arc2-report-08-combating-terrorism/2008/english/all/arc08.md	201	English
+LIB-chakma	LIB	nsth-chakma-paper	research/_library/icmr-nirth/nsth-chakma-paper/n-a/english/all/chakma.md	14	English
+LIB-lsrules	LIB	rules-of-procedure	research/_library/lok-sabha/rules-of-procedure/17th-ed-2024/english/all/lsrules.md	263	English
+LIB-rssharma	LIB	ancient-india-rs-sharma	research/_library/ncert-old/ancient-india-rs-sharma/old/english/class-11/rssharma.md	206	English
+LIB-satish_chandra_medieval_p1	LIB	medieval-india-satish-chandra	research/_library/ncert-old/medieval-india-satish-chandra/old/english/part-1/satish_chandra_medieval_p1.md	178	English
+LIB-satish_chandra_medieval_p2	LIB	medieval-india-satish-chandra	research/_library/ncert-old/medieval-india-satish-chandra/old/english/part-2/satish_chandra_medieval_p2.md	139	English
+LIB-bipan	LIB	modern-india-bipan-chandra	research/_library/ncert-old/modern-india-bipan-chandra/pre-2006/english/class-12/bipan.md	0	English
+LIB-nios315	LIB	history-315-senior-secondary	research/_library/nios/history-315-senior-secondary/2023/english/all/nios315.md	521	English
+LIB-motion_resolution	LIB	practice-and-procedure	research/_library/rajya-sabha/practice-and-procedure/motions-and-resolutions/7th-ed/english/all/motion_resolution.md	8	English
+LIB-questions	LIB	practice-and-procedure	research/_library/rajya-sabha/practice-and-procedure/questions-and-half-an-hour-discussion/5th-ed/english/all/questions.md	9	English

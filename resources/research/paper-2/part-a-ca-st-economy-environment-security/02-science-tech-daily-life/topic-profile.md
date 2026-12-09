@@ -1,0 +1,9 @@
+# Topic profile - P2-A (ii) Science & technology in daily life
+
+- **Counts:** 5 questions · M1 3 / M2 1 / M3 0 / M4 0 / M0 1 / PENDING 0 · searched 5/5 · Verified 4 / Probable 0 / Hypothesis 1 · verified fingerprints (M1-M3): 4
+- **Level distribution:** L1 3 · L2 2 · L3 0 · L4 0 · L5 0
+- **Source mix (verified fingerprints, by source family):** QB-Sarthaks/Doubtnut -> 1, NCERT-Physics-12 -> 1, QB-Docsity-testbank -> 1, QB-Testbook -> 1
+- **Element-type mix:** back-of-chapter question 3, main-text 1
+- **Topic class:** `SOURCE-ANCHORED`
+- **What Stage 2 should mine:** ncert Class 11 Physics Ch 7 (gravitation), Class 12 Physics Ch 9 (ray optics); Testbook science-policy items.
+- **Open leads:** P2-Q014: NCERT seed to check: Class 11 Physics Ch 7/8 'Gravitation' section 'Escape speed' | also in NCERT (M3): NCERT · भौतिकी भाग 1 (Physics) · Class 11 · Hindi · Ch 7 'गुरुत्वाकर्षण' · §7.8 पलायन चाल · main-text · ncert/Class 11/Physics/khph1 - 07 - गुरुत्वाकर्षण.md line 1572 (heading), line 1926 (PDF pages 10-11); P2-Q016: English-edition seed: NCERT · Physics Part II · Class 12 · English (2026-27 reprint read); local Hindi edition in ncert/Class 12/Physics · Ch 9 'Ray Optics' · §9.4 Total internal ref | English-edition loc: https://ncert.nic.in/textbook/pdf/leph201.pdf (English edition text read; confirm page in local Hindi PDF) | English-edition snip: Optical fibres ... undergoes repeated total internal reflections along the length of the fibre; P2-Q028: also in NCERT (M2): NCERT · भौतिकी भाग 1 (Physics) · Class 11 · Hindi · Ch 7 'गुरुत्वाकर्षण' · विचारणीय विषय (Points to Ponder) item 4 · end-of-chapter · ncert/Class 11/Physics/khph1 - 07 - गुरुत्वाकर्षण.md line 3318-3320 (PDF page 16); P2-Q032: also in NCERT (M3): NCERT · Sociology (भारतीय समाज) · Class 12 · Hindi · Ch 6 'भूमंडलीकरण और सामाजिक परिवर्तन' · 'डिजिटल विभाजन' · main-text · ncert/Class 12/Sociology/lhsy2 - 06 - भूमंडलीकरण और सामाजिक परिवर्तन.md line 423, 474 (PDF pages 9, 11)

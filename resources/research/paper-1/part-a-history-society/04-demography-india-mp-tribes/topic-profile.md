@@ -1,0 +1,9 @@
+# Topic profile - P1-A (iv) Demography of India & MP, MP tribes
+
+- **Counts:** 5 questions · M1 4 / M2 0 / M3 1 / M4 0 / M0 0 / PENDING 0 · searched 5/5 · Verified 5 / Probable 0 / Hypothesis 0 · verified fingerprints (M1-M3): 5
+- **Level distribution:** L1 0 · L2 2 · L3 2 · L4 1 · L5 0
+- **Source mix (verified fingerprints, by source family):** NCERT-Sociology-12 -> 2, MP-tribal-research -> 2, Census-2011 -> 1, QB-Testbook -> 1
+- **Element-type mix:** main-text 4, back-of-chapter question 1
+- **Topic class:** `SOURCE-ANCHORED` - 5/5 traced: Sociology 12 Ch 2 (demography), ICMR-NIRTH tribal paper, Census 2011.
+- **What Stage 2 should mine:** lhsy1 Ch 2 (all indicators and boxes); ICMR-NIRTH tribal health/nutrition papers; Census 2011 MP ST tables; MP tribal research institute monographs.
+- **Open leads:** P1-Q027: English-edition seed: NCERT · Indian Society (Sociology) · rationalised edition, reprint 2026-27 (first ed. 2007) · Class 12 · English · Ch 2 'The Demographic Structure of the Indian | English-edition loc: research/_library/ncert/indian-society/rationalised-2026-27/english/class-12/lesy102.txt lines 313-316 | English-edition snip: declining in some countries like China, South Korea and specially India ... 'son preference' and the relative neglect of girl babies; P1-Q030: the same paper also seeds P1-Q035 - check MP GK books that copy it; P1-Q049: English-edition seed: NCERT · Indian Society (Sociology) · rationalised edition, reprint 2026-27 (first ed. 2007) · Class 12 · English · Ch 2 · §2.2 · chapter-PDF p.7 · main-text | English-edition loc: research/_library/ncert/indian-society/rationalised-2026-27/english/class-12/lesy102.txt lines 285-286 | English-edition snip: the maternal mortality rate is the number of women who die in childbirth per 1,00,000 live births

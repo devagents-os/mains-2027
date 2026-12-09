@@ -1,0 +1,9 @@
+# Topic profile - P1-B (ii) Union-state, federalism, local bodies
+
+- **Counts:** 10 questions · M1 3 / M2 4 / M3 1 / M4 2 / M0 0 / PENDING 0 · searched 10/10 · Verified 9 / Probable 1 / Hypothesis 0 · verified fingerprints (M1-M3): 8
+- **Level distribution:** L1 1 · L2 5 · L3 3 · L4 1 · L5 0
+- **Source mix (verified fingerprints, by source family):** Constitution-bare-text -> 6, NCERT-Polity-11 -> 1, NCERT-PolSci-11-ICW -> 1, Journalism -> 1, MoPR-official -> 1, QB-Challenger/StudyVirus -> 1
+- **Element-type mix:** main-text 6, box-quote 1, back-of-chapter question 1
+- **Topic class:** `SOURCE-ANCHORED` - Bare text (Arts 243-256, 356) + Class 11 Ch 7-8 + MoPR documents.
+- **What Stage 2 should mine:** Constitution Parts IX/IXA/XI; khps2 Ch 7 (federalism), Ch 8 (local governance); MoPR devolution / activity-mapping reports.
+- **Open leads:** P1-Q054: English-edition seed: NCERT · Indian Constitution at Work · Class 11 · English (2026-27 reprint read); local Hindi edition in ncert/Class 11/Political Science · Ch 7 'Federalism' · s | English-edition loc: https://ncert.nic.in/textbook/pdf/keps207.pdf (English edition text read; confirm page in local Hindi PDF) | English-edition snip: most controversial articles in the Constitution is Article 356; P1-Q058: GKToday mains Q on incomplete Eleventh Schedule devolution: 'Article 243G leaves devolution to state legislatures'; Testbook 69db3f62 PRI statements Q (Apr 2026) not a match | before NCERT pass: M4/Verified: Constitution of India Art 243G (C:\Users\hp\Pictures\mains\research\_library\govt-of-india\constitution-of-india\2024-05; P1-Q061: also in NCERT (M2): NCERT · भारत का संविधान: सिद्धांत और व्यवहार (Indian Constitution at Work) · rationalised/2026-27 reprint · Class 11 · Hindi · Ch 7 'संघवाद' · main-text · ncert/Class 11/Political Science/khps2 - 07 - संघवाद.md line 630 (PDF page 13)

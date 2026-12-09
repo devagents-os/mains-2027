@@ -1,0 +1,5 @@
+# Topic profile - P2-A (xii) External and internal security
+
+- **Counts:** 0 questions in the 29-Apr-2026 papers.
+- **Topic class:** `OPEN` - no question, so no source evidence. Stage 2/3 must rely on the syllabus wording and the source families that proved productive in neighbouring folders.
+- **What Stage 2 should mine:** No 2026 question; use the same internal-security compilations as (x)-(xiii).

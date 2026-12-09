@@ -1,0 +1,5 @@
+﻿# Raw source PDFs (already converted to .md)
+**/legacy/
+
+# Redundant zip bundles
+*.zip

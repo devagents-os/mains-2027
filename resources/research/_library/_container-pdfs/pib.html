@@ -1,0 +1,1184 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head id="Head1"><title>
+	Press Release Page | Press Information Bureau
+</title><link href="css/style.css?v=1" rel="stylesheet" type="text/css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="alternate stylesheet" href="css/change.css?v=1" media="screen" title="change" /><link rel="alternate stylesheet" href="css/green.css?v=1" media="screen" title="green" /><link rel="alternate stylesheet" href="css/yellow.css" media="screen" title="yellow" /><link rel="stylesheet" type="text/css" href="css/prtint.css" media="print" /><link rel="stylesheet" href="css/style3.1.css" type="text/css" /><link id="pibA11yCss" rel="stylesheet" href="/css/accessibility.css?v=7" type="text/css" />
+    <script type="text/javascript">
+        (function (d) {
+            var t = "";
+            try {
+                t = window.localStorage.getItem("pibStyle") || "";
+            } catch (e) {
+                t = "";
+            }
+            if (t === "orange") {
+                t = "yellow";
+            }
+            var c = t === "change" ? " pib-hc"
+                : t === "green" ? " pib-theme-green"
+                : t === "yellow" ? " pib-theme-yellow" : "";
+            d.documentElement.className += c + " pib-a11y-content";
+        }(document));
+    </script>
+
+    <script src="js/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript" src="/js/accessibility.js?v=7"></script>
+
+    <script type="text/javascript">
+            $(document).ready(function () {
+                  function getParameterByName(name) {
+                        var url = window.location.href;
+                        name = name.replace(/[\[\]]/g, '\\$&');
+                        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                              results = regex.exec(url);
+                        if (!results) return null;
+                        if (!results[2]) return '';
+                        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+                  }
+                  let prid = parseInt(getParameterByName('PRID'), 10);
+
+                  if (!isNaN(prid) && prid > 0) {
+                        $.ajax({
+                              type: "POST",
+                              url: "AjaxMethod.aspx/UpdatePRHitCount",
+                              async: false,
+                              data: JSON.stringify({ 'PermId': prid }),
+                              contentType: "application/json; charset=utf-8",
+                              dataType: "json",
+                              success: function (response) {
+                                    console.log(response);
+                              },
+                              error: function (error) {
+                                    console.log("Error in AJAX request", error);
+                              }
+                        });
+                  } else {
+                        console.log("Invalid parameters:", prid);
+                  }
+            });
+    </script>
+    <style type="text/css">
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+        }
+
+        full-width {
+            width: 100%;
+        }
+
+        .logo-left, .logo-center, .countdown {
+            display: flex;
+            align-items: center;
+        }
+
+            .logo-left img, .logo-center img {
+                height: 70px;
+            }
+
+        .countdown {
+            text-align: center;
+            background-color: var(--dbim-text, #150202);
+            border-radius: 10px;
+            padding: 10px;
+            border: 2px solid grey;
+        }
+
+        .firstnumber {
+            color: #000000;
+            position: absolute;
+            top: 50px;
+            right: 90px;
+            font-size: 30px;
+        }
+
+        .secondnumber {
+            position: absolute;
+            color: #000000;
+            right: 45px;
+            top: 50px;
+            font-size: 30px;
+        }
+
+        .countdown .days {
+            font-size: 35px;
+            color: gold;
+        }
+
+        .countdown p {
+            margin: 0;
+        }
+
+        .countdown .text {
+            font-size: 16px;
+        }
+
+        a {
+            word-break: break-all;
+        }
+
+        iframe, img {
+            max-width: 100%;
+        }
+        .innner-page-main-about-us-content-right-part ul > li, .content-area ul > li {
+  list-style: none !important;
+}
+        /* === DBIM 3.0 Option 4 Separator Line & Reading Meta Styling === */
+        .pr-share--footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            border-top: 1px solid var(--dbim-border, #d1d5db);
+            padding-top: 16px;
+            margin-top: 24px;
+        }
+
+        .pr-share__left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .pr-reading-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--dbim-text-secondary, #475569);
+            font-weight: 500;
+            white-space: nowrap;
+            margin-left: auto;
+        }
+
+        .pr-reading-meta__item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pr-reading-meta__divider {
+            color: var(--dbim-border, #cbd5e1);
+            font-weight: 300;
+        }
+
+        .pib-hc .pr-reading-meta,
+        .pib-hc .pr-reading-meta svg {
+            color: currentColor !important;
+        }
+
+        @media (max-width: 680px) {
+            .pr-share--footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .pr-reading-meta {
+                margin-left: 0;
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+
+        @media(max-width:1199px) {
+            .firstnumber {
+                top: 40px;
+                right: 72px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 35px;
+                top: 40px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:990px) {
+            .firstnumber {
+                top: 25px;
+                right: 54px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 25px;
+                top: 25px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:768px) {
+            .countdown, .days {
+                font-size: 12px !important;
+            }
+
+            .firstnumber {
+                top: 25%;
+                right: 8%;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 4.5%;
+                top: 25%;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:475px) {
+            .countdown, .days {
+                font-size: 10px !important;
+                top: 20%;
+            }
+
+            .bannerimgdiv {
+                padding: 0 !important;
+            }
+
+            .bannerimg {
+                width: 108% !important;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+$(function () {
+    $("[id*=printPDF]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+$(function () {
+    $("[id*=printPDFEvent]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+</script>
+
+    <link id="pibConsentCss" href="/css/consent.css?v=8" rel="stylesheet" type="text/css" /><link id="pibFontsCss" href="/css/fonts-noto.css?v=6" rel="stylesheet" type="text/css" /><link id="pibDbimCss" href="/css/dbim.css?v=1120" rel="stylesheet" type="text/css" /><meta property="og:title" content="India’s first Biosafety Level 3 Mobile Laboratory inaugurated in Nashik" /><meta property="og:url" content="https://pib.gov.in/PressReleasePage.aspx?PRID=1799305" /><meta property="og:description" content="Mumbai/Nashik, 18 February 2022
+
+ 
+
+Union Minister of State for Health and Family Welfare, Dr. Bharati Pravin Pawar inaugurated the first Biosafety level-3 (BSL-3) containment Mobile Laboratory of" /><meta property="og:image" content="https://static.pib.gov.in/WriteReadData/userfiles/image/WhatsAppImage2022-02-18at2.37.31PM3RD0.jpeg" /><meta property="og:type" content="article" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://static.pib.gov.in/WriteReadData/userfiles/image/WhatsAppImage2022-02-18at2.37.31PM3RD0.jpeg" />
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="C4E7H-KSCMC-422L4-W3EM5-U36MF",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"C4E7H-KSCMC-422L4-W3EM5-U36MF";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="eqcqeajqjoye2jafaiabmmarabvpun67-f-5e8437fe3-clienttons-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1825201","ak.ai":parseInt("1215205",10),"ak.ol":"0","ak.cr":12,"ak.ipv":6,"ak.proto":"http/1.1","ak.rid":"20e0bea6","ak.r":32730,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":56408,"ak.gh":"49.44.179.31","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1794783199","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==7PftxoRIyq8JvW9V4XELziro1FLyY3g6ulRfY/0cGS4DUygYAuCwYJhSOtb7HR/ln82ZZ+4bJp6IP+rUvAHeheKcjemKQpfYDHbgYH9swnfdQ/Wr6q9N2A8pJcWxtYDOTKepvlzSd2Tw/LPtVsDzTS/jDO26++LX5SLaS9yg+qx878ExEd3AnQ5P+7BdPj5Zyf3H8Q70Z+OOuAknE3tlIhPxPq8blNraObBu4qwbVQ9eTRceS7yDx6RI/m866/d/oscuqgfrangbTDporOfOX8a16u9VHo8hrz49e0TivCF7F3OWRNUuaX/ZGbZaSEJ17wwxaFlKBoiBLwsICL2B7gn8Ej0hj1IZyaKqzJhCv+L/qEuwFJ6M+tQop9RTnv3+Y+4MpHJCke3oHivYWDLeGsSlzOcUHzh5DmpBtgXx9X0=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+     style="position:absolute;width:0;height:0;overflow:hidden" id="dbim-icon-sprite">
+    <defs>
+        <symbol id="icon-angle-double-left" viewBox="0 0 24 24"><path d="M11.6 4.6 4.2 12l7.4 7.4 2.2-2.2L8.6 12l5.2-5.2z"/><path d="M19 4.6 11.6 12 19 19.4l2.2-2.2L16 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-angle-double-right" viewBox="0 0 24 24"><path d="M12.4 4.6 10.2 6.8 15.4 12l-5.2 5.2 2.2 2.2L19.8 12z"/><path d="M5 4.6 2.8 6.8 8 12l-5.2 5.2L5 19.4 12.4 12z"/></symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M20.8 10.6H9.6v2.8h11.2z"/><path d="M10.8 5.6 3.2 12l7.6 6.4z"/></symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M3.2 10.6h11.2v2.8H3.2z"/><path d="M13.2 5.6 20.8 12l-7.6 6.4z"/></symbol>
+        <symbol id="icon-blogger" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6.4 2.4h11.2a4 4 0 0 1 4 4v11.2a4 4 0 0 1-4 4H6.4a4 4 0 0 1-4-4V6.4a4 4 0 0 1 4-4zm2.8 5.2a2 2 0 0 0 0 4h2.4a2 2 0 0 0 0-4zm0 5.6a2 2 0 0 0 0 4h5.6a2 2 0 0 0 0-4z"/></symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M7.6 2.4H10v2.4H7.6z"/><path d="M14 2.4h2.4v2.4H14z"/><path fill-rule="evenodd" d="M4 4.8h16a1.6 1.6 0 0 1 1.6 1.6v13.2a1.6 1.6 0 0 1-1.6 1.6H4a1.6 1.6 0 0 1-1.6-1.6V6.4A1.6 1.6 0 0 1 4 4.8zm.4 5.6v8.4h15.2v-8.4z"/><path d="M6.4 12.4h3.2v3.2H6.4z"/></symbol>
+        <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15.4 4.6 8 12l7.4 7.4 2.2-2.2L12.4 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M8.6 4.6 6.4 6.8 11.6 12l-5.2 5.2 2.2 2.2L16 12z"/></symbol>
+        <symbol id="icon-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24"><path d="M10.8 3h2.4v7.6h3.4L12 16.6l-4.6-6h3.4z"/><path d="M4 17.2h2.4v2.4h11.2v-2.4H20v3.2a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 20.4z"/></symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M13.6 21.6v-8.4h2.8l.42-3.3h-3.22V7.8c0-.95.27-1.6 1.64-1.6h1.74V3.26a23 23 0 0 0-2.54-.13c-2.5 0-4.22 1.53-4.22 4.34v2.43H7.4v3.3h2.82v8.4z"/></symbol>
+        <symbol id="icon-fact-check" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4 3.6 5.6v6.2c0 4.6 3.4 8.6 8.4 9.8 5-1.2 8.4-5.2 8.4-9.8V5.6zm-1 13.2-3.6-3.6 1.7-1.7 1.9 1.9 4.5-4.5 1.7 1.7z"/></symbol>
+        <symbol id="icon-hashtag" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8.8 3h2.4l-1 6h3.2l1-6h2.4l-1 6h3.4v2.4h-3.8l-.6 3.2h3.6V17h-4l-1 5h-2.4l1-5h-3.2l-1 5H5.4l1-5H3V14.6h3.8l.6-3.2H3.8V9h4zm.6 8.4-.6 3.2h3.2l.6-3.2z"/></symbol>
+        <symbol id="icon-home" viewBox="0 0 24 24"><path d="M12 3.4 2.8 11.6h2.4v8.4a1 1 0 0 0 1 1h3.3v-5.4h5v5.4h3.3a1 1 0 0 0 1-1v-8.4h2.4z"/></symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.6 2.4h8.8a5.2 5.2 0 0 1 5.2 5.2v8.8a5.2 5.2 0 0 1-5.2 5.2H7.6a5.2 5.2 0 0 1-5.2-5.2V7.6a5.2 5.2 0 0 1 5.2-5.2zm0 2.4a2.8 2.8 0 0 0-2.8 2.8v8.8a2.8 2.8 0 0 0 2.8 2.8h8.8a2.8 2.8 0 0 0 2.8-2.8V7.6a2.8 2.8 0 0 0-2.8-2.8z"/><path fill-rule="evenodd" d="M12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 2.4a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/><circle cx="17.3" cy="6.7" r="1.3"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.8 8.8h3.6v12H4.8z"/><circle cx="6.6" cy="5.4" r="2.1"/><path d="M10.8 8.8h3.45v1.65h.05c.48-.9 1.65-1.85 3.4-1.85 3.63 0 4.3 2.35 4.3 5.4v6.6h-3.6v-5.85c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.95h-3.6z"/></symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M2.4 7.6v9.2a1.6 1.6 0 0 0 1.6 1.6h16a1.6 1.6 0 0 0 1.6-1.6V7.6L12 14z"/><path d="M21.2 5.4H2.8L12 11.8z"/></symbol>
+        <symbol id="icon-mail-open" viewBox="0 0 24 24"><path d="M2.4 9.8h19.2v9.6A1.6 1.6 0 0 1 20 21H4a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M12 2.6 21.6 9.2h-3.8L12 5.3 6.2 9.2H2.4z"/><path d="m3.9 11.2 8.1 5.4 8.1-5.4 1.5 1.3-9.6 6.4-9.6-6.4z"/></symbol>
+        <symbol id="icon-map-marker" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a7 7 0 0 0-7 7c0 5.2 7 12.2 7 12.2s7-7 7-12.2a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"/></symbol>
+        <symbol id="icon-newspaper" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.8 4.4h14.8v15.2H2.8zm2 2v11.2h10.8V6.4z"/><path d="M6 7.6h8.4v1.6H6z"/><path d="M6 10.8h8.4v1.6H6z"/><path d="M6 14h5.2v1.6H6z"/><path d="M18.4 8.4h2.8v9.6a1.4 1.4 0 0 1-2.8 0z"/></symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="7.4" y="4" width="3.6" height="16" rx="0.9"/><rect x="13" y="4" width="3.6" height="16" rx="0.9"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></symbol>
+        <symbol id="icon-picture" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.4 5.2h19.2v13.6H2.4zm2 2v9.6h15.2V7.2z"/><path d="M5.6 16.4 10 11l2.6 3 2-2.2 4 4.6z"/><circle cx="8" cy="10.4" r="1.5"/></symbol>
+        <symbol id="icon-press-conference" viewBox="0 0 24 24"><circle cx="12" cy="5.2" r="2.6"/><path d="M7.6 12.2a4.4 4.4 0 0 1 8.8 0z"/><circle cx="4.9" cy="9.6" r="2.2"/><path d="M1.8 15.2a3.1 3.1 0 0 1 6.2 0z"/><circle cx="19.1" cy="9.6" r="2.2"/><path d="M16 15.2a3.1 3.1 0 0 1 6.2 0z"/><path d="M6.6 13.6h10.8l2.2 7.8H4.4z"/></symbol>
+        <symbol id="icon-print" viewBox="0 0 24 24"><path d="M6.4 2.8h11.2v4.4H6.4z"/><path d="M4 8.4h16a1.6 1.6 0 0 1 1.6 1.6v5.6a1.6 1.6 0 0 1-1.6 1.6h-1.6v-2.8H6v2.8H4a1.6 1.6 0 0 1-1.6-1.6V10A1.6 1.6 0 0 1 4 8.4z"/><path d="M7.2 15.6h9.6v5.6H7.2z"/></symbol>
+        <symbol id="icon-rss" viewBox="0 0 24 24"><circle cx="4.8" cy="19.2" r="2.4"/><path d="M2.4 11.2v3.2a6.4 6.4 0 0 1 6.4 6.4H12A9.6 9.6 0 0 0 2.4 11.2z"/><path d="M2.4 4.8V8A13.6 13.6 0 0 1 16 21.6h3.2A16.8 16.8 0 0 0 2.4 4.8z"/></symbol>
+        <symbol id="icon-search-plus" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 2.8a7.2 7.2 0 1 0 0 14.4 7.2 7.2 0 0 0 0-14.4zm0 2.4a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/><path d="M15.3 14.6 21.2 20.5l-1.5 1.5-5.9-5.9z"/><path d="M9.2 6.8h1.6v2.4h2.4v1.6h-2.4v2.4H9.2v-2.4H6.8V9.2h2.4z"/></symbol>
+        <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5.6" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="18.4" r="3"/><path d="M8.3 10.9 15.7 7.2l.9 1.8-7.4 3.7z"/><path d="M9.2 13.1 16.6 16.8l-.9 1.8-7.4-3.7z"/></symbol>
+        <symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M4.2 3h4.3l11.3 18h-4.3z"/><path d="M19.3 3h-2.6L4.2 21h2.6z"/></symbol>
+        <symbol id="icon-university" viewBox="0 0 24 24"><path d="M12 2.4 21.6 7.2v1.6H2.4V7.2z"/><path d="M4.8 10.4h2.4v8H4.8z"/><path d="M9.2 10.4h2.4v8H9.2z"/><path d="M13.4 10.4h2.4v8h-2.4z"/><path d="M17.6 10.4H20v8h-2.4z"/><path d="M3.2 19.8h17.6v1.8H3.2z"/></symbol>
+        <symbol id="icon-volume-up" viewBox="0 0 24 24"><path d="M3.2 9.2h3.3l5-4.2v14l-5-4.2H3.2z"/><path d="M14.6 8.4a5 5 0 0 1 0 7.2l1.6 1.6a7.2 7.2 0 0 0 0-10.4z"/><path d="M17.4 5.6a8.8 8.8 0 0 1 0 12.8l1.5 1.5a10.9 10.9 0 0 0 0-15.8z"/></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a9.5 9.5 0 0 0-8.1 14.5L2.4 21.6l4.8-1.4A9.5 9.5 0 1 0 12 2.4zm0 2.2a7.3 7.3 0 1 1-3.8 13.5l-.4-.2-2.6.7.7-2.5-.3-.4A7.3 7.3 0 0 1 12 4.6z"/><path d="M9.4 7.8c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3c-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.6c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5z"/></symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10.2 15.1V8.9l5.1 3.1z"/></symbol>
+    </defs>
+</svg>
+
+    <form method="post" action="./PressReleasePage.aspx?PRID=1799305&amp;reg=48&amp;lang=2" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="sc_HiddenField" id="sc_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPQet1wIx1Q48y3xJY2k25Y7qxH5RrQ9qQcN-OiTC9guZtri9w2&amp;t=639191042600000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=x6wALODbMJK5e0eRC_p1LdIxBJXt0U_WW5GWfJqHAqo6frgCmGRfEywglicTersO2OKrFhK1gAIp0Wk2al2YrpdR3uWqH6f4nfjBsCyRUfTUUVmb0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=P5lTttoqSeZXoYRLQMIScH645UK3RD852IErF2548Wz9Ssv0rLjB4fhVKnHcMpqkaMHpNAGOeWY02Lf4aBYN9-dVBme_SNK5KJwmFQNpMixYDZ7M0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/PressReleasePage.aspx?_TSM_HiddenField_=sc_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.7.123%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a5a4df314-b4a2-4da2-a207-9284f1b1e96c%3ade1feab2%3af2c8e708%3a8613aea7%3af9cec9bc%3a3202a5a2%3aab09e3fe%3a87104b7c%3a720a52bf%3a589eaa30%3aa67c2700%3abe6fb298" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="59B53027" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="ojgMF2dDfupUm3hAtvQ5fJv4fCeIz18XI2ktmVPstcQDWq533hkFAQ+9zpmyHEXgLSeIi3X2IWZIvCAXSFrRIwh863BM+uc/d//CMnbwpeGtBZ4zZfI+60TkPFNECLjA2siSbj1qfIm0w/N+PUl/7+i+U8wNSPeYu9Pfzc7+yspbzoK3nchoCwMCznTrEydxUSwDEK1Y8fW8JPLMzOJY+9yU/p9i6M1d8utN3k7ILt9AeIeuDZVxUn/8l6meCK/mRmdYesesslRZlkznERz/YP/UBlY=" />
+</div>
+        
+        <div id="templateCss"></div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('sc', 'form1', ['tupdate12','update12'], [], [], 90, '');
+//]]>
+</script>
+
+        <input type="hidden" name="hfGridHtml" id="hfGridHtml" />
+        <div class="container" style='margin-bottom: 50px;'>
+            <div id="accessories">
+                
+                <div class="pull-right" style="display: flex">
+                    <div id="voll"></div>
+                    <div id="vollDT"></div>
+                    
+
+<span class="print-icons">
+<input type="image" name="Print1$print" id="Print1_print" aria-label="Print" src="images/printer_icon.png" alt="print page button" style="padding: 5px 10px 5px 10px;" />
+</span>
+                </div>
+            </div>
+            <input type="hidden" name="hydpermid" id="hydpermid" value="1799305" />
+            
+
+            <div class="innner-page-main-about-us-content-right-part">
+                <div id="MinistryName" class="MinistryNameSubhead text-center">
+                    Ministry of Health and Family Welfare
+                </div>
+                <div id="lg_g"><div class='log_oo'>  <img src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png' alt='azadi ka amrit mahotsav' /> </div></div>
+
+                <div class="text-center event-heading-background">
+                    
+                    <h1 id="Titleh2">
+                        India’s first Biosafety Level 3 Mobile Laboratory inaugurated in Nashik
+                    </h1>
+                    <h3 id="Subtitleh3">
+                        <span id="ltrSubtitle"><br/>Mobile laboratories can help during outbreaks of highly infectious pathogens, in early detection and quick containment: DG, ICMR</span>
+                    </h3>
+                    
+                    
+                </div>
+
+                
+                
+
+                <div id="PrDateTime" class="ReleaseDateSubHeaddateTime text-center pt20">
+                    Posted On:
+                              18 FEB 2022 5:11PM by PIB Mumbai
+                </div>
+                
+                <div class='pt20'>
+                </div>
+                <input type="hidden" name="hydphotoUrl" id="hydphotoUrl" />
+                
+
+                <!-- Release content wrapper for client-side zero-reflow word count -->
+                <div id="pibReleaseBody">
+                    <p style="text-align:right"><strong><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">Mumbai/Nashik, 18 February 2022</span></span></strong></p>
+
+<p style="text-align:justify">&nbsp;</p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">Union Minister of State for Health and Family Welfare, Dr. Bharati Pravin Pawar inaugurated the first Biosafety level-3 (BSL-3) containment Mobile Laboratory of South Asia in the Nasik district of Maharashtra today. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif; font-size:14px">The mobile laboratory has been set up to investigate newly emerging and re-emerging viral infections that are highly infectious and of lethal potential to human beings.</span></p>
+
+<p style="text-align:center"><img src="https://static.pib.gov.in/WriteReadData/userfiles/image/WhatsAppImage2022-02-18at2.37.31PM3RD0.jpeg" style="height:259px; width:500px" /></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">Speaking on the occasion, Union Minister Dr. Bharati Pawar said that the Biosafety level-3 Mobile Laboratory is a significant value addition to the Government&rsquo;s efforts to strengthen healthcare infrastructure through the Pradhan Mantri Ayushman Bharat Health Infrastructure Mission </span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif; font-size:14px">Dr Pawar further said the mobile Lab will help in real-time data collection which will enable us to ensure quick containment and preventing further spread of any emerging viral infections.&nbsp; She added that this lab is one of the finest examples of our resolve for an </span><span style="font-size:14px"><span style="font-family:Verdana,Geneva,sans-serif">Aatma Nirbhar Bharat</span></span><span style="font-family:Verdana,Geneva,sans-serif; font-size:14px">.</span></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif; font-size:14px">The laboratory has been designed and built by Indian Council of Medical Research in collaboration with Mumbai based bio-safety equipment maker Klenzaids.</span></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">DG, Indian Council of Medical Research (ICMR), Dr. Balram Bhargava termed the launch of the mobile laboratory as &lsquo;historic&rsquo; and added that this is the first Mobile BSL-3 Laboratory of South Asia region.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif; font-size:14px">The DG recalled that during Nipah virus outbreak in Kerala, samples had to transported to National Institute of Virology, Pune. &ldquo;It was then we felt a mobile laboratory could be of great help during outbreaks of highly infectious pathogens. Such mobile Laboratories can be stationed at different regions of the country and may be mobilised in case of sudden outbreaks.&rdquo;</span></p>
+
+<p style="text-align:justify"><strong>Importance of Mobile BSL Laboratories</strong></p>
+
+<p style="text-align:center"><img src="https://static.pib.gov.in/WriteReadData/userfiles/image/111111111111111111111111114PT6.jpg" style="height:336px; width:500px" /></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">The need for such laboratories is more pronounced in India and the neighbouring regions, with vast animal and human population living in proximity. </span></span></p>
+
+<p style="text-align:center"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px"><img alt="" src="https://static.pib.gov.in/WriteReadData/userfiles/image/Nashik-C3ZD.jpg" style="width:500px" /></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">Existing infrastructure of BSL-3 laboratories is fixed and dependent on transporting samples from near and far locations, often leading to delays in diagnosis.&nbsp; In view of repeated outbreaks of highly infectious pathogens like Nipah, Zika, Avian influenza and now COVID-19, it is critical to be able to detect the emerging pidemics/pandemics at a very early stage to enable quick containment and preventing spread.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif; font-size:14px">To address this issue, ICMR and Klenzaids joined hands to design and build India&rsquo;s&nbsp; first Mobile BSL-3 Enhanced Laboratory- BioKlenz&reg; . Built at a cost of about Rs. 25 crores, the BSL-3 Enhanced Laboratory is a self-sufficient unit, which has every system and equipment essential for full standalone operation.</span></p>
+
+<p style="text-align:center"><img alt="" src="https://static.pib.gov.in/WriteReadData/userfiles/image/Nashik8HEN.jpg" style="width:500px" /></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">The laboratory is airtight, access-controlled, bio-decontaminable, fitted with safe change HEPA (High Efficiency Particulate Absorbing) filtration and biological liquid waste decontamination system, giving it the tag of BSL-3 Enhanced. The lab is controlled through an intelligent control automation system, which maintains the working environment under negative air pressure, maintains equipment parameters and records all necessary data</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif; font-size:14px">The mobile laboratory provides a public health solution to this problem. It can be simply driven around to various locations, just like a normal bus. &nbsp;This laboratory will be able to access remote and forested areas of the country where specially trained scientists from ICMR can investigate outbreaks using samples from humans and animal sources.&nbsp; These activities will ensure timely and on-site diagnosis with rapid turnaround time for reporting these outbreaks.&nbsp;</span></p>
+
+<p style="text-align:justify">&nbsp;</p>
+
+<p style="text-align:center"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">* * *</span></span></p>
+
+<p><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">PIB Mum 001/ DJM/ JPS / Prarthna/DR</span></span></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p style="text-align:center"><span style="font-size:14px"><span style="font-family:Arial,Helvetica,sans-serif"><span style="color:#1155cc">Follow us on social media:&nbsp;<img src="http://static.pib.gov.in/WriteReadData/userfiles/image/Twitter-iconI0HR.jpg" style="height:20px; width:20px" /></span><a href="https://twitter.com/pibmumbai" target="_blank">@PIBMumbai</a>&nbsp;&nbsp; <img alt="Image result for facebook icon" src="http://static.pib.gov.in/WriteReadData/userfiles/image/fbO3SQ.jpg" style="height:16px; width:16px" />&nbsp;/<a href="https://www.facebook.com/PIBMumbai/" target="_blank">PIBMumbai</a>&nbsp; &nbsp;<img alt="" src="http://static.pib.gov.in/WriteReadData/userfiles/image/Instagram-IconX9CA.png" style="height:20px; width:20px" />&nbsp;<a href="http://instagram.com/pibmumbai" target="_blank">/pibmumbai</a>&nbsp;&nbsp;<a style='color:black;text-decoration:none;pointer-events:none;' href=pibmumbai[at]gmail[dot]com"><img alt="" src="http://static.pib.gov.in/WriteReadData/userfiles/image/emailXG3L.jpg" style="height:22px; width:20px" />pibmumbai[at]gmail[dot]com</a></span></span></p>
+
+                </div>
+
+                <div id="reel_pic">
+                </div>
+
+                <br />
+                <span id="ReleaseId">(Release ID: 1799305)</span>
+                <span id="lblViews">Visitor Counter : 5107</span>
+                <div>
+                    
+                </div>
+                
+
+                <span id="lblRefPhoto"></span>
+
+                <div class="BackgroundRelease">
+                    
+                </div>
+                <div>
+                    
+                </div>
+                <div class="ReleaseLang">Read this release in: 
+                
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=1799267' target="_blank">
+                            Marathi </a>
+                    
+                </div>
+
+                
+                
+
+                <div class="RelTag">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="clear">
+                </div>
+
+                <!-- DBIM 3.0 Option 4: Separator Line with Left Share Rail & Right Reading Metrics -->
+                <div class="pr-share pr-share--footer" role="region" aria-label="Share and reading details">
+                    <div class="pr-share__left">
+                        <span class="pr-share__label" aria-hidden="true">Share</span>
+                        <ul class="pr-share__list">
+                            <li><a class="pr-share__btn pr-share__btn--facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1799305"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on Facebook">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-facebook" xlink:href="#icon-facebook"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--twitter"
+                                href="https://twitter.com/intent/tweet?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1799305"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on X">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-twitter" xlink:href="#icon-twitter"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--whatsapp"
+                                href="https://api.whatsapp.com/send?text=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1799305"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on WhatsApp">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-whatsapp" xlink:href="#icon-whatsapp"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--linkedin"
+                                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1799305"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on LinkedIn">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-linkedin" xlink:href="#icon-linkedin"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--mail"
+                                href="mailto:?subject=Press+release+from+PIB&amp;body=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1799305"
+                                aria-label="Share by email">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-mail" xlink:href="#icon-mail"></use>
+                                </svg>
+                            </a></li>
+                        </ul>
+                    </div>
+                    <div class="pr-reading-meta" id="prReadingMeta" aria-label="Reading statistics">
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Document / Word Count Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5" />
+                                <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" />
+                            </svg>
+                            <span id="prWordCount">-- words</span>
+                        </span>
+
+                        <span class="pr-reading-meta__divider" aria-hidden="true">|</span>
+
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Precision Clock / Read Time Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                            </svg>
+                            <span id="prReadTime">-- min read</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div id="RelLink" class="RelLink">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <center>
+                    
+                </center>
+            </div>
+
+            <div id="update12">
+	
+                    
+                    <input type="hidden" name="Hidden" id="Hidden" />
+                    <div id="P_CategoryManagement" class="ModalWindow" style="border-width:0px;height:60%;width:60%;overflow:auto;display: none">
+		
+                        <div>
+                            <input type="image" name="btnClose" id="btnClose" src="images/close_flat_icon.png" />
+                        </div>
+                        <div id="description">
+                        </div>
+                        <div class="text-center">
+                            <h2>
+                                
+                                <br>
+                                
+                            </h2>
+                        </div>
+                        <br />
+                        <div class="clear">
+                        </div>
+                        
+                    
+	</div>
+                
+</div>
+        </div>
+
+        <div id="PdfDiv" style="display: none;">
+            <table width="100%">
+                <tr>
+                    <td style="font-weight: 200; text-align: center">
+                        Ministry of Health and Family Welfare
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            India’s first Biosafety Level 3 Mobile Laboratory inaugurated in Nashik
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            <div style='height:30px;width:100%;'></div>Mobile laboratories can help during outbreaks of highly infectious pathogens, in early detection and quick containment: DG, ICMR
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="text-align: center; font-size: 14px;">
+                            Posted On:
+                                          18 FEB 2022 5:11PM by PIB Mumbai
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: left; font-size: 16px;">
+                            <p style="text-align:right"><strong><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">Mumbai/Nashik, 18 February 2022</span></span></strong></p>
+
+<p style="text-align:justify">&nbsp;</p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">Union Minister of State for Health and Family Welfare, Dr. Bharati Pravin Pawar inaugurated the first Biosafety level-3 (BSL-3) containment Mobile Laboratory of South Asia in the Nasik district of Maharashtra today. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif; font-size:14px">The mobile laboratory has been set up to investigate newly emerging and re-emerging viral infections that are highly infectious and of lethal potential to human beings.</span></p>
+
+<p style="text-align:center"><img src="https://static.pib.gov.in/WriteReadData/userfiles/image/WhatsAppImage2022-02-18at2.37.31PM3RD0.jpeg" style="height:259px; width:500px" /></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">Speaking on the occasion, Union Minister Dr. Bharati Pawar said that the Biosafety level-3 Mobile Laboratory is a significant value addition to the Government&rsquo;s efforts to strengthen healthcare infrastructure through the Pradhan Mantri Ayushman Bharat Health Infrastructure Mission </span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif; font-size:14px">Dr Pawar further said the mobile Lab will help in real-time data collection which will enable us to ensure quick containment and preventing further spread of any emerging viral infections.&nbsp; She added that this lab is one of the finest examples of our resolve for an </span><span style="font-size:14px"><span style="font-family:Verdana,Geneva,sans-serif">Aatma Nirbhar Bharat</span></span><span style="font-family:Verdana,Geneva,sans-serif; font-size:14px">.</span></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif; font-size:14px">The laboratory has been designed and built by Indian Council of Medical Research in collaboration with Mumbai based bio-safety equipment maker Klenzaids.</span></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">DG, Indian Council of Medical Research (ICMR), Dr. Balram Bhargava termed the launch of the mobile laboratory as &lsquo;historic&rsquo; and added that this is the first Mobile BSL-3 Laboratory of South Asia region.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif; font-size:14px">The DG recalled that during Nipah virus outbreak in Kerala, samples had to transported to National Institute of Virology, Pune. &ldquo;It was then we felt a mobile laboratory could be of great help during outbreaks of highly infectious pathogens. Such mobile Laboratories can be stationed at different regions of the country and may be mobilised in case of sudden outbreaks.&rdquo;</span></p>
+
+<p style="text-align:justify"><strong>Importance of Mobile BSL Laboratories</strong></p>
+
+<p style="text-align:center"><img src="https://static.pib.gov.in/WriteReadData/userfiles/image/111111111111111111111111114PT6.jpg" style="height:336px; width:500px" /></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">The need for such laboratories is more pronounced in India and the neighbouring regions, with vast animal and human population living in proximity. </span></span></p>
+
+<p style="text-align:center"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px"><img alt="" src="https://static.pib.gov.in/WriteReadData/userfiles/image/Nashik-C3ZD.jpg" style="width:500px" /></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">Existing infrastructure of BSL-3 laboratories is fixed and dependent on transporting samples from near and far locations, often leading to delays in diagnosis.&nbsp; In view of repeated outbreaks of highly infectious pathogens like Nipah, Zika, Avian influenza and now COVID-19, it is critical to be able to detect the emerging pidemics/pandemics at a very early stage to enable quick containment and preventing spread.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif; font-size:14px">To address this issue, ICMR and Klenzaids joined hands to design and build India&rsquo;s&nbsp; first Mobile BSL-3 Enhanced Laboratory- BioKlenz&reg; . Built at a cost of about Rs. 25 crores, the BSL-3 Enhanced Laboratory is a self-sufficient unit, which has every system and equipment essential for full standalone operation.</span></p>
+
+<p style="text-align:center"><img alt="" src="https://static.pib.gov.in/WriteReadData/userfiles/image/Nashik8HEN.jpg" style="width:500px" /></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">The laboratory is airtight, access-controlled, bio-decontaminable, fitted with safe change HEPA (High Efficiency Particulate Absorbing) filtration and biological liquid waste decontamination system, giving it the tag of BSL-3 Enhanced. The lab is controlled through an intelligent control automation system, which maintains the working environment under negative air pressure, maintains equipment parameters and records all necessary data</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Verdana,Geneva,sans-serif; font-size:14px">The mobile laboratory provides a public health solution to this problem. It can be simply driven around to various locations, just like a normal bus. &nbsp;This laboratory will be able to access remote and forested areas of the country where specially trained scientists from ICMR can investigate outbreaks using samples from humans and animal sources.&nbsp; These activities will ensure timely and on-site diagnosis with rapid turnaround time for reporting these outbreaks.&nbsp;</span></p>
+
+<p style="text-align:justify">&nbsp;</p>
+
+<p style="text-align:center"><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">* * *</span></span></p>
+
+<p><span style="font-family:Verdana,Geneva,sans-serif"><span style="font-size:14px">PIB Mum 001/ DJM/ JPS / Prarthna/DR</span></span></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p style="text-align:center"><span style="font-size:14px"><span style="font-family:Arial,Helvetica,sans-serif"><span style="color:#1155cc">Follow us on social media:&nbsp;<img src="http://static.pib.gov.in/WriteReadData/userfiles/image/Twitter-iconI0HR.jpg" style="height:20px; width:20px" /></span><a href="https://twitter.com/pibmumbai" target="_blank">@PIBMumbai</a>&nbsp;&nbsp; <img alt="Image result for facebook icon" src="http://static.pib.gov.in/WriteReadData/userfiles/image/fbO3SQ.jpg" style="height:16px; width:16px" />&nbsp;/<a href="https://www.facebook.com/PIBMumbai/" target="_blank">PIBMumbai</a>&nbsp; &nbsp;<img alt="" src="http://static.pib.gov.in/WriteReadData/userfiles/image/Instagram-IconX9CA.png" style="height:20px; width:20px" />&nbsp;<a href="http://instagram.com/pibmumbai" target="_blank">/pibmumbai</a>&nbsp;&nbsp;<a style='color:black;text-decoration:none;pointer-events:none;' href=pibmumbai[at]gmail[dot]com"><img alt="" src="http://static.pib.gov.in/WriteReadData/userfiles/image/emailXG3L.jpg" style="height:22px; width:20px" />pibmumbai[at]gmail[dot]com</a></span></span></p>
+
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 100; text-align: left; font-size: 16px;">
+                            (Release ID: 1799305)
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 200; text-align: center; font-size: 24px;"></td>
+                </tr>
+            </table>
+        </div>
+        <div class="clearfix">
+        </div>
+
+        <div class="section1">
+            <div id="frst_t">
+                <div id="arr_rm"><div class='sticky-social_mb'><ul class='social_mb'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=1799305' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=1799305&text=India’s first Biosafety Level 3 Mobile Laboratory inaugurated in Nashik' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=1799305' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=India’s first Biosafety Level 3 Mobile Laboratory inaugurated in Nashik&body=https://pib.gov.in/PressReleasePage.aspx?PRID=1799305&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=1799305&title=India’s first Biosafety Level 3 Mobile Laboratory inaugurated in Nashik&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+            <div id="second_t">
+                <div id="sndr_rm"><div class='sticky-social'><ul class='social'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=1799305' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=1799305&text=India’s first Biosafety Level 3 Mobile Laboratory inaugurated in Nashik' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=1799305' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=India’s first Biosafety Level 3 Mobile Laboratory inaugurated in Nashik&body=https://pib.gov.in/PressReleasePage.aspx?PRID=1799305&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=1799305&title=India’s first Biosafety Level 3 Mobile Laboratory inaugurated in Nashik&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+        </div>
+        <input type="hidden" name="ltrTitlee" id="ltrTitlee" value="India’s first Biosafety Level 3 Mobile Laboratory inaugurated in Nashik" />
+        <input type="hidden" name="ltrSubtitlee" id="ltrSubtitlee" value="&lt;br/>Mobile laboratories can help during outbreaks of highly infectious pathogens, in early detection and quick containment: DG, ICMR" />
+        <input type="hidden" name="ltrDescriptionn" id="ltrDescriptionn" value="&lt;p style=&quot;text-align:right&quot;>&lt;strong>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif&quot;>&lt;span style=&quot;font-size:14px&quot;>Mumbai/Nashik, 18 February 2022&lt;/span>&lt;/span>&lt;/strong>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&amp;nbsp;&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif&quot;>&lt;span style=&quot;font-size:14px&quot;>Union Minister of State for Health and Family Welfare, Dr. Bharati Pravin Pawar inaugurated the first Biosafety level-3 (BSL-3) containment Mobile Laboratory of South Asia in the Nasik district of Maharashtra today. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif; font-size:14px&quot;>The mobile laboratory has been set up to investigate newly emerging and re-emerging viral infections that are highly infectious and of lethal potential to human beings.&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>&lt;img src=&quot;https://static.pib.gov.in/WriteReadData/userfiles/image/WhatsAppImage2022-02-18at2.37.31PM3RD0.jpeg&quot; style=&quot;height:259px; width:500px&quot; />&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif&quot;>&lt;span style=&quot;font-size:14px&quot;>Speaking on the occasion, Union Minister Dr. Bharati Pawar said that the Biosafety level-3 Mobile Laboratory is a significant value addition to the Government&amp;rsquo;s efforts to strengthen healthcare infrastructure through the Pradhan Mantri Ayushman Bharat Health Infrastructure Mission &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif; font-size:14px&quot;>Dr Pawar further said the mobile Lab will help in real-time data collection which will enable us to ensure quick containment and preventing further spread of any emerging viral infections.&amp;nbsp; She added that this lab is one of the finest examples of our resolve for an &lt;/span>&lt;span style=&quot;font-size:14px&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif&quot;>Aatma Nirbhar Bharat&lt;/span>&lt;/span>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif; font-size:14px&quot;>.&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif; font-size:14px&quot;>The laboratory has been designed and built by Indian Council of Medical Research in collaboration with Mumbai based bio-safety equipment maker Klenzaids.&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif&quot;>&lt;span style=&quot;font-size:14px&quot;>DG, Indian Council of Medical Research (ICMR), Dr. Balram Bhargava termed the launch of the mobile laboratory as &amp;lsquo;historic&amp;rsquo; and added that this is the first Mobile BSL-3 Laboratory of South Asia region.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif; font-size:14px&quot;>The DG recalled that during Nipah virus outbreak in Kerala, samples had to transported to National Institute of Virology, Pune. &amp;ldquo;It was then we felt a mobile laboratory could be of great help during outbreaks of highly infectious pathogens. Such mobile Laboratories can be stationed at different regions of the country and may be mobilised in case of sudden outbreaks.&amp;rdquo;&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;strong>Importance of Mobile BSL Laboratories&lt;/strong>&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>&lt;img src=&quot;https://static.pib.gov.in/WriteReadData/userfiles/image/111111111111111111111111114PT6.jpg&quot; style=&quot;height:336px; width:500px&quot; />&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif&quot;>&lt;span style=&quot;font-size:14px&quot;>The need for such laboratories is more pronounced in India and the neighbouring regions, with vast animal and human population living in proximity. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif&quot;>&lt;span style=&quot;font-size:14px&quot;>&lt;img alt=&quot;&quot; src=&quot;https://static.pib.gov.in/WriteReadData/userfiles/image/Nashik-C3ZD.jpg&quot; style=&quot;width:500px&quot; />&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif&quot;>&lt;span style=&quot;font-size:14px&quot;>Existing infrastructure of BSL-3 laboratories is fixed and dependent on transporting samples from near and far locations, often leading to delays in diagnosis.&amp;nbsp; In view of repeated outbreaks of highly infectious pathogens like Nipah, Zika, Avian influenza and now COVID-19, it is critical to be able to detect the emerging pidemics/pandemics at a very early stage to enable quick containment and preventing spread.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif; font-size:14px&quot;>To address this issue, ICMR and Klenzaids joined hands to design and build India&amp;rsquo;s&amp;nbsp; first Mobile BSL-3 Enhanced Laboratory- BioKlenz&amp;reg; . Built at a cost of about Rs. 25 crores, the BSL-3 Enhanced Laboratory is a self-sufficient unit, which has every system and equipment essential for full standalone operation.&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>&lt;img alt=&quot;&quot; src=&quot;https://static.pib.gov.in/WriteReadData/userfiles/image/Nashik8HEN.jpg&quot; style=&quot;width:500px&quot; />&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif&quot;>&lt;span style=&quot;font-size:14px&quot;>The laboratory is airtight, access-controlled, bio-decontaminable, fitted with safe change HEPA (High Efficiency Particulate Absorbing) filtration and biological liquid waste decontamination system, giving it the tag of BSL-3 Enhanced. The lab is controlled through an intelligent control automation system, which maintains the working environment under negative air pressure, maintains equipment parameters and records all necessary data&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif; font-size:14px&quot;>The mobile laboratory provides a public health solution to this problem. It can be simply driven around to various locations, just like a normal bus. &amp;nbsp;This laboratory will be able to access remote and forested areas of the country where specially trained scientists from ICMR can investigate outbreaks using samples from humans and animal sources.&amp;nbsp; These activities will ensure timely and on-site diagnosis with rapid turnaround time for reporting these outbreaks.&amp;nbsp;&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&amp;nbsp;&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif&quot;>&lt;span style=&quot;font-size:14px&quot;>* * *&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p>&lt;span style=&quot;font-family:Verdana,Geneva,sans-serif&quot;>&lt;span style=&quot;font-size:14px&quot;>PIB Mum 001/ DJM/ JPS / Prarthna/DR&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>&amp;nbsp;&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>&lt;span style=&quot;font-size:14px&quot;>&lt;span style=&quot;font-family:Arial,Helvetica,sans-serif&quot;>&lt;span style=&quot;color:#1155cc&quot;>Follow us on social media:&amp;nbsp;&lt;img src=&quot;http://static.pib.gov.in/WriteReadData/userfiles/image/Twitter-iconI0HR.jpg&quot; style=&quot;height:20px; width:20px&quot; />&lt;/span>&lt;a href=&quot;https://twitter.com/pibmumbai&quot; target=&quot;_blank&quot;>@PIBMumbai&lt;/a>&amp;nbsp;&amp;nbsp; &lt;img alt=&quot;Image result for facebook icon&quot; src=&quot;http://static.pib.gov.in/WriteReadData/userfiles/image/fbO3SQ.jpg&quot; style=&quot;height:16px; width:16px&quot; />&amp;nbsp;/&lt;a href=&quot;https://www.facebook.com/PIBMumbai/&quot; target=&quot;_blank&quot;>PIBMumbai&lt;/a>&amp;nbsp; &amp;nbsp;&lt;img alt=&quot;&quot; src=&quot;http://static.pib.gov.in/WriteReadData/userfiles/image/Instagram-IconX9CA.png&quot; style=&quot;height:20px; width:20px&quot; />&amp;nbsp;&lt;a href=&quot;http://instagram.com/pibmumbai&quot; target=&quot;_blank&quot;>/pibmumbai&lt;/a>&amp;nbsp;&amp;nbsp;&lt;a href=&quot;mailto:pibmumbai@gmail.com&quot;>&lt;img alt=&quot;&quot; src=&quot;http://static.pib.gov.in/WriteReadData/userfiles/image/emailXG3L.jpg&quot; style=&quot;height:22px; width:20px&quot; />pibmumbai@gmail.com&lt;/a>&lt;/span>&lt;/span>&lt;/p>
+" />
+        <script type="text/javascript">
+                  var mPlayer = document.getElementById("background_music");
+                  var mPlayAction = document.getElementById("playbutton");
+                  var isPlaying = false;
+
+                  function playAudio() {
+                        mPlayer.play();
+                        isPlaying = true;
+                        document.getElementById('stopA').style.display = "block";
+                        document.getElementById('playA').style.display = "none";
+                  }
+
+                  function pauseAudio() {
+                        mPlayer.pause();
+                        isPlaying = false;
+                        document.getElementById('playA').style.display = "block";
+                        document.getElementById('stopA').style.display = "none";
+                  }
+        </script>
+        <script type="text/javascript">
+                  var synth = window.speechSynthesis;
+
+                  function CleanHtml(html) {
+                        html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+                        return html;
+                  }
+                  function stripHtml(html) {
+                        let tmp = document.createElement("DIV");
+                        tmp.innerHTML = CleanHtml(html);
+                        return tmp.textContent || tmp.innerText || "";
+                  }
+        </script>
+        <script type="text/javascript">
+                  $(document).ready(function () {
+                        $("table").each(function () {
+                              if (!$(this).closest(".table-responsive").length) {
+                                    $(this).wrap("<div class='table-responsive'></div>");
+                              }
+                        });
+
+                        var width = $(window).width();
+                        if (width < 768) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        }
+                  });
+        </script>
+        <style type="text/css">
+            @media print {
+                .sticky-social, .sticky-social_mb, .pull-right, #printPDF {
+                    display: none !important;
+                }
+            }
+
+            .f_vl {
+                padding-right: 30px;
+                font-size: 17px;
+                cursor: pointer;
+            }
+
+            .log_oo {
+                display: flex;
+                justify-content: space-between;
+            }
+
+                .log_oo img {
+                    width: 150px;
+                }
+
+            .sticky-social_mb {
+                position: fixed;
+                bottom: 0px;
+                padding: 0px;
+                margin: 0px;
+                width: 100%;
+            }
+
+            .social_mb {
+                list-style: none;
+                display: flex;
+                width: 100%;
+                margin-bottom: -8px;
+            }
+
+                .social_mb a {
+                    padding: 8px 0px;
+                    font-size: 30px;
+                    transition: all 0.8s ease-in-out;
+                    width: 20% !important;
+                    text-align: center;
+                }
+        </style>
+        <style type="text/css">
+            .section1 {
+                position: relative;
+                padding: 10px 0px;
+                width: 100%;
+            }
+
+            .sticky-social {
+                position: fixed;
+                top: 20px;
+                left: 0px;
+                padding: 0px;
+                margin: 0px;
+            }
+
+            .social {
+                list-style: none;
+            }
+
+                .social a li {
+                    padding: 8px 12px;
+                    font-size: 25px;
+                    transition: all 0.8s ease-in-out;
+                }
+
+                    .social a li:hover {
+                        margin-right: -30px;
+                        box-shadow: 2px 5px 10px grey;
+                    }
+
+                        .social a li:hover .fa {
+                            margin-left: 20px;
+                        }
+
+            .fb_b {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .twitter_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .whatsapp_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-envelope_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-linkedin_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+        </style>
+        <style type="text/css">
+            @media only screen and (max-device-width: 767px) {
+                p span img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                p img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                h2 {
+                    font-size: var(--dbim-h2, 20px);
+                    font-weight: 600 !important;
+                }
+
+                h3 {
+                    font-size: var(--dbim-h3, 16px);
+                    font-weight: 600 !important;
+                }
+            }
+        </style>
+        <style type="text/css">
+            .film-roll-badge {
+                position: absolute;
+                top: 82%;
+                right: 20px;
+                width: 230px;
+                height: 70px;
+                background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 18px, var(--dbim-text, #150202) 18px, var(--dbim-text, #150202) 36px );
+                border-top: 8px solid var(--dbim-green-key, #0F5757);
+                border-bottom: 8px solid var(--dbim-green-key, #0F5757);
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                animation: moveFilm 8s linear infinite;
+                z-index: 10;
+            }
+
+                .film-roll-badge::before,
+                .film-roll-badge::after {
+                    content: "";
+                    position: absolute;
+                    width: 100%;
+                    height: 10px;
+                    background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 10px, #fff 10px, #fff 20px );
+                    left: 0;
+                    z-index: 2;
+                }
+
+                .film-roll-badge::before {
+                    top: -4px;
+                }
+
+                .film-roll-badge::after {
+                    bottom: -4px;
+                }
+
+            .film-roll-inner {
+                position: relative;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                animation: flicker 2s infinite ease-in-out;
+            }
+
+            .countdown-text {
+                font-size: 1.3rem;
+                font-weight: 700;
+                color: #fff;
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.4), 0 0 10px #000;
+                white-space: nowrap;
+            }
+
+            @keyframes moveFilm {
+                0% {
+                    background-position: 0 0;
+                }
+
+                100% {
+                    background-position: 120px 0;
+                }
+            }
+
+            @keyframes flicker {
+                0%, 100% {
+                    opacity: 1;
+                }
+
+                50% {
+                    opacity: 0.9;
+                }
+
+                25% {
+                    opacity: 0.95;
+                }
+
+                75% {
+                    opacity: 0.85;
+                }
+            }
+
+            @media (max-width: 1500px) {
+                .film-roll-badge {
+                    top: 68%;
+                    right: 18px;
+                    height: 65px;
+                    font-size: 0.85rem;
+                }
+
+                .press-section {
+                    margin-top: 35px;
+                }
+            }
+
+            @media (max-width: 992px) {
+                .film-roll-badge {
+                    top: 52%;
+                    right: 10px;
+                    width: 200px;
+                    height: 60px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .film-roll-badge {
+                    top: 56%;
+                    right: 10px;
+                    width: 124px;
+                    height: 55px;
+                }
+
+                .countdown-text {
+                    font-size: 0.9rem;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .film-roll-badge {
+                    top: 59%;
+                    right: 5px;
+                    height: 50px;
+                }
+
+                .countdown-text {
+                    font-size: 0.85rem;
+                }
+            }
+        </style>
+        <script type="text/javascript">
+                  const festivalStart = new Date("2025-11-20T00:00:00").getTime();
+                  const festivalEnd = new Date("2025-11-28T23:59:59").getTime();
+                  const countdownElement = document.getElementById("countdown");
+
+                  if (countdownElement) {
+                        const interval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < festivalStart) {
+                                    const diff = festivalStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+                                    countdownElement.innerHTML = `${days} Day${days !== 1 ? 's' : ''} ${hours} Hour${hours !== 1 ? 's' : ''} to go`;
+                              } else if (now >= festivalStart && now <= festivalEnd) {
+                                    const dayNumber = Math.floor((now - festivalStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    countdownElement.innerHTML = `56th IFFI - Day ${dayNumber}`;
+                              } else {
+                                    countdownElement.innerHTML = `✨ IFFI closes but never ends…`;
+                                    const elements = document.querySelectorAll('.film-roll-badge');
+                                    elements.forEach(el => el.style.width = "350px");
+                                    clearInterval(interval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+        <script type="text/javascript">
+                  const miffStart = new Date("2026-06-15T00:00:00").getTime();
+                  const miffEnd = new Date("2026-06-15T23:59:59").getTime();
+                  const miffElement = document.getElementById("miff");
+
+                  if (miffElement) {
+                        const miffInterval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < miffStart) {
+                                    const diff = miffStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    miffElement.innerHTML = `${days} Day${days === 1 ? '' : 's'} to MIFF ...`;
+                              } else if (now >= miffStart && now <= miffEnd) {
+                                    const dayNumber = Math.floor((now - miffStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    miffElement.innerHTML = `19th MIFF - Day ${dayNumber}`;
+                              } else {
+                                    miffElement.innerHTML = `✨ MIFF concludes, cinema lives on...`;
+                                    document.querySelectorAll('.film-roll-badge').forEach(el => el.style.width = "350px");
+                                    clearInterval(miffInterval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("sc_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","PopupControlID":"P_CategoryManagement","dynamicServicePath":"/PressReleasePage.aspx","id":"mpe"}, null, null, $get("Hidden"));
+});
+//]]>
+</script>
+<input type="hidden" name="__ncforminfo" value="bqev2JauSWlIfKLPPxMGNDMqvyE6ySHI--s03tpCpCnQY-BLRBIf5aqu9NwOeh1bbUllXHmOWyJuUhcuOg0xz3ohgRsrMim7ZyVDk2qVgPRpExuaKTmsCg=="/></form>
+    
+
+<script type="application/json" id="pibConsentConfig">{"ga4Id":"G-Q414Y0X6EE,G-QJJ6LZ8LHV","policyUrl":"/CookiePolicy.aspx","text":{"bannerLabel":"Cookie consent","title":"Cookies on this website","body":"We use essential cookies to make this website work. We also set analytics cookies when you arrive, so we can see how the site is used and improve it - you can switch these off below or at any time from the Cookie Policy page. Cookies from embedded social media content are set only if you allow them.","policyLink":"Read our Cookie Policy","accept":"Accept all","reject":"Reject optional","customize":"Customise","prefsTitle":"Cookie preferences","prefsIntro":"Choose which cookies this website may set. Essential cookies cannot be switched off because the site does not work without them. Analytics cookies are on unless you turn them off. Social media cookies stay off until you allow them. You can change these choices at any time from the Cookie Policy page.","essentialName":"Essential cookies","essentialDesc":"Needed for the site to function. These remember your session, your language and region, your text size and colour theme, and verify the security check on forms. They are always on.","analyticsName":"Analytics cookies","analyticsDesc":"Help us understand how visitors use the site - which pages are read and how long people stay - so it can be improved. The information is collected in a form that does not directly identify you. These are on when you arrive; switching them off here stops them and deletes the ones already set.","socialName":"Social media cookies","socialDesc":"Set by content embedded from X, Facebook and YouTube, such as timelines and videos. These platforms may use them to track you across websites. They stay off until you allow them.","save":"Save preferences","cancel":"Cancel"}}</script>
+<script type="text/javascript" src='/js/consent.js?v=10'></script>
+
+<script type="text/javascript" src='/js/consent-embeds.js?v=10'></script>
+
+
+    <!-- Minimal O(N) Time and O(1) Auxiliary Space Word Count & Read Time Calculation -->
+    <script type="text/javascript">
+            (function () {
+                  function calculateReadingStats() {
+                        var bodyEl = document.getElementById("pibReleaseBody");
+                        if (!bodyEl) return;
+
+                        // textContent extracts text without triggering expensive layout/reflow computations
+                        var text = bodyEl.textContent || "";
+                        var words = 0;
+                        var inWord = false;
+
+                        // O(N) single pass character code scan: achieves O(1) space with zero array allocations
+                        for (var i = 0, len = text.length; i < len; i++) {
+                              var code = text.charCodeAt(i);
+                              // Delimits on ASCII whitespace, control characters, tabs, newlines, and non-breaking spaces (160)
+                              if (code <= 32 || code === 160) {
+                                    inWord = false;
+                              } else if (!inWord) {
+                                    inWord = true;
+                                    words++;
+                              }
+                        }
+
+                        // Standard 250 WPM reading speed (e.g., 612 words yields 2 min read)
+                        var minutes = Math.max(1, Math.round(words / 250));
+
+                        var elWords = document.getElementById("prWordCount");
+                        var elTime = document.getElementById("prReadTime");
+
+                        if (elWords) elWords.textContent = words + (words === 1 ? " word" : " words");
+                        if (elTime) elTime.textContent = minutes + " min read";
+                  }
+
+                  if (document.readyState === "loading") {
+                        document.addEventListener("DOMContentLoaded", calculateReadingStats);
+                  } else {
+                        calculateReadingStats();
+                  }
+            })();
+    </script>
+
+    <script type="text/javascript">
+(function () {
+    try {
+        if (window.self === window.top) { return; }
+    } catch (e) { return; }
+    var s = document.createElement("style");
+    s.textContent = ".sticky-social, .sticky-social_mb { display: none !important; }";
+    (document.head || document.documentElement).appendChild(s);
+}());
+    </script>
+</body>
+</html>

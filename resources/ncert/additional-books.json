@@ -1,0 +1,116 @@
+[
+  {
+    "class_number": 9,
+    "subject": "Social Science (History-Geography-Politics-Economics)",
+    "code": "iest1",
+    "language": "English",
+    "source": "https://ncert.nic.in/textbook/pdf/iest1dd.zip",
+    "status": "ok",
+    "pdfs": [
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest1-iest101.pdf",
+        "bytes": 2124125,
+        "sha256": "b2f6bcdfa113a2aa22b83566c7c10d7675272345bb8e8ee87329ec620e20788b"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest1-iest102.pdf",
+        "bytes": 21129721,
+        "sha256": "49ac14f6cfaa175cc7e77a61659cf6a219c63a15475d40b5a1ded1112670a0e3"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest1-iest103.pdf",
+        "bytes": 15986941,
+        "sha256": "304075eec88c0d854645c2a478fff5649abbb53d8b48e753a103aa2e56fb4317"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest1-iest104.pdf",
+        "bytes": 8837251,
+        "sha256": "eaa8f235cd89d4f8800d20a61e970cf3724539da7ba717b786bee84121d47412"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest1-iest105.pdf",
+        "bytes": 6124480,
+        "sha256": "cbe0a93f4ad84104d23be24eecb7e39a17fdb3721968bc0ff048b4a634c7157a"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest1-iest106.pdf",
+        "bytes": 2529682,
+        "sha256": "0c68a44a8e3fd773cf78814061b7299ca355015103255478db5fdbbef7713340"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest1-iest107.pdf",
+        "bytes": 2741125,
+        "sha256": "14bb378973626e7280dbc09a91815162ff6a4353187bd03b1cff0200a7b077a3"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest1-iest108.pdf",
+        "bytes": 1540875,
+        "sha256": "613622465160a0f98af38bdbf55c08385ad085c9d747cb736de316db98ce2898"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest1-iest109.pdf",
+        "bytes": 7568176,
+        "sha256": "09a5428e5111d8e9443ee35157ad352be40fa7a8fcabd04b78fd2095534b4ef4"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest1-iest1ps.pdf",
+        "bytes": 11838106,
+        "sha256": "513a4c83675e10755e784e09728ae171b38826a6aee6cdb48f460cbec95ae25e"
+      }
+    ]
+  },
+  {
+    "class_number": 9,
+    "subject": "Social Science (History-Geography-Politics-Economics)",
+    "code": "iest2",
+    "language": "English",
+    "source": "https://ncert.nic.in/textbook/pdf/iest2dd.zip",
+    "status": "ok",
+    "pdfs": [
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest2-iest2ps.pdf",
+        "bytes": 18568532,
+        "sha256": "c089417d2d7df0b5eaa23a7e03134f12fc2a2dd652e3345a9756494c0d288696"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest2-iest201.pdf",
+        "bytes": 14513466,
+        "sha256": "3bbe1e968022d3f964743a45909bdd90f02948e9d82e0e2aa84b5290316fd84b"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest2-iest202.pdf",
+        "bytes": 18278356,
+        "sha256": "e2a8aac96bfb8f3af3bcd9b6765d7d242a16a59a5b120130dd7e2fb3b1adfe2f"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest2-iest203.pdf",
+        "bytes": 6552247,
+        "sha256": "486ac7eb7fbee008d2e1bbc4984228f963c50692785db0d178d3db8edb947cc7"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest2-iest204.pdf",
+        "bytes": 3465612,
+        "sha256": "78295a61f1f39082cd87da29ccf06cb11da99f7627d3479866fb1b33eb5f30ca"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest2-iest205.pdf",
+        "bytes": 2001009,
+        "sha256": "f1714b6080798e6a57d586875ca48adcfe11820e935e943180714dd91f00d962"
+      },
+      {
+        "file": "Class 9\\Social Science (History-Geography-Politics-Economics)\\iest2-iest206.pdf",
+        "bytes": 7450654,
+        "sha256": "c2223e6fb1e181e6afe1c5cb9324900e746d9b07a49fad016ae0f7870ccff750"
+      }
+    ]
+  },
+  {
+    "class_number": 9,
+    "subject": "Computer Science",
+    "code": "iict1",
+    "language": "English",
+    "source": "https://ncert.nic.in/textbook/pdf/iict1dd.zip",
+    "status": "failed",
+    "error": "curl: (22) The requested URL returned error: 404\ncurl: (22) The requested URL returned error: 404\ncurl: (22) The requested URL returned error: 404\n"
+  }
+]

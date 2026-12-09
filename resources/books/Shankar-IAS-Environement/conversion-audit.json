@@ -1,0 +1,383 @@
+{
+  "pdfs": 1,
+  "markdown_files": 1,
+  "pages_and_links": 401,
+  "all_original_hashes_match": true,
+  "all_page_text_and_links_match": true,
+  "image_only_or_blank_pages": [
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 1
+    }
+  ],
+  "pages_with_source_character_warnings": [
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 7,
+      "characters": 4193,
+      "replacement_characters": 2686,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 8,
+      "characters": 6211,
+      "replacement_characters": 4670,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 9,
+      "characters": 4434,
+      "replacement_characters": 2695,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 10,
+      "characters": 5186,
+      "replacement_characters": 3654,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 11,
+      "characters": 4818,
+      "replacement_characters": 2864,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 12,
+      "characters": 4456,
+      "replacement_characters": 2925,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 13,
+      "characters": 5093,
+      "replacement_characters": 3089,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 14,
+      "characters": 5426,
+      "replacement_characters": 3396,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 17,
+      "characters": 2907,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 20,
+      "characters": 1271,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 24,
+      "characters": 1046,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 29,
+      "characters": 1219,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 31,
+      "characters": 2961,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 34,
+      "characters": 3489,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 36,
+      "characters": 1292,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 47,
+      "characters": 3267,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 59,
+      "characters": 3938,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 70,
+      "characters": 2659,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 91,
+      "characters": 1432,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 120,
+      "characters": 3533,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 129,
+      "characters": 2654,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 146,
+      "characters": 3185,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 157,
+      "characters": 4089,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 165,
+      "characters": 3865,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 175,
+      "characters": 1203,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 190,
+      "characters": 1149,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 197,
+      "characters": 3356,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 207,
+      "characters": 3885,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 211,
+      "characters": 3760,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 223,
+      "characters": 4608,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 237,
+      "characters": 4532,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 248,
+      "characters": 2886,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 251,
+      "characters": 3317,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 258,
+      "characters": 1111,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 264,
+      "characters": 1834,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 269,
+      "characters": 2100,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 288,
+      "characters": 1862,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 309,
+      "characters": 2816,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 331,
+      "characters": 1842,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 349,
+      "characters": 1497,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 357,
+      "characters": 3684,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 362,
+      "characters": 3282,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 378,
+      "characters": 4718,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 384,
+      "characters": 1161,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 392,
+      "characters": 2067,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md",
+      "page": 401,
+      "characters": 2406,
+      "replacement_characters": 0,
+      "private_use_characters": 6,
+      "unsupported_legacy_fonts": []
+    }
+  ]
+}

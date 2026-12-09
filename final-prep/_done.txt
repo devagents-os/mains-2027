@@ -1,0 +1,67 @@
+01-itihas/final-itihas-harappa.md — done (from 11 01)
+08-ganit/final-ganit-sankhya-prayikta.md — copied
+08-ganit/final-ganit-aankde-madhya.md — copied
+08-ganit/final-ganit-anupat-samanupat.md — copied
+08-ganit/final-ganit-pratishat-labh-hani.md — copied
+08-ganit/final-ganit-byaj.md — copied
+08-ganit/final-ganit-kshetramiti.md — copied
+ZIP: 08-ganit.zip — done
+04-samsamayiki/final-samsamayiki-current-affairs.md — done (from 21 01, no old notes)
+ZIP: 04-samsamayiki.zip — done
+01-itihas/final-itihas-maurya.md — done (from 11 02)
+01-itihas/final-itihas-gupta.md — done (from 11 03)
+01-itihas/final-itihas-harshvardhan.md — done (from 11 04)
+01-itihas/final-itihas-videshi-yatri.md — done (from 11 05)
+01-itihas/final-itihas-bhakti-sufi.md — done (from 11 06)
+01-itihas/final-itihas-vijayanagar.md — done (from 11 07)
+01-itihas/final-itihas-mughal.md — done (from 11 08)
+01-itihas/final-itihas-eic-upniveshvad.md — done (from 11 09)
+01-itihas/final-itihas-1857.md — done (from 11 10)
+01-itihas/final-itihas-aupniveshik-nagarikaran.md — done (from 11 11)
+01-itihas/final-itihas-gandhi.md — done (from 11 12)
+01-itihas/final-itihas-samvidhan-nirman.md — done (from 11 13)
+01-itihas/final-itihas-ekikaran.md — done (from 11 14)
+ZIP: 01-itihas.zip — done
+02-samaj/final-samaj-bhartiya-samaj.md — done (from 11 15)
+02-samaj/final-samaj-mp-jansankhyiki.md — done (from 11 16)
+02-samaj/final-samaj-mahila-sangathan.md — done (from 11 17)
+02-samaj/final-samaj-jansankhya.md — done (from 11 18.1)
+02-samaj/final-samaj-garibi-vikas.md — done (from 11 18.2)
+02-samaj/final-samaj-nagarikaran.md — done (from 11 18.3)
+02-samaj/final-samaj-vaishvikaran.md — done (from 11 19)
+ZIP: 02-samaj.zip — done
+03-rajvyavastha/final-rajvyavastha-aitihasik-aadhar.md — done (from 12 01)
+03-rajvyavastha/final-rajvyavastha-samvidhan-vikas.md — done (from 12 02)
+03-rajvyavastha/final-rajvyavastha-samvidhan-visheshtayen.md — done (from 12 03)
+03-rajvyavastha/final-rajvyavastha-samvidhan-sanshodhan.md — done (from 12 04)
+03-rajvyavastha/final-rajvyavastha-mahatvapurn-pravdhan.md — done (from 12 05)
+03-rajvyavastha/final-rajvyavastha-mool-dhancha.md — done (from 12 06)
+03-rajvyavastha/final-rajvyavastha-sangh-rajya-sambandh.md — done (from 12 07)
+03-rajvyavastha/final-rajvyavastha-shakti-prithakkaran.md — done (from 12 08)
+03-rajvyavastha/final-rajvyavastha-sansad.md — done (from 12 09a)
+03-rajvyavastha/final-rajvyavastha-rajya-vidhanmandal.md — done (from 12 09b)
+03-rajvyavastha/final-rajvyavastha-karyapalika-nyayapalika.md — done (from 12 10)
+03-rajvyavastha/final-rajvyavastha-kalyankari-yojnayen.md — done (from 12 11)
+03-rajvyavastha/final-rajvyavastha-garibi-bhookh.md — done (from 12 12)
+ZIP: 03-rajvyavastha.zip — done
+05-vigyan-takniki/final-vigyan-dainik-jeevan.md — done (from 21 02)
+05-vigyan-takniki/final-vigyan-soochna-praudyogiki.md — done (from 21 03)
+05-vigyan-takniki/final-vigyan-antariksh.md — done (from 21 04)
+05-vigyan-takniki/final-vigyan-computer.md — done (from 21 05)
+05-vigyan-takniki/final-vigyan-robotics.md — done (from 21 06)
+05-vigyan-takniki/final-vigyan-nanotechnology.md — done (from 21 07)
+05-vigyan-takniki/final-vigyan-biotechnology.md — done (from 21 08)
+05-vigyan-takniki/final-vigyan-ai-ipr.md — done (from 21 09)
+05-vigyan-takniki/final-vigyan-navin-takniki.md — done (from 21 12)
+ZIP: 05-vigyan-takniki.zip — done
+06-paryavaran-arthvyavastha-urja/final-paryavaran.md — done (from 21 10)
+06-paryavaran-arthvyavastha-urja/final-arthvyavastha.md — done (from 21 11)
+06-paryavaran-arthvyavastha-urja/final-urja-sansadhan.md — done (from 21 13)
+ZIP: 06-paryavaran-arthvyavastha-urja.zip — done
+07-antarik-suraksha/final-suraksha-loktantra-mein-police.md — done (from 21 14)
+07-antarik-suraksha/final-suraksha-vikas-ugravad.md — done (from 21 15)
+07-antarik-suraksha/final-suraksha-bahya-gairrajkiya-karak.md — done (from 21 16)
+07-antarik-suraksha/final-suraksha-sanchar-cyber-dhan-shodhan.md — done (from 21 17)
+07-antarik-suraksha/final-suraksha-bahya-antarik-mudde.md — done (from 21 18)
+07-antarik-suraksha/final-suraksha-sangathit-apradh-aatankvad.md — done (from 21 19)
+ZIP: 07-antarik-suraksha.zip — done

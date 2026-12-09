@@ -1,0 +1,47 @@
+# Quantitative Aptitude - R. S. Aggarwal - 2017
+
+> **Extraction limits** Mathematical layout and private-use symbols require the linked original PDF.
+
+- [Cover](001%20-%20Cover.md) · PDF pages 1–7
+- [Contents](002%20-%20Contents.md) · PDF pages 8–9
+- [Section 01 Arithmetical Ability](003%20-%20Section%2001%20Arithmetical%20Ability.md) · PDF pages 10–11
+- [01 Number System](004%20-%2001%20Number%20System.md) · PDF pages 12–59
+- [02 H.C.F. and L.C.M. of Numbers](005%20-%2002%20H.C.F.%20and%20L.C.M.%20of%20Numbers.md) · PDF pages 60–77
+- [03 Decimal Fractions](006%20-%2003%20Decimal%20Fractions.md) · PDF pages 78–103
+- [04 Simplification](007%20-%2004%20Simplification.md) · PDF pages 104–188
+- [05 Square Roots and Cube Root](008%20-%2005%20Square%20Roots%20and%20Cube%20Root.md) · PDF pages 189–214
+- [06 Average](009%20-%2006%20Average.md) · PDF pages 215–248
+- [07 Problems on Numbers](010%20-%2007%20Problems%20on%20Numbers.md) · PDF pages 249–272
+- [08 Problems on Ages](011%20-%2008%20Problems%20on%20Ages.md) · PDF pages 273–286
+- [09 Surds and Indices](012%20-%2009%20Surds%20and%20Indices.md) · PDF pages 287–305
+- [10 Logarithms](013%20-%2010%20Logarithms.md) · PDF pages 306–316
+- [11  Percentage](014%20-%2011%20%20Percentage.md) · PDF pages 317–382
+- [12 Profit and Loss](015%20-%2012%20Profit%20and%20Loss.md) · PDF pages 383–434
+- [13 Ratio and Proportion](016%20-%2013%20Ratio%20and%20Proportion.md) · PDF pages 435–484
+- [14 Partnership](017%20-%2014%20Partnership.md) · PDF pages 485–501
+- [15 Chain Rule](018%20-%2015%20Chain%20Rule.md) · PDF pages 502–518
+- [16 Pipes and Cisterns](019%20-%2016%20Pipes%20and%20Cisterns.md) · PDF pages 519–534
+- [17 Time and Work](020%20-%2017%20Time%20and%20Work.md) · PDF pages 535–570
+- [18 Time & Distance](021%20-%2018%20Time%20%26%20Distance.md) · PDF pages 571–608
+- [19 Boats and Streams](022%20-%2019%20Boats%20and%20Streams.md) · PDF pages 609–620
+- [20 Problems on Trains](023%20-%2020%20Problems%20on%20Trains.md) · PDF pages 621–641
+- [21 Alligation or Mixture](024%20-%2021%20Alligation%20or%20Mixture.md) · PDF pages 642–649
+- [22 Simple Interest](025%20-%2022%20Simple%20Interest.md) · PDF pages 650–671
+- [23 Compound Interest](026%20-%2023%20Compound%20Interest.md) · PDF pages 672–696
+- [24 Area](027%20-%2024%20Area.md) · PDF pages 697–774
+- [25 Volume and Surface Areas](028%20-%2025%20Volume%20and%20Surface%20Areas.md) · PDF pages 775–822
+- [26 Races and Games of Skill](029%20-%2026%20Races%20and%20Games%20of%20Skill.md) · PDF pages 823–827
+- [27 Calendar](030%20-%2027%20Calendar.md) · PDF pages 828–831
+- [28 Clocks](031%20-%2028%20Clocks.md) · PDF pages 832–842
+- [29 Stocks and Shares](032%20-%2029%20Stocks%20and%20Shares.md) · PDF pages 843–849
+- [30 Permutation-Combination](033%20-%2030%20Permutation-Combination.md) · PDF pages 850–858
+- [31 Probability](034%20-%2031%20Probability.md) · PDF pages 859–869
+- [32 True Discount](035%20-%2032%20True%20Discount.md) · PDF pages 870–874
+- [33 Banker‘s Discount](036%20-%2033%20Banker%E2%80%98s%20Discount.md) · PDF pages 875–878
+- [34 Heights and Distances](037%20-%2034%20Heights%20and%20Distances.md) · PDF pages 879–885
+- [35 Odd Man Out and Series](038%20-%2035%20Odd%20Man%20Out%20and%20Series.md) · PDF pages 886–893
+- [Section 02 Data Interpretation](039%20-%20Section%2002%20Data%20Interpretation.md) · PDF pages 894–895
+- [36 Tabulation](040%20-%2036%20Tabulation.md) · PDF pages 896–913
+- [37 Bar Graphs](041%20-%2037%20Bar%20Graphs.md) · PDF pages 914–931
+- [38 Pie-chart](042%20-%2038%20Pie-chart.md) · PDF pages 932–945
+- [39 Line Graphs](043%20-%2039%20Line%20Graphs.md) · PDF pages 946–961

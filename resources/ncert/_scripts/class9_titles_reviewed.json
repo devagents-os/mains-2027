@@ -1,0 +1,103 @@
+{
+  "ihmh1-ihmh101": "स्वयं को प्रवृत्त करना - निर्देशांकों का उपयोग",
+  "ihmh1-ihmh102": "रैखिक बहुपदों का परिचय",
+  "ihmh1-ihmh103": "संख्याओं का संसार",
+  "ihmh1-ihmh104": "बीजीय सर्वसमिकाओं का अन्वेषण",
+  "ihmh1-ihmh105": "मैं हूँ गोल-गोल ऊपर-नीचे",
+  "ihmh1-ihmh106": "समष्टि मापन - परिमाप और क्षेत्रफल",
+  "ihmh1-ihmh107": "संभावनाओं का गणित - प्रायिकता का परिचय",
+  "ihmh1-ihmh108": "अगले पद का पूर्वानुमान - अनुक्रमों और श्रेढ़ियों का अन्वेषण",
+  "ihmh1-ihmh1ps": "गणित मंजरी भाग 1 - प्रारंभिक पृष्ठ और विषय-सूची",
+  "iemh2-iemh201": {
+    "title": "Propositions and their Converses",
+    "chapter": "09"
+  },
+  "iemh2-iemh202": {
+    "title": "How Quantities Combine - Understanding Data",
+    "chapter": "10"
+  },
+  "iemh2-iemh203": {
+    "title": "The World of Algorithms",
+    "chapter": "11"
+  },
+  "iemh2-iemh204": {
+    "title": "Quadrilaterals",
+    "chapter": "12"
+  },
+  "iemh2-iemh205": {
+    "title": "Two Variables One Line",
+    "chapter": "13"
+  },
+  "iemh2-iemh206": {
+    "title": "Math of Space - Surface Area and Volume",
+    "chapter": "14"
+  },
+  "iemh2-iemh2ps": "Ganita Manjari Part 2 - Front Matter and Contents",
+  "ihsc1-ihsc101": "अन्वेषण - माध्यमिक विज्ञान के संसार में प्रवेश",
+  "ihsc1-ihsc102": "कोशिका - जीवन की निर्माण इकाई",
+  "ihsc1-ihsc103": "क्रियाशील ऊतक",
+  "ihsc1-ihsc104": "अपने परिवेश में गति का वर्णन",
+  "ihsc1-ihsc105": "मिश्रण एवं उनके पृथक्करण का अन्वेषण",
+  "ihsc1-ihsc106": "गति पर बलों का प्रभाव",
+  "ihsc1-ihsc107": "कार्य ऊर्जा एवं सरल मशीनें",
+  "ihsc1-ihsc108": "एक यात्रा - परमाणु के भीतर",
+  "ihsc1-ihsc109": "द्रव्य का परमाण्विक आधार",
+  "ihsc1-ihsc110": "ध्वनि तरंगें - अभिलक्षण एवं अनुप्रयोग",
+  "ihsc1-ihsc111": "जनन - जीवन की निरंतरता",
+  "ihsc1-ihsc112": "जीवजगत का स्वरूप - विविधता एवं वर्गीकरण",
+  "ihsc1-ihsc113": "पृथ्वी एक तंत्र - ऊर्जा द्रव्य और जीवन",
+  "ihsc1-ihsc1an": "उत्तर कुंजी",
+  "ihsc1-ihsc1ps": "अन्वेषण - प्रारंभिक पृष्ठ और विषय-सूची",
+  "iest1-iest102": "Shaping of the Earth's Surface",
+  "iest1-iest103": "Atmosphere and Climate",
+  "iest1-iest104": "Early Humans and Beginning of Civilisation",
+  "iest1-iest105": "State and Society up to 1000 CE",
+  "iest1-iest106": "Democracy",
+  "iest1-iest107": "Elections",
+  "iest1-iest108": "Building Blocks in Economics - The Problem of Choice",
+  "iest1-iest109": "The Price Puzzle - What Drives the Market",
+  "iest1-iest1ps": "Understanding Society India and Beyond Part 1 - Front Matter and Contents",
+  "iest2-iest201": "Oceans and Life",
+  "iest2-iest202": "Life on Earth",
+  "iest2-iest203": "Resistance and Resilience (1000-1700 CE)",
+  "iest2-iest204": "Governance and Public Policy",
+  "iest2-iest205": "Managing Your Personal Finances",
+  "iest2-iest206": "From Ideas to Startups",
+  "iest2-iest2ps": "Understanding Society India and Beyond Part 2 - Front Matter and Contents",
+  "iemh1-iemh101": {
+    "title": "Orienting Yourself - The Use of Coordinates",
+    "chapter": "01"
+  },
+  "iemh1-iemh102": {
+    "title": "Introduction to Linear Polynomials",
+    "chapter": "02"
+  },
+  "iemh1-iemh103": {
+    "title": "The World of Numbers",
+    "chapter": "03"
+  },
+  "iemh1-iemh104": {
+    "title": "Exploring Algebraic Identities",
+    "chapter": "04"
+  },
+  "iemh1-iemh105": {
+    "title": "I’m Up and Down, and Round and Round",
+    "chapter": "05"
+  },
+  "iemh1-iemh106": {
+    "title": "Measuring Space - Perimeter and Area",
+    "chapter": "06"
+  },
+  "iemh1-iemh107": {
+    "title": "The Mathematics of Maybe - Introduction to Probability",
+    "chapter": "07"
+  },
+  "iemh1-iemh108": {
+    "title": "Predicting What Comes Next - Exploring Sequences and Progressions",
+    "chapter": "08"
+  },
+  "iemh1-iemh1ps": {
+    "title": "Ganita Manjari Part I - Front Matter and Contents",
+    "chapter": "ps"
+  }
+}

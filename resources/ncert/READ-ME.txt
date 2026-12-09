@@ -1,0 +1,44 @@
+Main textbooks only. Hindi preferred; English fallback; no Urdu.
+Classes 9-10: Science covers Physics, Chemistry, Biology and introductory biotechnology.
+Class 9: new integrated Social Science Parts I-II cover History, Geography, Politics, Economics. Old Hindi social-science ZIPs return 404. Maths Part II has English only in selector.
+Class 9 ICT is Coming Soon; ZIP returns 404. No Class 10 Computer Science equivalent was listed in this selector.
+Classes 9-10 have no separate Biotechnology textbook in this selector.
+Original Class 12 ZIP archive is preserved in Documents/memes/NCERT-Class-12.
+
+Converted layout
+Each subject folder contains chapter Markdown files. Its legacy subfolder contains
+the original PDFs, renamed using manually reviewed chapter or section titles.
+Book codes and chapter numbers distinguish volumes and preserve reading order.
+Front matter, answers, appendices and glossaries retain descriptive section names.
+
+Every Markdown page has a bold link to the corresponding original PDF page.
+Open the Markdown in a preview that supports PDF #page links, such as a browser
+PDF viewer. Some desktop PDF viewers ignore that fragment. The visible page number
+still identifies the exact PDF position. Printed textbook numbering can differ.
+
+Hindi text uses font-aware decoding. Some character errors, equations and table
+reading-order errors remain. Use the original page for diagrams and exact layout.
+Image-only pages are explicitly marked. Images are kept in the original PDFs.
+
+Python scripts are in _scripts. Install the dependency once with
+py -3 -m pip install pymupdf
+
+Run the script for a class from that directory, for example
+py -3 convert_class_9.py
+The four class entrypoints are convert_class_9.py through convert_class_12.py.
+Existing converted files are skipped. Run one class script at a time because they
+update the same manifest. The shared converter also supports a dry run with
+py -3 convert_class.py 9
+
+To regenerate generated Markdown after decoder changes, use
+py -3 convert_class.py 9 --apply --refresh
+Refresh checks recorded Markdown hashes and stops if a file has since been edited.
+Original PDF hashes are checked before conversion and after moving.
+
+Check the output using
+py -3 audit.py
+The full report is saved to _scripts/progress-audit.json.
+
+The closing audit checked 554 PDFs, 554 Markdown files and 10,690 page links.
+Fourteen pages have no extractable text and are explicitly marked in Markdown.
+Their exact paths and page positions are listed in the audit report.

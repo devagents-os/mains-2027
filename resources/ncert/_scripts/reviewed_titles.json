@@ -1,0 +1,104 @@
+{
+  "jhmh1-jhmh101": {
+    "title": "वास्तविक संख्याएँ",
+    "chapter": "01",
+    "reviewed": true,
+    "evidence": "Printed first-page heading; manually checked legacy-font decoding."
+  },
+  "jhss4-jhss401": {
+    "title": "सत्ता की साझेदारी",
+    "chapter": "01",
+    "reviewed": true,
+    "evidence": "Printed first-page heading; manually checked Unicode title, removing duplicate matras from extraction."
+  },
+  "iest1-iest101": {
+    "title": "Understanding Social Science",
+    "chapter": "01",
+    "reviewed": true,
+    "evidence": "Printed first-page heading above Chapter 1, manually checked."
+  },
+  "lebo101": {
+    "title": "Sexual Reproduction in Flowering Plants",
+    "chapter": "01",
+    "reviewed": true,
+    "evidence": "Printed chapter heading checked in the supplied PDF"
+  },
+  "lebo102": {
+    "title": "Human Reproduction",
+    "chapter": "02",
+    "reviewed": true,
+    "evidence": "Printed chapter heading checked in the supplied PDF"
+  },
+  "lebo103": {
+    "title": "Reproductive Health",
+    "chapter": "03",
+    "reviewed": true,
+    "evidence": "Printed chapter heading checked in the supplied PDF"
+  },
+  "lebo104": {
+    "title": "Principles of Inheritance and Variation",
+    "chapter": "04",
+    "reviewed": true,
+    "evidence": "Printed chapter heading checked in the supplied PDF"
+  },
+  "lebo105": {
+    "title": "Molecular Basis of Inheritance",
+    "chapter": "05",
+    "reviewed": true,
+    "evidence": "Printed chapter heading checked in the supplied PDF"
+  },
+  "lebo106": {
+    "title": "Evolution",
+    "chapter": "06",
+    "reviewed": true,
+    "evidence": "Printed chapter heading checked in the supplied PDF"
+  },
+  "lebo107": {
+    "title": "Human Health and Disease",
+    "chapter": "07",
+    "reviewed": true,
+    "evidence": "Printed chapter heading checked in the supplied PDF"
+  },
+  "lebo108": {
+    "title": "Microbes in Human Welfare",
+    "chapter": "08",
+    "reviewed": true,
+    "evidence": "Printed chapter heading checked in the supplied PDF"
+  },
+  "lebo109": {
+    "title": "Biotechnology - Principles and Processes",
+    "chapter": "09",
+    "reviewed": true,
+    "evidence": "Printed chapter heading checked in the supplied PDF"
+  },
+  "lebo110": {
+    "title": "Biotechnology and Its Applications",
+    "chapter": "10",
+    "reviewed": true,
+    "evidence": "Printed chapter heading checked in the supplied PDF"
+  },
+  "lebo111": {
+    "title": "Organisms and Populations",
+    "chapter": "11",
+    "reviewed": true,
+    "evidence": "Printed chapter heading checked in the supplied PDF"
+  },
+  "lebo112": {
+    "title": "Ecosystem",
+    "chapter": "12",
+    "reviewed": true,
+    "evidence": "Printed chapter heading checked in the supplied PDF"
+  },
+  "lebo113": {
+    "title": "Biodiversity and Conservation",
+    "chapter": "13",
+    "reviewed": true,
+    "evidence": "Printed chapter heading checked in the supplied PDF"
+  },
+  "lebo1ps": {
+    "title": "Biology - Class XII - Front Matter and Contents",
+    "chapter": "00",
+    "reviewed": true,
+    "evidence": "Printed front matter and edition page checked in supplied PDF"
+  }
+}

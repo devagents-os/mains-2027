@@ -1,0 +1,38 @@
+[
+  {
+    "book": "Laxmikanth Indian Polity",
+    "pages_verified": 1547,
+    "markdown_sections": 110,
+    "page_links_verified": 1547,
+    "source_pdf_hash_verified": true,
+    "all_font_normalized_nonwhitespace_characters_preserved": true,
+    "perfect_mathematical_transcription_proven": false,
+    "extraction_summary": {
+      "chapters_and_sections": 110,
+      "pages_without_text": [],
+      "manually_transcribed_pages": [
+        1
+      ],
+      "pages_with_private_use_symbols": [],
+      "two_column_pages": 66
+    }
+  },
+  {
+    "book": "R.S. Aggarwal Quantitative Aptitude",
+    "pages_verified": 961,
+    "markdown_sections": 43,
+    "page_links_verified": 961,
+    "source_pdf_hash_verified": true,
+    "all_font_normalized_nonwhitespace_characters_preserved": true,
+    "perfect_mathematical_transcription_proven": false,
+    "extraction_summary": {
+      "chapters_and_sections": 43,
+      "pages_without_text": [
+        9,
+        11
+      ],
+      "pages_with_private_use_symbols": [],
+      "two_column_pages": 883
+    }
+  }
+]

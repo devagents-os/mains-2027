@@ -1,0 +1,9 @@
+# Topic profile - P2-A (v) Indian economy, planning, growth, employment
+
+- **Counts:** 4 questions · M1 0 / M2 3 / M3 0 / M4 1 / M0 0 / PENDING 0 · searched 4/4 · Verified 3 / Probable 1 / Hypothesis 0 · verified fingerprints (M1-M3): 3
+- **Level distribution:** L1 3 · L2 1 · L3 0 · L4 0 · L5 0
+- **Source mix (verified fingerprints, by source family):** QB-Testbook -> 3, NCERT-Economics-11 -> 2
+- **Element-type mix:** back-of-chapter question 2, main-text 1
+- **Topic class:** `SOURCE-ANCHORED`
+- **What Stage 2 should mine:** NCERT Class 11 Indian Economic Development Ch 2-3, Class 10 Economics Ch 2; First Five Year Plan document; Testbook economy bank.
+- **Open leads:** P2-Q015: NCERT seed to check: Class 11 Economics 'Indian Economic Development' Ch 3 'Liberalisation, Privatisation and Globalisation' section 'Deregulation of Industrial Sector' | before NCERT pass: M4/Verified: - | NCERT note: Ch 2 (1950-1990) PDF page 14 describes the licence system that was replaced; P2-Q036: NCERT seed to check: Class 11 Economics 'Indian Economic Development' Ch 7 'Employment' / Ch 4 'Poverty' MGNREGA box | also in NCERT (M2): NCERT · Economics · new NCERT · Class 10 · Hindi · Ch 2 'भारतीय अर्थव्यवस्था के क्षेत्रक' · MGNREGA 2005 para (now replaced by VB-G RAM G 2025) · main-text; also Class 11 Economics Ch 5 ग्रामीण विकास footnote · ncert/Class 10/Economics/jhss2 - 02 - भारतीय अर्थव्यवस्था के क्षेत्रक.md line 1045-1058 (PDF page 12); exercise Q17 line 1751 (PDF page 20); P2-Q047: NCERT seed to check: Class 11 Economics 'Indian Economic Development' Ch 2 'Indian Economy 1950-1990' section 'Goals of Five Year Plans' | also in NCERT (M2): NCERT · Political Science (समकालीन भारत में राजनीति) · Class 12 · Hindi · Ch 3 'नियोजित विकास की राजनीति' · प्रथम पंचवर्षीय योजना · main-text · ncert/Class 12/Political Science/lhps2 - 03 - नियोजित विकास की राजनीति.md line 413-418 (PDF page 8)

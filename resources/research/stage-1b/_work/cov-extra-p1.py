@@ -1,0 +1,18 @@
+ADD = {}
+LS = "research/_library/lok-sabha/rules-of-procedure/17th-ed-2024/english/all/lsrules.md"
+MR = "research/_library/rajya-sabha/practice-and-procedure/motions-and-resolutions/7th-ed/english/all/motion_resolution.md"
+ARC = "research/_library/govt-of-india/arc2-report-06-local-governance/2007/english/all/arc06.md"
+ADD["P1-Q062"] = [dict(unit="LIB-lsrules", g="C2", loc=LS + " · PDF page 39 · Rule 9(1) Nomination of Panel of Chairpersons", snip="the Speaker shall nominate from amongst the members a panel of not more than ten3 Chairpersons")]
+ADD["P1-Q063"] = [dict(unit="LIB-motion_resolution", g="C2", loc=MR + " · PDF page 4 · intro to Motions, Resolutions and Short Duration Discussions", snip="The short duration discussion is a procedural device to enable members to raise discussion without a formal motion on a matter of urgent public importance."),
+                  dict(unit="LIB-motion_resolution", g="C2", loc=MR + " · PDF page 8 · Short duration discussion", snip="There is no formal motion before the House nor is there any voting.")]
+ADD["P1-Q067"] = [dict(unit="LIB-lsrules", g="C2", loc=LS + " · PDF page 54 · Rule 43(1)", snip="The Speaker shall decide whether a question, or a part thereof, is or is not admissible under these rules")]
+ADD["P1-Q076"] = [dict(unit="LIB-lsrules", g="C3", loc=LS + " · PDF page 120 · Rule 229 (Lok Sabha rule; state assembly rules mirror it, not themselves in the library)", snip="shall immediately intimate such fact to the Speaker indicating the reasons for the arrest, detention or conviction")]
+ADD["P1-Q089"] = [dict(unit="LIB-lsrules", g="C2", loc=LS + " · PDF page 120 · Rule 229 Intimation to Speaker regarding arrest", snip="When a member is arrested on a criminal charge or for a criminal offence or is sentenced to imprisonment by a court")]
+ADD["P1-Q058"] = [dict(unit="LIB-arc06", g="C2", loc=ARC + " · PDF page 46 · 3.1.1 (Art 243G 'may by law endow')", snip="as against the existing “may by law endow” in Articles 243 G and 243 W"),
+                  dict(unit="LIB-arc06", g="C3", loc=ARC + " · PDF page 69 · 3.4.2", snip="State Legislatures should endow these institutions ‘with such power and authority as may be necessary")]
+ADD["P1-Q072"] = [dict(unit="LIB-arc06", g="C3", loc=ARC + " · PDF page 65 · Common Issues (activity mapping)", snip="detailed “activity mapping” of different tiers of local governments have been undertaken in all the States."),
+                  dict(unit="LIB-arc06", g="C3", loc=ARC + " · PDF page 8 · Introduction", snip="The question of ‘activity mapping’ to ensure clear cut transfer of functions to the Panchayati Raj Institutions (PRIs)")]
+ADD["P1-Q086"] = [dict(unit="LIB-arc06", g="C3", loc=ARC + " · PDF page 149 · 4.1.5.1 Personnel Management in PRIs", snip="Control over human resources is an important element of organisational autonomy."),
+                  dict(unit="LIB-arc06", g="C3", loc=ARC + " · PDF page 150 · 4.1.6.1 PRIs and the State Government", snip="power to suspend a resolution of the Panchayat, (b) power to inquire into the affairs of the Panchayat")]
+ADD["P1-Q097"] = [dict(unit="LIB-arc06", g="C2", loc=ARC + " · PDF page 123 · 5.4.6.4.2 Social audit", snip="Social audits allow people to enforce accountability and transparency, providing the ultimate users an opportunity to scrutinise development initiatives."),
+                  dict(unit="LIB-arc06", g="C3", loc=ARC + " · PDF page 121 · 3.8.4.4.1 Social Audit", snip="Institutionalising a system of social audit is essential for improving local service delivery and for ensuring compliance with laws and regulations.")]

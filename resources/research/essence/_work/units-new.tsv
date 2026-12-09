@@ -1,0 +1,66 @@
+unit	book	title	path	pages	lang
+VIS-cyber-security	VIS	Cyber Security	vision-ias/[ENGLISH] Cyber Security.md	23	English
+VIS-2026-geography	VIS	Geography	vision-ias/GS-paper-1/Geography/2026/[ENGLISH] Geography.md	188	English
+VIS-2025-history-english	VIS	History English	vision-ias/GS-paper-1/History/2025/[ENGLISH] History English.md	117	English
+VIS-2025-history-hi	VIS	History	vision-ias/GS-paper-1/History/2025/[HINDI] History.md	146	Hindi
+VIS-2026-ancient-medieval-history-and-art-culture	VIS	Ancient Medieval History And Art Culture	vision-ias/GS-paper-1/History/2026/[ENGLISH]Ancient & Medieval History and Art & Culture/[ENGLISH] Ancient Medieval History And Art Culture.md	110	English
+VIS-2026-modern-indian-world-post-independence-history	VIS	Modern Indian World Post Independence History	vision-ias/GS-paper-1/History/2026/[ENGLISH]Modern Indian World & Post Independence History/[ENGLISH] Modern Indian World Post Independence History.md	119	English
+VIS-2025-social-issues-summary-hi	VIS	Social Issues Summary	vision-ias/GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md	40	Hindi
+VIS-2026-mains-365-social-issues	VIS	Mains 365 Social Issues	vision-ias/GS-paper-1/Society/2026/[ENGLISH]social issues/[ENGLISH] Mains 365 Social Issues.md	104	English
+VIS-2026-society	VIS	Society	vision-ias/GS-paper-1/Society/2026/[ENGLISH]society/[ENGLISH] Society.md	188	English
+VIS-2025-international-relations	VIS	International Relations	vision-ias/GS-paper-2/international-relations/2025/ENGLISH/[ENGLISH] International Relations.md	90	English
+VIS-2025-ir-editorials	VIS	IR Editorials	vision-ias/GS-paper-2/international-relations/2025/ENGLISH/[ENGLISH] IR Editorials.md	73	English
+VIS-2025-international-relations-summary-hi	VIS	International Relations Summary	vision-ias/GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md	40	Hindi
+VIS-2025-mains-365-international-relations-hindi-2025-hi	VIS	Mains 365 International Relations Hindi 2025	vision-ias/GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md	106	Hindi
+VIS-2025-quick-facts-international-relations-hi	VIS	Quick Facts International Relations	vision-ias/GS-paper-2/international-relations/2025/HINDI/[HINDI] Quick Facts International Relations.md	13	Hindi
+VIS-2026-international-relations	VIS	International Relations	vision-ias/GS-paper-2/international-relations/2026/[ENGLISH] International Relations.md	96	English
+VIS-2025-governance	VIS	Governance	vision-ias/GS-paper-2/polity-and-social-justice/2025/ENGLISH/[ENGLISH] Governance.md	92	English
+VIS-2025-key-data-facts	VIS	Key Data Facts	vision-ias/GS-paper-2/polity-and-social-justice/2025/ENGLISH/[ENGLISH] Key Data Facts.md	12	English
+VIS-2025-mains-365-polity-summary	VIS	Mains 365 Polity Summary	vision-ias/GS-paper-2/polity-and-social-justice/2025/ENGLISH/[ENGLISH] Mains 365 Polity Summary.md	44	English
+VIS-2025-polity	VIS	Polity	vision-ias/GS-paper-2/polity-and-social-justice/2025/ENGLISH/[ENGLISH] Polity.md	268	English
+VIS-2025-social-justice	VIS	Social Justice	vision-ias/GS-paper-2/polity-and-social-justice/2025/ENGLISH/[ENGLISH] Social Justice.md	94	English
+VIS-2025-key-data-facts-s-hi	VIS	Key Data Facts S	vision-ias/GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Key Data Facts S.md	12	Hindi
+VIS-2025-polity-summary-hi	VIS	Polity Summary	vision-ias/GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md	48	Hindi
+VIS-2026-polity-and-governance	VIS	Polity And Governance	vision-ias/GS-paper-2/polity-and-social-justice/2026/Polity and Governance/[ENGLISH] Polity And Governance.md	98	English
+VIS-2026-polity-governance-h-2026-hi	VIS	Polity Governance H 2026	vision-ias/GS-paper-2/polity-and-social-justice/2026/Polity and Governance/[HINDI] Polity Governance H 2026.md	98	Hindi
+VIS-2025-economy-editorials	VIS	Economy Editorials	vision-ias/GS-paper-3/economics/2025/ENGLISH/[ENGLISH] Economy Editorials.md	108	English
+VIS-2025-economy-summary	VIS	Economy Summary	vision-ias/GS-paper-3/economics/2025/ENGLISH/[ENGLISH] Economy Summary.md	52	English
+VIS-2025-economy	VIS	Economy	vision-ias/GS-paper-3/economics/2025/ENGLISH/[ENGLISH] Economy.md	202	English
+VIS-2025-quick-facts-economics	VIS	Quick Facts Economics	vision-ias/GS-paper-3/economics/2025/ENGLISH/[ENGLISH] Quick Facts Economics.md	12	English
+VIS-2025-economy-hi	VIS	Economy	vision-ias/GS-paper-3/economics/2025/HINDI/[HINDI] Economy.md	265	Hindi
+VIS-2025-quick-facts-economics-hi	VIS	Quick Facts Economics	vision-ias/GS-paper-3/economics/2025/HINDI/[HINDI] Quick Facts Economics.md	12	Hindi
+VIS-2026-economy	VIS	Economy	vision-ias/GS-paper-3/economics/2026/[ENGLISH] Economy.md	156	English
+VIS-2026-economy-h-2025-h-hi	VIS	Economy H 2025 H	vision-ias/GS-paper-3/economics/2026/[HINDI] Economy H 2025 H.md	168	Hindi
+VIS-2025-environment-summary	VIS	Environment Summary	vision-ias/GS-paper-3/environment-dm/2025/ENGLISH/[ENGLISH] Environment Summary.md	44	English
+VIS-2025-environment	VIS	Environment	vision-ias/GS-paper-3/environment-dm/2025/ENGLISH/[ENGLISH] Environment.md	126	English
+VIS-2025-quick-facts-environment	VIS	Quick Facts - Environment	vision-ias/GS-paper-3/environment-dm/2025/ENGLISH/[ENGLISH] Quick Facts - Environment.md	20	English
+VIS-2025-environment-hi	VIS	Environment	vision-ias/GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md	146	Hindi
+VIS-2025-quick-facts-environment-hi	VIS	Quick Facts Environment	vision-ias/GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md	20	Hindi
+VIS-2026-environment-and-disaster-management	VIS	Environment and Disaster Management	vision-ias/GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment and Disaster Management.md	118	English
+VIS-2026-environment	VIS	Environment	vision-ias/GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment.md	123	English
+VIS-2026-environment-hi	VIS	Environment	vision-ias/GS-paper-3/environment-dm/2026/HINDI/[HINDI] Environment.md	120	Hindi
+VIS-2025-quick-facts-security	VIS	Quick Facts - Security	vision-ias/GS-paper-3/internal-security/2025/ENGLISH/[ENGLISH] Quick Facts - Security.md	9	English
+VIS-2025-security	VIS	Security	vision-ias/GS-paper-3/internal-security/2025/ENGLISH/[ENGLISH] Security.md	68	English
+VIS-2025-security-hi	VIS	Security	vision-ias/GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md	80	Hindi
+VIS-2026-internal-security	VIS	Internal Security	vision-ias/GS-paper-3/internal-security/2026/ENGLISH/[ENGLISH] Internal Security.md	81	English
+VIS-2026-security	VIS	Security	vision-ias/GS-paper-3/internal-security/2026/ENGLISH/[ENGLISH] Security.md	66	English
+VIS-2025-quick-facts-science-and-technology	VIS	Quick Facts Science and Technology	vision-ias/GS-paper-3/science-and-technology/2025/ENGLISH/[ENGLISH] Quick Facts Science and Technology.md	12	English
+VIS-2025-science-and-technology	VIS	Science and Technology	vision-ias/GS-paper-3/science-and-technology/2025/ENGLISH/[ENGLISH] Science and Technology.md	86	English
+VIS-2025-quick-facts-science-and-technology-hi	VIS	Quick Facts - Science and Technology	vision-ias/GS-paper-3/science-and-technology/2025/HINDI/[HINDI] Quick Facts - Science and Technology.md	13	Hindi
+VIS-2026-science-and-technology	VIS	Science and Technology	vision-ias/GS-paper-3/science-and-technology/2026/ENGLISH/[ENGLISH] Science and Technology.md	100	English
+VIS-2026-science-and-technology-hi	VIS	Science and Technology	vision-ias/GS-paper-3/science-and-technology/2026/HINDI/[HINDI] Science and Technology.md	109	Hindi
+SHANKAR	SHANKAR	Shankar IAS Environment 6th ed.	books/Shankar-IAS-Environement/[ENGLISH] Environment - Shankar IAS Academy - Sixth Edition.md	401	English
+lebo1-00	lebo1	Biology - Class XII - Front Matter and Contents	ncert/Class 12/Biology/ENGLISH/lebo1 - 00 - Biology - Class XII - Front Matter and Contents.md	12	English
+lebo1-01	lebo1	Sexual Reproduction in Flowering Plants	ncert/Class 12/Biology/ENGLISH/lebo1 - 01 - Sexual Reproduction in Flowering Plants.md	25	English
+lebo1-02	lebo1	Human Reproduction	ncert/Class 12/Biology/ENGLISH/lebo1 - 02 - Human Reproduction.md	15	English
+lebo1-03	lebo1	Reproductive Health	ncert/Class 12/Biology/ENGLISH/lebo1 - 03 - Reproductive Health.md	10	English
+lebo1-04	lebo1	Principles of Inheritance and Variation	ncert/Class 12/Biology/ENGLISH/lebo1 - 04 - Principles of Inheritance and Variation.md	28	English
+lebo1-05	lebo1	Molecular Basis of Inheritance	ncert/Class 12/Biology/ENGLISH/lebo1 - 05 - Molecular Basis of Inheritance.md	31	English
+lebo1-06	lebo1	Evolution	ncert/Class 12/Biology/ENGLISH/lebo1 - 06 - Evolution.md	17	English
+lebo1-07	lebo1	Human Health and Disease	ncert/Class 12/Biology/ENGLISH/lebo1 - 07 - Human Health and Disease.md	22	English
+lebo1-08	lebo1	Microbes in Human Welfare	ncert/Class 12/Biology/ENGLISH/lebo1 - 08 - Microbes in Human Welfare.md	12	English
+lebo1-09	lebo1	Biotechnology - Principles and Processes	ncert/Class 12/Biology/ENGLISH/lebo1 - 09 - Biotechnology - Principles and Processes.md	16	English
+lebo1-10	lebo1	Biotechnology and Its Applications	ncert/Class 12/Biology/ENGLISH/lebo1 - 10 - Biotechnology and Its Applications.md	11	English
+lebo1-11	lebo1	Organisms and Populations	ncert/Class 12/Biology/ENGLISH/lebo1 - 11 - Organisms and Populations.md	17	English
+lebo1-12	lebo1	Ecosystem	ncert/Class 12/Biology/ENGLISH/lebo1 - 12 - Ecosystem.md	11	English
+lebo1-13	lebo1	Biodiversity and Conservation	ncert/Class 12/Biology/ENGLISH/lebo1 - 13 - Biodiversity and Conservation.md	13	English

@@ -1,0 +1,5177 @@
+{
+  "pdfs": 50,
+  "markdown_files": 50,
+  "pages_and_links": 4535,
+  "all_original_hashes_match": true,
+  "all_page_text_and_links_match": true,
+  "image_only_or_blank_pages": [
+    {
+      "markdown": "GS-paper-1/Geography/2026/[ENGLISH] Geography.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-1/Geography/2026/[ENGLISH] Geography.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-1/Geography/2026/[ENGLISH] Geography.md",
+      "page": 5
+    },
+    {
+      "markdown": "GS-paper-1/History/2025/[HINDI] History.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-1/History/2025/[HINDI] History.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-1/History/2025/[HINDI] History.md",
+      "page": 7
+    },
+    {
+      "markdown": "GS-paper-1/History/2025/[HINDI] History.md",
+      "page": 59
+    },
+    {
+      "markdown": "GS-paper-1/History/2025/[HINDI] History.md",
+      "page": 145
+    },
+    {
+      "markdown": "GS-paper-1/History/2025/[HINDI] History.md",
+      "page": 146
+    },
+    {
+      "markdown": "GS-paper-1/History/2025/[ENGLISH] History English.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-1/History/2025/[ENGLISH] History English.md",
+      "page": 117
+    },
+    {
+      "markdown": "GS-paper-1/History/2026/[ENGLISH]Ancient & Medieval History and Art & Culture/[ENGLISH] Ancient Medieval History And Art Culture.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-1/History/2026/[ENGLISH]Ancient & Medieval History and Art & Culture/[ENGLISH] Ancient Medieval History And Art Culture.md",
+      "page": 108
+    },
+    {
+      "markdown": "GS-paper-1/History/2026/[ENGLISH]Ancient & Medieval History and Art & Culture/[ENGLISH] Ancient Medieval History And Art Culture.md",
+      "page": 109
+    },
+    {
+      "markdown": "GS-paper-1/History/2026/[ENGLISH]Ancient & Medieval History and Art & Culture/[ENGLISH] Ancient Medieval History And Art Culture.md",
+      "page": 110
+    },
+    {
+      "markdown": "GS-paper-1/History/2026/[ENGLISH]Modern Indian World & Post Independence History/[ENGLISH] Modern Indian World Post Independence History.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-1/History/2026/[ENGLISH]Modern Indian World & Post Independence History/[ENGLISH] Modern Indian World Post Independence History.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-1/History/2026/[ENGLISH]Modern Indian World & Post Independence History/[ENGLISH] Modern Indian World Post Independence History.md",
+      "page": 116
+    },
+    {
+      "markdown": "GS-paper-1/History/2026/[ENGLISH]Modern Indian World & Post Independence History/[ENGLISH] Modern Indian World Post Independence History.md",
+      "page": 117
+    },
+    {
+      "markdown": "GS-paper-1/History/2026/[ENGLISH]Modern Indian World & Post Independence History/[ENGLISH] Modern Indian World Post Independence History.md",
+      "page": 118
+    },
+    {
+      "markdown": "GS-paper-1/History/2026/[ENGLISH]Modern Indian World & Post Independence History/[ENGLISH] Modern Indian World Post Independence History.md",
+      "page": 119
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 19
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 32
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 39
+    },
+    {
+      "markdown": "GS-paper-1/Society/2026/[ENGLISH]social issues/[ENGLISH] Mains 365 Social Issues.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-1/Society/2026/[ENGLISH]social issues/[ENGLISH] Mains 365 Social Issues.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-1/Society/2026/[ENGLISH]social issues/[ENGLISH] Mains 365 Social Issues.md",
+      "page": 101
+    },
+    {
+      "markdown": "GS-paper-1/Society/2026/[ENGLISH]social issues/[ENGLISH] Mains 365 Social Issues.md",
+      "page": 102
+    },
+    {
+      "markdown": "GS-paper-1/Society/2026/[ENGLISH]social issues/[ENGLISH] Mains 365 Social Issues.md",
+      "page": 103
+    },
+    {
+      "markdown": "GS-paper-1/Society/2026/[ENGLISH]social issues/[ENGLISH] Mains 365 Social Issues.md",
+      "page": 104
+    },
+    {
+      "markdown": "GS-paper-1/Society/2026/[ENGLISH]society/[ENGLISH] Society.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-1/Society/2026/[ENGLISH]society/[ENGLISH] Society.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-1/Society/2026/[ENGLISH]society/[ENGLISH] Society.md",
+      "page": 185
+    },
+    {
+      "markdown": "GS-paper-1/Society/2026/[ENGLISH]society/[ENGLISH] Society.md",
+      "page": 186
+    },
+    {
+      "markdown": "GS-paper-1/Society/2026/[ENGLISH]society/[ENGLISH] Society.md",
+      "page": 187
+    },
+    {
+      "markdown": "GS-paper-1/Society/2026/[ENGLISH]society/[ENGLISH] Society.md",
+      "page": 188
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/ENGLISH/[ENGLISH] IR Editorials.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/ENGLISH/[ENGLISH] IR Editorials.md",
+      "page": 73
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/ENGLISH/[ENGLISH] International Relations.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/ENGLISH/[ENGLISH] International Relations.md",
+      "page": 90
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 8
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 39
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 105
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 106
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 39
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 40
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Quick Facts International Relations.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Quick Facts International Relations.md",
+      "page": 12
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Quick Facts International Relations.md",
+      "page": 13
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2026/[ENGLISH] International Relations.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2026/[ENGLISH] International Relations.md",
+      "page": 93
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2026/[ENGLISH] International Relations.md",
+      "page": 94
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2026/[ENGLISH] International Relations.md",
+      "page": 95
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2026/[ENGLISH] International Relations.md",
+      "page": 96
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/ENGLISH/[ENGLISH] Social Justice.md",
+      "page": 94
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/ENGLISH/[ENGLISH] Key Data Facts.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/ENGLISH/[ENGLISH] Key Data Facts.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/ENGLISH/[ENGLISH] Key Data Facts.md",
+      "page": 6
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/ENGLISH/[ENGLISH] Key Data Facts.md",
+      "page": 11
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/ENGLISH/[ENGLISH] Key Data Facts.md",
+      "page": 12
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/ENGLISH/[ENGLISH] Polity.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/ENGLISH/[ENGLISH] Governance.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Key Data Facts S.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Key Data Facts S.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Key Data Facts S.md",
+      "page": 11
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Key Data Facts S.md",
+      "page": 12
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2026/Polity and Governance/[ENGLISH] Polity And Governance.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2026/Polity and Governance/[ENGLISH] Polity And Governance.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2026/Polity and Governance/[ENGLISH] Polity And Governance.md",
+      "page": 95
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2026/Polity and Governance/[ENGLISH] Polity And Governance.md",
+      "page": 96
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2026/Polity and Governance/[ENGLISH] Polity And Governance.md",
+      "page": 97
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2026/Polity and Governance/[ENGLISH] Polity And Governance.md",
+      "page": 98
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2026/Polity and Governance/[HINDI] Polity Governance H 2026.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2026/Polity and Governance/[HINDI] Polity Governance H 2026.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2026/Polity and Governance/[HINDI] Polity Governance H 2026.md",
+      "page": 97
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2026/Polity and Governance/[HINDI] Polity Governance H 2026.md",
+      "page": 98
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/ENGLISH/[ENGLISH] Economy Editorials.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/ENGLISH/[ENGLISH] Economy Editorials.md",
+      "page": 108
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/ENGLISH/[ENGLISH] Economy.md",
+      "page": 202
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/ENGLISH/[ENGLISH] Quick Facts Economics.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/ENGLISH/[ENGLISH] Quick Facts Economics.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/ENGLISH/[ENGLISH] Quick Facts Economics.md",
+      "page": 12
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Economy.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Economy.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Economy.md",
+      "page": 9
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Economy.md",
+      "page": 134
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Economy.md",
+      "page": 265
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Quick Facts Economics.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Quick Facts Economics.md",
+      "page": 12
+    },
+    {
+      "markdown": "GS-paper-3/economics/2026/[ENGLISH] Economy.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/economics/2026/[ENGLISH] Economy.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/economics/2026/[ENGLISH] Economy.md",
+      "page": 153
+    },
+    {
+      "markdown": "GS-paper-3/economics/2026/[ENGLISH] Economy.md",
+      "page": 154
+    },
+    {
+      "markdown": "GS-paper-3/economics/2026/[ENGLISH] Economy.md",
+      "page": 155
+    },
+    {
+      "markdown": "GS-paper-3/economics/2026/[ENGLISH] Economy.md",
+      "page": 156
+    },
+    {
+      "markdown": "GS-paper-3/economics/2026/[HINDI] Economy H 2025 H.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/economics/2026/[HINDI] Economy H 2025 H.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/economics/2026/[HINDI] Economy H 2025 H.md",
+      "page": 167
+    },
+    {
+      "markdown": "GS-paper-3/economics/2026/[HINDI] Economy H 2025 H.md",
+      "page": 168
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/ENGLISH/[ENGLISH] Quick Facts - Environment.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/ENGLISH/[ENGLISH] Quick Facts - Environment.md",
+      "page": 19
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/ENGLISH/[ENGLISH] Quick Facts - Environment.md",
+      "page": 20
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/ENGLISH/[ENGLISH] Environment Summary.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/ENGLISH/[ENGLISH] Environment Summary.md",
+      "page": 12
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/ENGLISH/[ENGLISH] Environment.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/ENGLISH/[ENGLISH] Environment.md",
+      "page": 125
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/ENGLISH/[ENGLISH] Environment.md",
+      "page": 126
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 9
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 77
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 146
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 19
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment and Disaster Management.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment and Disaster Management.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment and Disaster Management.md",
+      "page": 116
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment and Disaster Management.md",
+      "page": 117
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment and Disaster Management.md",
+      "page": 118
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment.md",
+      "page": 120
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment.md",
+      "page": 121
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment.md",
+      "page": 123
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/HINDI/[HINDI] Environment.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/HINDI/[HINDI] Environment.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/HINDI/[HINDI] Environment.md",
+      "page": 119
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/HINDI/[HINDI] Environment.md",
+      "page": 120
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/ENGLISH/[ENGLISH] Quick Facts - Security.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/ENGLISH/[ENGLISH] Quick Facts - Security.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/ENGLISH/[ENGLISH] Quick Facts - Security.md",
+      "page": 8
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/ENGLISH/[ENGLISH] Security.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/ENGLISH/[ENGLISH] Security.md",
+      "page": 68
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 9
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 42
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 79
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 80
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2026/ENGLISH/[ENGLISH] Internal Security.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2026/ENGLISH/[ENGLISH] Internal Security.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2026/ENGLISH/[ENGLISH] Internal Security.md",
+      "page": 79
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2026/ENGLISH/[ENGLISH] Internal Security.md",
+      "page": 80
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2026/ENGLISH/[ENGLISH] Internal Security.md",
+      "page": 81
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2026/ENGLISH/[ENGLISH] Security.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2026/ENGLISH/[ENGLISH] Security.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2026/ENGLISH/[ENGLISH] Security.md",
+      "page": 63
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2026/ENGLISH/[ENGLISH] Security.md",
+      "page": 64
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2026/ENGLISH/[ENGLISH] Security.md",
+      "page": 65
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2026/ENGLISH/[ENGLISH] Security.md",
+      "page": 66
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2025/ENGLISH/[ENGLISH] Science and Technology.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2025/ENGLISH/[ENGLISH] Science and Technology.md",
+      "page": 86
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2025/ENGLISH/[ENGLISH] Quick Facts Science and Technology.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2025/ENGLISH/[ENGLISH] Quick Facts Science and Technology.md",
+      "page": 11
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2026/ENGLISH/[ENGLISH] Science and Technology.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2026/ENGLISH/[ENGLISH] Science and Technology.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2026/ENGLISH/[ENGLISH] Science and Technology.md",
+      "page": 97
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2026/ENGLISH/[ENGLISH] Science and Technology.md",
+      "page": 98
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2026/ENGLISH/[ENGLISH] Science and Technology.md",
+      "page": 99
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2026/ENGLISH/[ENGLISH] Science and Technology.md",
+      "page": 100
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2026/HINDI/[HINDI] Science and Technology.md",
+      "page": 1
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2026/HINDI/[HINDI] Science and Technology.md",
+      "page": 2
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2026/HINDI/[HINDI] Science and Technology.md",
+      "page": 108
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2026/HINDI/[HINDI] Science and Technology.md",
+      "page": 109
+    }
+  ],
+  "pages_with_source_character_warnings": [
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 3,
+      "characters": 4343,
+      "replacement_characters": 53,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 5,
+      "characters": 2860,
+      "replacement_characters": 86,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 6,
+      "characters": 2874,
+      "replacement_characters": 86,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 7,
+      "characters": 3347,
+      "replacement_characters": 112,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 8,
+      "characters": 3734,
+      "replacement_characters": 140,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 9,
+      "characters": 3307,
+      "replacement_characters": 98,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 10,
+      "characters": 992,
+      "replacement_characters": 31,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 12,
+      "characters": 3698,
+      "replacement_characters": 105,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 13,
+      "characters": 4079,
+      "replacement_characters": 108,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 14,
+      "characters": 1883,
+      "replacement_characters": 70,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 15,
+      "characters": 3281,
+      "replacement_characters": 96,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 16,
+      "characters": 3524,
+      "replacement_characters": 89,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 17,
+      "characters": 3385,
+      "replacement_characters": 86,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 18,
+      "characters": 1216,
+      "replacement_characters": 38,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 20,
+      "characters": 3244,
+      "replacement_characters": 93,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 21,
+      "characters": 3931,
+      "replacement_characters": 140,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 22,
+      "characters": 3217,
+      "replacement_characters": 113,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 23,
+      "characters": 3420,
+      "replacement_characters": 84,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 24,
+      "characters": 3022,
+      "replacement_characters": 72,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 25,
+      "characters": 3048,
+      "replacement_characters": 87,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 26,
+      "characters": 3862,
+      "replacement_characters": 124,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 27,
+      "characters": 3511,
+      "replacement_characters": 99,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 28,
+      "characters": 3445,
+      "replacement_characters": 110,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 29,
+      "characters": 3423,
+      "replacement_characters": 85,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 30,
+      "characters": 2860,
+      "replacement_characters": 85,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 31,
+      "characters": 1958,
+      "replacement_characters": 54,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 33,
+      "characters": 3057,
+      "replacement_characters": 89,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 34,
+      "characters": 3297,
+      "replacement_characters": 99,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 35,
+      "characters": 3060,
+      "replacement_characters": 70,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 36,
+      "characters": 3182,
+      "replacement_characters": 82,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 37,
+      "characters": 2852,
+      "replacement_characters": 99,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-1/Society/2025/[HINDI]Social Issues Summary/[HINDI] Social Issues Summary.md",
+      "page": 38,
+      "characters": 1581,
+      "replacement_characters": 40,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/ENGLISH/[ENGLISH] IR Editorials.md",
+      "page": 4,
+      "characters": 7112,
+      "replacement_characters": 5837,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/ENGLISH/[ENGLISH] IR Editorials.md",
+      "page": 5,
+      "characters": 7692,
+      "replacement_characters": 6343,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/ENGLISH/[ENGLISH] IR Editorials.md",
+      "page": 6,
+      "characters": 5621,
+      "replacement_characters": 4539,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/ENGLISH/[ENGLISH] International Relations.md",
+      "page": 89,
+      "characters": 422,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 3,
+      "characters": 4189,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 4,
+      "characters": 1326,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 5,
+      "characters": 224,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 6,
+      "characters": 226,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 7,
+      "characters": 224,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 9,
+      "characters": 3060,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 10,
+      "characters": 1202,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 11,
+      "characters": 423,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 12,
+      "characters": 1648,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 13,
+      "characters": 2791,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 14,
+      "characters": 2602,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 15,
+      "characters": 3533,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 16,
+      "characters": 3042,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 17,
+      "characters": 284,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 18,
+      "characters": 290,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 19,
+      "characters": 1451,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 20,
+      "characters": 2163,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 21,
+      "characters": 1959,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 22,
+      "characters": 1379,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 23,
+      "characters": 501,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 24,
+      "characters": 2480,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 25,
+      "characters": 4019,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 26,
+      "characters": 2609,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 27,
+      "characters": 243,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 28,
+      "characters": 2887,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 29,
+      "characters": 3284,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 30,
+      "characters": 970,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 31,
+      "characters": 529,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 32,
+      "characters": 3382,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 33,
+      "characters": 3284,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 34,
+      "characters": 2532,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 35,
+      "characters": 2279,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 36,
+      "characters": 266,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 37,
+      "characters": 247,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 38,
+      "characters": 650,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 40,
+      "characters": 3474,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 41,
+      "characters": 3233,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 42,
+      "characters": 2573,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 43,
+      "characters": 2766,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 44,
+      "characters": 2075,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 45,
+      "characters": 2798,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 46,
+      "characters": 2507,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 47,
+      "characters": 1532,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 48,
+      "characters": 310,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 49,
+      "characters": 2200,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 50,
+      "characters": 3655,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 51,
+      "characters": 2388,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 52,
+      "characters": 301,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 53,
+      "characters": 306,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 54,
+      "characters": 299,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 55,
+      "characters": 2371,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 56,
+      "characters": 1551,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 57,
+      "characters": 434,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 58,
+      "characters": 3450,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 59,
+      "characters": 3346,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 60,
+      "characters": 2490,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 61,
+      "characters": 288,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 62,
+      "characters": 306,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 63,
+      "characters": 301,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 64,
+      "characters": 807,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 65,
+      "characters": 2403,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 66,
+      "characters": 3090,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 67,
+      "characters": 3985,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 68,
+      "characters": 3343,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 69,
+      "characters": 2480,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 70,
+      "characters": 281,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 71,
+      "characters": 336,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 72,
+      "characters": 3577,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 73,
+      "characters": 3151,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 74,
+      "characters": 1798,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 75,
+      "characters": 3327,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 76,
+      "characters": 3290,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 77,
+      "characters": 4033,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 78,
+      "characters": 281,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 79,
+      "characters": 276,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 80,
+      "characters": 3188,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 81,
+      "characters": 771,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 82,
+      "characters": 1070,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 83,
+      "characters": 2727,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 84,
+      "characters": 2014,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 85,
+      "characters": 297,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 86,
+      "characters": 592,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 87,
+      "characters": 2401,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 88,
+      "characters": 506,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 89,
+      "characters": 283,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 90,
+      "characters": 259,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 91,
+      "characters": 668,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 92,
+      "characters": 3788,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 93,
+      "characters": 3710,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 94,
+      "characters": 3650,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 95,
+      "characters": 3878,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 96,
+      "characters": 3738,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 97,
+      "characters": 3921,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 98,
+      "characters": 650,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 99,
+      "characters": 3547,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 100,
+      "characters": 3556,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 101,
+      "characters": 3430,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 102,
+      "characters": 3916,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 103,
+      "characters": 4089,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Mains 365 International Relations Hindi 2025.md",
+      "page": 104,
+      "characters": 1281,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 3,
+      "characters": 9635,
+      "replacement_characters": 61,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 5,
+      "characters": 2788,
+      "replacement_characters": 56,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 6,
+      "characters": 4001,
+      "replacement_characters": 105,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 7,
+      "characters": 3295,
+      "replacement_characters": 99,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 8,
+      "characters": 3875,
+      "replacement_characters": 118,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 9,
+      "characters": 1855,
+      "replacement_characters": 45,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 10,
+      "characters": 3736,
+      "replacement_characters": 113,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 11,
+      "characters": 3360,
+      "replacement_characters": 84,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 12,
+      "characters": 3514,
+      "replacement_characters": 81,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 13,
+      "characters": 3506,
+      "replacement_characters": 107,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 14,
+      "characters": 3487,
+      "replacement_characters": 87,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 15,
+      "characters": 3644,
+      "replacement_characters": 95,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 16,
+      "characters": 1443,
+      "replacement_characters": 35,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 17,
+      "characters": 3557,
+      "replacement_characters": 90,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 18,
+      "characters": 2806,
+      "replacement_characters": 76,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 19,
+      "characters": 3517,
+      "replacement_characters": 109,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 20,
+      "characters": 4130,
+      "replacement_characters": 107,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 21,
+      "characters": 3413,
+      "replacement_characters": 92,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 22,
+      "characters": 3551,
+      "replacement_characters": 93,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 23,
+      "characters": 2083,
+      "replacement_characters": 51,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 24,
+      "characters": 2885,
+      "replacement_characters": 67,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 25,
+      "characters": 3978,
+      "replacement_characters": 103,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 26,
+      "characters": 3618,
+      "replacement_characters": 96,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 27,
+      "characters": 3186,
+      "replacement_characters": 92,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 28,
+      "characters": 3662,
+      "replacement_characters": 115,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 29,
+      "characters": 3730,
+      "replacement_characters": 90,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 30,
+      "characters": 3375,
+      "replacement_characters": 104,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 31,
+      "characters": 3465,
+      "replacement_characters": 79,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 32,
+      "characters": 3877,
+      "replacement_characters": 101,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 33,
+      "characters": 3779,
+      "replacement_characters": 120,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 34,
+      "characters": 2246,
+      "replacement_characters": 53,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 35,
+      "characters": 3989,
+      "replacement_characters": 123,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 36,
+      "characters": 3714,
+      "replacement_characters": 115,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 37,
+      "characters": 3042,
+      "replacement_characters": 88,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] International Relations Summary.md",
+      "page": 38,
+      "characters": 2865,
+      "replacement_characters": 79,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Quick Facts International Relations.md",
+      "page": 3,
+      "characters": 4359,
+      "replacement_characters": 1999,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Quick Facts International Relations.md",
+      "page": 4,
+      "characters": 3042,
+      "replacement_characters": 84,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Quick Facts International Relations.md",
+      "page": 5,
+      "characters": 2648,
+      "replacement_characters": 78,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Quick Facts International Relations.md",
+      "page": 6,
+      "characters": 2547,
+      "replacement_characters": 66,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Quick Facts International Relations.md",
+      "page": 7,
+      "characters": 2456,
+      "replacement_characters": 72,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Quick Facts International Relations.md",
+      "page": 8,
+      "characters": 3065,
+      "replacement_characters": 81,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Quick Facts International Relations.md",
+      "page": 9,
+      "characters": 2176,
+      "replacement_characters": 58,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Quick Facts International Relations.md",
+      "page": 10,
+      "characters": 2746,
+      "replacement_characters": 82,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/international-relations/2025/HINDI/[HINDI] Quick Facts International Relations.md",
+      "page": 11,
+      "characters": 2786,
+      "replacement_characters": 82,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/ENGLISH/[ENGLISH] Key Data Facts.md",
+      "page": 3,
+      "characters": 3730,
+      "replacement_characters": 1226,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Key Data Facts S.md",
+      "page": 3,
+      "characters": 2961,
+      "replacement_characters": 1943,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 3,
+      "characters": 4106,
+      "replacement_characters": 50,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 4,
+      "characters": 1130,
+      "replacement_characters": 13,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 6,
+      "characters": 3182,
+      "replacement_characters": 83,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 7,
+      "characters": 3467,
+      "replacement_characters": 74,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 8,
+      "characters": 3159,
+      "replacement_characters": 90,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 9,
+      "characters": 3283,
+      "replacement_characters": 75,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 10,
+      "characters": 1830,
+      "replacement_characters": 8,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 11,
+      "characters": 3092,
+      "replacement_characters": 61,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 12,
+      "characters": 3018,
+      "replacement_characters": 63,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 13,
+      "characters": 2273,
+      "replacement_characters": 52,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 14,
+      "characters": 2982,
+      "replacement_characters": 64,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 15,
+      "characters": 3323,
+      "replacement_characters": 67,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 16,
+      "characters": 2690,
+      "replacement_characters": 75,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 17,
+      "characters": 1431,
+      "replacement_characters": 37,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 18,
+      "characters": 2767,
+      "replacement_characters": 69,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 19,
+      "characters": 3576,
+      "replacement_characters": 92,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 20,
+      "characters": 3546,
+      "replacement_characters": 92,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 21,
+      "characters": 3765,
+      "replacement_characters": 77,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 22,
+      "characters": 3802,
+      "replacement_characters": 84,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 23,
+      "characters": 1937,
+      "replacement_characters": 52,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 24,
+      "characters": 3506,
+      "replacement_characters": 71,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 25,
+      "characters": 3487,
+      "replacement_characters": 70,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 26,
+      "characters": 3808,
+      "replacement_characters": 87,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 27,
+      "characters": 1845,
+      "replacement_characters": 44,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 28,
+      "characters": 2585,
+      "replacement_characters": 64,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 29,
+      "characters": 3016,
+      "replacement_characters": 72,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 30,
+      "characters": 3525,
+      "replacement_characters": 86,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 31,
+      "characters": 3694,
+      "replacement_characters": 95,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 32,
+      "characters": 4093,
+      "replacement_characters": 119,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 33,
+      "characters": 4160,
+      "replacement_characters": 110,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 34,
+      "characters": 4209,
+      "replacement_characters": 120,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 35,
+      "characters": 3285,
+      "replacement_characters": 93,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 36,
+      "characters": 1836,
+      "replacement_characters": 52,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 37,
+      "characters": 3263,
+      "replacement_characters": 81,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 38,
+      "characters": 2833,
+      "replacement_characters": 55,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 40,
+      "characters": 3085,
+      "replacement_characters": 71,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 41,
+      "characters": 3082,
+      "replacement_characters": 68,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 42,
+      "characters": 3555,
+      "replacement_characters": 92,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 43,
+      "characters": 1105,
+      "replacement_characters": 29,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 44,
+      "characters": 3103,
+      "replacement_characters": 80,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 45,
+      "characters": 2671,
+      "replacement_characters": 53,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-2/polity-and-social-justice/2025/HINDI/[HINDI] Polity Summary.md",
+      "page": 46,
+      "characters": 1493,
+      "replacement_characters": 38,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/ENGLISH/[ENGLISH] Quick Facts Economics.md",
+      "page": 3,
+      "characters": 4203,
+      "replacement_characters": 1002,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Quick Facts Economics.md",
+      "page": 3,
+      "characters": 3320,
+      "replacement_characters": 2267,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Quick Facts Economics.md",
+      "page": 4,
+      "characters": 2012,
+      "replacement_characters": 3,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Quick Facts Economics.md",
+      "page": 5,
+      "characters": 2572,
+      "replacement_characters": 56,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Quick Facts Economics.md",
+      "page": 6,
+      "characters": 2462,
+      "replacement_characters": 62,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Quick Facts Economics.md",
+      "page": 7,
+      "characters": 3107,
+      "replacement_characters": 76,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Quick Facts Economics.md",
+      "page": 8,
+      "characters": 2671,
+      "replacement_characters": 75,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Quick Facts Economics.md",
+      "page": 9,
+      "characters": 2332,
+      "replacement_characters": 65,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/economics/2025/HINDI/[HINDI] Quick Facts Economics.md",
+      "page": 10,
+      "characters": 2644,
+      "replacement_characters": 65,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/ENGLISH/[ENGLISH] Quick Facts - Environment.md",
+      "page": 3,
+      "characters": 5734,
+      "replacement_characters": 3001,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/ENGLISH/[ENGLISH] Quick Facts - Environment.md",
+      "page": 4,
+      "characters": 1191,
+      "replacement_characters": 170,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/ENGLISH/[ENGLISH] Environment Summary.md",
+      "page": 43,
+      "characters": 422,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 3,
+      "characters": 3844,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 4,
+      "characters": 4107,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 5,
+      "characters": 988,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 6,
+      "characters": 214,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 7,
+      "characters": 212,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 8,
+      "characters": 214,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 10,
+      "characters": 333,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 11,
+      "characters": 2909,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 12,
+      "characters": 3023,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 13,
+      "characters": 1890,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 14,
+      "characters": 375,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 15,
+      "characters": 344,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 16,
+      "characters": 323,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 17,
+      "characters": 384,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 18,
+      "characters": 297,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 19,
+      "characters": 347,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 20,
+      "characters": 576,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 21,
+      "characters": 2745,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 22,
+      "characters": 298,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 23,
+      "characters": 2377,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 24,
+      "characters": 3290,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 25,
+      "characters": 2597,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 26,
+      "characters": 2371,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 27,
+      "characters": 1103,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 28,
+      "characters": 2618,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 29,
+      "characters": 2596,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 30,
+      "characters": 2443,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 31,
+      "characters": 2590,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 32,
+      "characters": 944,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 33,
+      "characters": 3518,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 34,
+      "characters": 303,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 35,
+      "characters": 341,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 36,
+      "characters": 2851,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 37,
+      "characters": 308,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 38,
+      "characters": 2872,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 39,
+      "characters": 320,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 40,
+      "characters": 354,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 41,
+      "characters": 2453,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 42,
+      "characters": 2679,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 43,
+      "characters": 274,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 44,
+      "characters": 323,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 45,
+      "characters": 575,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 46,
+      "characters": 2434,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 47,
+      "characters": 662,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 48,
+      "characters": 573,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 49,
+      "characters": 2734,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 50,
+      "characters": 2455,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 51,
+      "characters": 2167,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 52,
+      "characters": 280,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 53,
+      "characters": 346,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 54,
+      "characters": 1713,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 55,
+      "characters": 272,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 56,
+      "characters": 3506,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 57,
+      "characters": 3610,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 58,
+      "characters": 2918,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 59,
+      "characters": 3144,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 60,
+      "characters": 1346,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 61,
+      "characters": 803,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 62,
+      "characters": 404,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 63,
+      "characters": 308,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 64,
+      "characters": 3580,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 65,
+      "characters": 2414,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 66,
+      "characters": 3753,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 67,
+      "characters": 3484,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 68,
+      "characters": 1130,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 69,
+      "characters": 298,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 70,
+      "characters": 2826,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 71,
+      "characters": 282,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 72,
+      "characters": 2413,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 73,
+      "characters": 603,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 74,
+      "characters": 2366,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 75,
+      "characters": 312,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 76,
+      "characters": 741,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 78,
+      "characters": 1668,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 79,
+      "characters": 2895,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 80,
+      "characters": 3058,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 81,
+      "characters": 2937,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 82,
+      "characters": 3033,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 83,
+      "characters": 3056,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 84,
+      "characters": 2527,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 85,
+      "characters": 361,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 86,
+      "characters": 1101,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 87,
+      "characters": 1982,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 88,
+      "characters": 522,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 89,
+      "characters": 3406,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 90,
+      "characters": 1900,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 91,
+      "characters": 294,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 92,
+      "characters": 279,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 93,
+      "characters": 523,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 94,
+      "characters": 4140,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 95,
+      "characters": 288,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 96,
+      "characters": 288,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 97,
+      "characters": 304,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 98,
+      "characters": 324,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 99,
+      "characters": 2939,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 100,
+      "characters": 3177,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 101,
+      "characters": 258,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 102,
+      "characters": 576,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 103,
+      "characters": 4158,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 104,
+      "characters": 2376,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 105,
+      "characters": 300,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 106,
+      "characters": 283,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 107,
+      "characters": 302,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 108,
+      "characters": 302,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 109,
+      "characters": 299,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 110,
+      "characters": 322,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 111,
+      "characters": 288,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 112,
+      "characters": 846,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 113,
+      "characters": 260,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 114,
+      "characters": 1961,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 115,
+      "characters": 2736,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 116,
+      "characters": 2798,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 117,
+      "characters": 3129,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 118,
+      "characters": 2702,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 119,
+      "characters": 3172,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 120,
+      "characters": 1622,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 121,
+      "characters": 3123,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 122,
+      "characters": 3392,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 123,
+      "characters": 3336,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 124,
+      "characters": 3786,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 125,
+      "characters": 3330,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 126,
+      "characters": 2880,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 127,
+      "characters": 3599,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 128,
+      "characters": 3269,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 129,
+      "characters": 3899,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 130,
+      "characters": 3328,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 131,
+      "characters": 3549,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 132,
+      "characters": 3653,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 133,
+      "characters": 3906,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 134,
+      "characters": 3619,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 135,
+      "characters": 3497,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 136,
+      "characters": 3596,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 137,
+      "characters": 3554,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 138,
+      "characters": 3482,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 139,
+      "characters": 3445,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 140,
+      "characters": 3340,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 141,
+      "characters": 3899,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 142,
+      "characters": 4109,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 143,
+      "characters": 3612,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 144,
+      "characters": 3387,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Environment.md",
+      "page": 145,
+      "characters": 2789,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 3,
+      "characters": 6513,
+      "replacement_characters": 2464,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 4,
+      "characters": 1002,
+      "replacement_characters": 3,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 5,
+      "characters": 2351,
+      "replacement_characters": 49,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 6,
+      "characters": 2611,
+      "replacement_characters": 63,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 7,
+      "characters": 2494,
+      "replacement_characters": 58,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 8,
+      "characters": 1848,
+      "replacement_characters": 48,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 9,
+      "characters": 2784,
+      "replacement_characters": 96,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 10,
+      "characters": 2532,
+      "replacement_characters": 67,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 11,
+      "characters": 2767,
+      "replacement_characters": 69,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 12,
+      "characters": 2742,
+      "replacement_characters": 62,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 13,
+      "characters": 3158,
+      "replacement_characters": 71,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 14,
+      "characters": 3279,
+      "replacement_characters": 83,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 15,
+      "characters": 2595,
+      "replacement_characters": 69,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 16,
+      "characters": 2888,
+      "replacement_characters": 73,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 17,
+      "characters": 2650,
+      "replacement_characters": 72,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2025/HINDI/[HINDI] Quick Facts Environment.md",
+      "page": 18,
+      "characters": 844,
+      "replacement_characters": 16,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment and Disaster Management.md",
+      "page": 24,
+      "characters": 2120,
+      "replacement_characters": 0,
+      "private_use_characters": 3,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment and Disaster Management.md",
+      "page": 32,
+      "characters": 2999,
+      "replacement_characters": 0,
+      "private_use_characters": 5,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment and Disaster Management.md",
+      "page": 46,
+      "characters": 2121,
+      "replacement_characters": 0,
+      "private_use_characters": 1,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/environment-dm/2026/ENGLISH/[ENGLISH] Environment and Disaster Management.md",
+      "page": 52,
+      "characters": 2309,
+      "replacement_characters": 0,
+      "private_use_characters": 4,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/ENGLISH/[ENGLISH] Quick Facts - Security.md",
+      "page": 3,
+      "characters": 3263,
+      "replacement_characters": 489,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/ENGLISH/[ENGLISH] Security.md",
+      "page": 67,
+      "characters": 422,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 3,
+      "characters": 4015,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 4,
+      "characters": 932,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 5,
+      "characters": 211,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 6,
+      "characters": 212,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 7,
+      "characters": 215,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 8,
+      "characters": 209,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 10,
+      "characters": 341,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 11,
+      "characters": 2103,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 12,
+      "characters": 289,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 13,
+      "characters": 3271,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 14,
+      "characters": 2102,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 15,
+      "characters": 257,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 16,
+      "characters": 436,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 17,
+      "characters": 3512,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 18,
+      "characters": 2935,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 19,
+      "characters": 3594,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 20,
+      "characters": 2616,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 21,
+      "characters": 272,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 22,
+      "characters": 3939,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 23,
+      "characters": 2919,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 24,
+      "characters": 3562,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 25,
+      "characters": 276,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 26,
+      "characters": 3170,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 27,
+      "characters": 309,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 28,
+      "characters": 321,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 29,
+      "characters": 3175,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 30,
+      "characters": 3501,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 31,
+      "characters": 3325,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 32,
+      "characters": 305,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 33,
+      "characters": 314,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 34,
+      "characters": 3817,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 35,
+      "characters": 3744,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 36,
+      "characters": 301,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 37,
+      "characters": 3206,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 38,
+      "characters": 506,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 39,
+      "characters": 275,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 40,
+      "characters": 718,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 41,
+      "characters": 257,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 43,
+      "characters": 496,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 44,
+      "characters": 3476,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 45,
+      "characters": 2718,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 46,
+      "characters": 322,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 47,
+      "characters": 666,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 48,
+      "characters": 389,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 49,
+      "characters": 273,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 50,
+      "characters": 3468,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 51,
+      "characters": 2891,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 52,
+      "characters": 2790,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 53,
+      "characters": 2876,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 54,
+      "characters": 2230,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 55,
+      "characters": 3685,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 56,
+      "characters": 257,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 57,
+      "characters": 3106,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 58,
+      "characters": 3328,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 59,
+      "characters": 3055,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 60,
+      "characters": 3616,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 61,
+      "characters": 1477,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 62,
+      "characters": 279,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 63,
+      "characters": 3690,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 64,
+      "characters": 2325,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 65,
+      "characters": 2443,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 66,
+      "characters": 2699,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 67,
+      "characters": 2319,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 68,
+      "characters": 258,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 69,
+      "characters": 4546,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 70,
+      "characters": 4239,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 71,
+      "characters": 3833,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 72,
+      "characters": 4261,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 73,
+      "characters": 4410,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 74,
+      "characters": 1672,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 75,
+      "characters": 3526,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 76,
+      "characters": 3628,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 77,
+      "characters": 3628,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/internal-security/2025/HINDI/[HINDI] Security.md",
+      "page": 78,
+      "characters": 1298,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2025/ENGLISH/[ENGLISH] Quick Facts Science and Technology.md",
+      "page": 3,
+      "characters": 4728,
+      "replacement_characters": 1154,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2025/HINDI/[HINDI] Quick Facts - Science and Technology.md",
+      "page": 3,
+      "characters": 4103,
+      "replacement_characters": 1290,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2025/HINDI/[HINDI] Quick Facts - Science and Technology.md",
+      "page": 4,
+      "characters": 2950,
+      "replacement_characters": 73,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2025/HINDI/[HINDI] Quick Facts - Science and Technology.md",
+      "page": 5,
+      "characters": 2886,
+      "replacement_characters": 96,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2025/HINDI/[HINDI] Quick Facts - Science and Technology.md",
+      "page": 6,
+      "characters": 3148,
+      "replacement_characters": 85,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2025/HINDI/[HINDI] Quick Facts - Science and Technology.md",
+      "page": 7,
+      "characters": 2556,
+      "replacement_characters": 63,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2025/HINDI/[HINDI] Quick Facts - Science and Technology.md",
+      "page": 8,
+      "characters": 2527,
+      "replacement_characters": 55,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2025/HINDI/[HINDI] Quick Facts - Science and Technology.md",
+      "page": 9,
+      "characters": 2013,
+      "replacement_characters": 41,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2025/HINDI/[HINDI] Quick Facts - Science and Technology.md",
+      "page": 10,
+      "characters": 112,
+      "replacement_characters": 2,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": []
+    },
+    {
+      "markdown": "GS-paper-3/science-and-technology/2025/HINDI/[HINDI] Quick Facts - Science and Technology.md",
+      "page": 12,
+      "characters": 422,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "unsupported_legacy_fonts": [
+        "KrutiDev010"
+      ]
+    }
+  ]
+}
